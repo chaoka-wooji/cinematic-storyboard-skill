@@ -22,27 +22,27 @@ class ContinuityTests(unittest.TestCase):
         self.assertEqual(r["overall"]["holds"], ["S03"])
         self.assertEqual(r["scenes"][1]["median_ms"], 5000)
         self.assertEqual(r["frames"]["S02"]["pace"]["at_ms"], 8000)
-        self.board["shots"][1]["dialogue"].append([2000, 5700, "小岑", "嗯？"])
+        self.board["shots"][1]["dialogue"].append([2000, 5700, "Xiao Cen", "Hmm?"])
         self.assertNotIn("at_ms", validate(self.board)["frames"]["S02"]["pace"])
         self.board["scenes"][1]["pace_ms"] = [3200, 7200]
-        self.assertEqual(validate(self.board)["frames"]["S04"]["pace"]["issue"], "偏短")
+        self.assertEqual(validate(self.board)["frames"]["S04"]["pace"]["issue"], "Short")
 
     def test_invalid_edits(self):
         for path, value, reason in [
-            (("scenes", 1, "ids"), ["S04", "S03"], "顺序"),
-            (("scenes", 0, "end_ms"), 11000, "不符"),
-            (("shots", 2, "scene"), 1, "归属"),
+            (("scenes", 1, "ids"), ["S04", "S03"], "order"),
+            (("scenes", 0, "end_ms"), 11000, "mismatched"),
+            (("shots", 2, "scene"), 1, "assignment"),
             (("pace_ms",), [500, 200], "pace_ms"),
-            (("shots", 2, "hold"), " ", "保留"),
-            (("shots", 1, "dialogue", 0, 1), 8001, "越界"),
-            (("characters", "B", "ref"), "S01", "参考镜号"),
-            (("threads", "空钩", "clues"), ["S04"], "伏笔顺序"),
-            (("threads", "空钩", "plant"), "S00", "不存在"),
-            (("threads", "空钩", "open_reason"), "留白", "开放理由"),
-            (("tracks", "钥匙", "owners"), ["bad"], "资产"),
-            (("tracks", "钥匙", "changes", 1, "at"), "S01", "逆序"),
-            (("tracks", "钥匙", "changes", 1, "before"), "挂回去了", "变化前状态"),
-            (("shots", 2, "expect", "钥匙"), "师傅手里", "S03 钥匙 入镜状态"),
+            (("shots", 2, "hold"), " ", "hold"),
+            (("shots", 1, "dialogue", 0, 1), 8001, "outside the shot"),
+            (("characters", "B", "ref"), "S01", "reference shot"),
+            (("threads", "Empty hook", "clues"), ["S04"], "thread order"),
+            (("threads", "Empty hook", "plant"), "S00", "unknown shot"),
+            (("threads", "Empty hook", "open_reason"), "Left open", "reason to leave"),
+            (("tracks", "Key", "owners"), ["bad"], "asset"),
+            (("tracks", "Key", "changes", 1, "at"), "S01", "out-of-order"),
+            (("tracks", "Key", "changes", 1, "before"), "Back on the hook", "state before the change"),
+            (("shots", 2, "expect", "Key"), "With the master", "S03 Key entry state"),
         ]:
             with self.subTest(path=path):
                 b = deepcopy(self.board)
@@ -54,19 +54,19 @@ class ContinuityTests(unittest.TestCase):
                     validate(b)
 
     def test_open_question(self):
-        thread = self.board["threads"]["空钩"]
+        thread = self.board["threads"]["Empty hook"]
         del thread["answer"], thread["payoff"]
-        with self.assertRaisesRegex(ValueError, "开放理由"):
+        with self.assertRaisesRegex(ValueError, "reason to leave"):
             validate(self.board)
-        thread["open_reason"] = "只展示早晨的门锁，留下想象空间"
+        thread["open_reason"] = "Show only the lock at dawn and leave the rest to the imagination."
         r = validate(self.board)
-        self.assertEqual(r["frames"]["S02"]["threads"], ["空钩"])
+        self.assertEqual(r["frames"]["S02"]["threads"], ["Empty hook"])
         self.assertEqual(r["frames"]["S04"]["threads"], [])
 
     def test_loop(self):
         self.board["loop"] = True
-        self.board["shots"][-1]["transition"] = dict(to="S01", anchor="门", cut="匹配")
-        with self.assertRaisesRegex(ValueError, "复位"):
+        self.board["shots"][-1]["transition"] = dict(to="S01", anchor="door", cut="match")
+        with self.assertRaisesRegex(ValueError, "reset"):
             validate(self.board)
 
     def test_plan(self):
@@ -74,10 +74,10 @@ class ContinuityTests(unittest.TestCase):
         plan = frame_plan(self.board, report, {"S01"})
         self.assertEqual(plan[0]["status"], "present")
         self.assertEqual(plan[0]["references"], [])
-        self.assertEqual(plan[1]["exit_changes"]["钥匙"], "小岑手里")
+        self.assertEqual(plan[1]["exit_changes"]["Key"], "With Xiao Cen")
         self.assertEqual(plan[2]["missing_refs"], [])
-        self.assertIn("小岑手里", plan[2]["prompt"])
-        self.assertNotIn("独立开店", plan[2]["prompt"])
+        self.assertIn("With Xiao Cen", plan[2]["prompt"])
+        self.assertNotIn("open alone", plan[2]["prompt"])
 
     def test_local_files(self):
         self.board["title"] = "FRAME_DATA BOARD_DATA REPORT_DATA"
@@ -86,7 +86,7 @@ class ContinuityTests(unittest.TestCase):
             (d / "other.jpg").write_text("irrelevant")
             image = d / "S01.png"
             image.write_bytes(b"invalid")
-            with self.assertRaisesRegex(ValueError, "文件头"):
+            with self.assertRaisesRegex(ValueError, "image header"):
                 load_frames(self.board, d)
             image.write_bytes(base64.b64decode(
                 "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII="))
@@ -98,5 +98,5 @@ class ContinuityTests(unittest.TestCase):
             self.assertEqual(json.loads(parts[1].split("</script>")[0]), self.board)
             self.assertEqual(json.loads(parts[2].split("</script>")[0]), frames)
             (d / "S01.jpg").write_bytes(image.read_bytes())
-            with self.assertRaisesRegex(ValueError, "重复"):
+            with self.assertRaisesRegex(ValueError, "Duplicate"):
                 load_frames(self.board, d)

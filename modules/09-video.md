@@ -1,7 +1,7 @@
-# M09 · 视频制作指令
+# M09 · Video production instructions
 
-从实际首帧或 M08 的计划画面出发，按局部时间分段。每段描述主体动作、方向与速度变化、摄影机、环境反应；给出末帧落点与可剪位置。仅在脸部可见且有表演需求时写表情时间线。静止或纯图形镜头保留明确的静止区。
+Start from the actual first frame or the planned image from M08. Use shot-local time intervals. In each, describe subject action, changes of direction and speed, camera motion, and environmental response. Give the final position and usable cut points. Time facial expressions only when the face is visible and the performance calls for it. Identify areas that stay still in static or graphic shots.
 
-把声音同步点写成独立剪辑备注，除非目标工具明确支持同步控制。为每镜列出一条验收条件和失败时的降级方案。例如复杂的阵列变形可拆为两张同构图关键帧与后期遮罩动画。区分生成素材长度和成片采用时长。
+Put sound sync cues in separate edit notes unless the target tool explicitly supports sync controls. Give each shot an acceptance criterion and a fallback. For instance, a complex array transformation could use two identically framed keyframes and an animated mask in post. Distinguish source clip length from the duration used in the edit.
 
-逐条核对 M06 的镜号、时长与 M07 的出入点。给出完成分数（已交镜数 / 目标镜数）与缺项。需要生成文件时先核实可用工具与输入，无法渲染时明确交付为指令。
+Match every ID and duration against M06 and each in and out point against M07. Report shots delivered over shots requested and list gaps. When files are requested, verify available tools and inputs first. If rendering is unavailable, label the delivery as instructions.

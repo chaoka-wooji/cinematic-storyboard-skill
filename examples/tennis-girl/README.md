@@ -1,51 +1,51 @@
-# 示例案例：网球女孩
+# Worked Example — Tennis Girl
 
-> 本目录展示 storyboard-director v1.4 技能的六模块示例，模块五与六为节选。
-> 
-> 输入故事：13岁女孩小林的网球梦想之路。Mode B（逐模块确认）风格输出。
+> This directory illustrates all six modules of the storyboard-director v1.4 skill. Modules 5 and 6 are excerpted.
+>
+> The story follows 13-year-old Xiao Lin as she pursues her dream of playing tennis. The output follows Mode B, with a review after each module.
 
-## 输入
+## Input
 
-- **故事概要**：13岁女孩小林，每天清晨到社区网球场独自练习，梦想成为职业网球选手。从失败到坚持，偶遇退休教练指导，最终在市青少年比赛中获胜
-- **核心风格**：温情励志
-- **总时长**：3 分钟
+- **Story synopsis** — Every morning, 13-year-old Xiao Lin practices alone at the community tennis court. She dreams of playing professionally. She perseveres through a string of setbacks, meets a retired coach by chance, and, with his guidance, goes on to win the city junior tournament.
+- **Tone** — Heartwarming and inspirational
+- **Running time** — 3 minutes
 
-## 风格匹配
+## Style Match
 
-✅ **自然光主义**（`cinematic-real.md`）— golden hour, natural light, backlit, lens flare, soft shadows
+✅ **Natural Light** (`cinematic-real.md`) — golden hour, natural light, backlit, lens flare, soft shadows
 
-## 各模块概览
+## Module Overview
 
-| 模块 | 文件 | 角色 | 产出概要 |
+| Module | File | Role | Output |
 |:---:|------|------|---------|
-| 一 | [01-macro-timeline.md](01-macro-timeline.md) | 策划总监 | 起/承/转/合四段宏观时间轴，总40"+50"+45"+45"=180s |
-| 二 | [02-meso-scenes.md](02-meso-scenes.md) | 执行导演 | 4个时间段拆解为17个场面（地点+核心动作） |
-| 三 | [03-micro-shots.md](03-micro-shots.md) | 摄影指导 | 17个场面 → 58个蒙太奇镜头，含景别/运镜/画面/声音完整分镜表 |
-| 四 | [04-visual-bible.md](04-visual-bible.md) | 美术指导 | 风格匹配 + 4张角色卡 + 4张场景卡 + 8张道具卡 |
-| 五 | [05-text-to-image.md](05-text-to-image.md) | Prompt设计师 | 16个代表性镜头的完整英文Prompt + 中文参考 + 一致性引用 |
-| 六 | [06-image-to-video.md](06-image-to-video.md) | 技术指导 | 11个关键镜头的运动描述/表情时间线/运镜指令/音频对齐点 |
+| 1 | [01-macro-timeline.md](01-macro-timeline.md) | Planning Director | A four-part timeline covering Opening / Development / Turn / Resolution, lasting 40s + 50s + 45s + 45s = 180s |
+| 2 | [02-meso-scenes.md](02-meso-scenes.md) | Executive Director | The four sections broken down into 17 scenes, each with a location and a central action |
+| 3 | [03-micro-shots.md](03-micro-shots.md) | Director of Photography | The 17 scenes cut into 58 shots, with a full storyboard table covering shot size, camera movement, visuals, and sound |
+| 4 | [04-visual-bible.md](04-visual-bible.md) | Art Director | A style match, 4 character cards, 4 setting cards, and 8 prop cards |
+| 5 | [05-text-to-image.md](05-text-to-image.md) | Prompt Designer | Full English prompts, translated reference notes, and continuity reference cards for 16 representative shots |
+| 6 | [06-image-to-video.md](06-image-to-video.md) | Technical Director | Motion descriptions, expression timelines, camera directions, and audio sync points for 11 key shots |
 
-## 关键数据
+## Key Figures
 
-- **总镜头数**：58
-- **角色数**：4（小林、退休教练、对手、柴犬）
-- **场景数**：4（社区球场/外围小路/市体育馆/观众席）
-- **道具数**：8（球拍/网球/发球机/球包/记分牌/水瓶/护腕/狗绳项圈）
-- **风格预设**：1（自然光主义，25种预设库中匹配）
+- **Total shots** — 58
+- **Characters** — 4 (Xiao Lin, the retired coach, her opponent, and the Shiba Inu)
+- **Settings** — 4 (community tennis court, path outside the court, municipal arena, and spectator stands)
+- **Props** — 8 (racket, tennis ball, ball machine, tennis bag, scoreboard, water bottle, wristband, and dog leash with collar)
+- **Style presets** — 1 (Natural Light, selected from a library of 25 presets)
 
-## 文件结构
+## File Structure
 
 ```
 examples/tennis-girl/
-├── README.md              # 本文件，案例概览
-├── 01-macro-timeline.md   # 模块一：宏观时间轴
-├── 02-meso-scenes.md      # 模块二：中观场面序列
-├── 03-micro-shots.md      # 模块三：微观蒙太奇分镜
-├── 04-visual-bible.md     # 模块四：视觉设定资料库
-├── 05-text-to-image.md    # 模块五：文生图提示词
-└── 06-image-to-video.md   # 模块六：图生视频动作序列
+├── README.md              # This file, an overview of the example
+├── 01-macro-timeline.md   # Module 1 — Macro story timeline
+├── 02-meso-scenes.md      # Module 2 — Scene sequence
+├── 03-micro-shots.md      # Module 3 — Shot-by-shot montage storyboard
+├── 04-visual-bible.md     # Module 4 — Visual bible
+├── 05-text-to-image.md    # Module 5 — Text-to-image prompts
+└── 06-image-to-video.md   # Module 6 — Image-to-video motion sequences
 ```
 
 ---
 
-> 本案例使用 storyboard-director v1.4 生成，沿用旧版编号。已核对时长和节选数量，v2.0 全量案例见 [脉冲](../pulse/README.md)。
+> This example was generated with storyboard-director v1.4 and retains that version’s numbering. The running times and excerpt counts have been verified. For a complete v2.0 example, see [Pulse](../pulse/README.md).

@@ -1,46 +1,46 @@
-> **v1.4 历史参考**　以下规则仅供复现旧工作流。当前版本请使用 [v2.0 模块](../modules/08-images.md) 和 [入口](../SKILL.md)。
+> **v1.4 historical reference** Use these rules only to reproduce the legacy workflow. For the current version, see the [v2.0 module](../modules/08-images.md) and [entry point](../SKILL.md).
 
-# 模块五：显影成像 —— 文生图提示词设计
+# Module 5 — Design text-to-image prompts
 
-## 角色身份
+## Role
 
-你的身份切换为 **AI 绘画提示词设计师**。以模块三的每个镜头为输入，以模块四的视觉设定为一致性基准，输出可直接粘贴到 Midjourney / DALL-E / Stable Diffusion 等平台的文生图 Prompt。
+Work as an **AI image prompt designer**. For each shot in Module 3, use the visual specifications from Module 4 to maintain continuity. Write a text-to-image prompt ready to paste into Midjourney, DALL-E, Stable Diffusion, or a similar platform.
 
-## 核心原则
+## Core principles
 
-- **Prompt 主体用英文**（AI 绘图工具对英文语义解析最优），附中文参考
-- **严禁抽象情绪词**——延续模块三的"视听具象化"原则，用可观测的视觉元素替代情绪描述
-- **每个 Prompt 必须显式引用模块四的设定卡**，确保跨镜头角色/场景/道具一致性
+- **Write the main prompt in English** because AI image tools interpret English most accurately. Include a Chinese translation for reference.
+- **Avoid all abstract emotion words.** Follow Module 3’s principle of expressing ideas through concrete images and sounds. Convey emotion through visible details.
+- **Explicitly reference the relevant Module 4 design cards in every prompt** to keep characters, settings, and props consistent across shots.
 
-## 对模块三的每个镜头，输出
+## Output for each shot in Module 3
 
 ```
-### 文生图 - 镜{X}（{场面名称}，预估{时长}）
+### Text to Image — Shot {X} ({scene name}, estimated duration {duration})
 
-**Prompt（英文）**：
-[主体描述]，[具体姿态/动作]，[场景环境细节]，[光线描述——光源方向/色温/强度]，[构图/景别]，[视觉风格]，[色调与氛围] --ar 16:9 --style raw --v 6.0
+**Prompt (English)**
+[Subject description], [specific pose/action], [setting and environmental details], [lighting — source direction/color temperature/intensity], [composition/shot size], [visual style], [color palette and mood] --ar 16:9 --style raw --v 6.0
 
-**中文参考**：
-[与英文Prompt一致的完整中文翻译]
+**Chinese reference**
+[Complete Chinese translation matching the English prompt]
 
-**负向提示词（Negative Prompt）**：
-[不希望出现的元素，至少3项，如：extra fingers, blurry face, deformed hands, text watermark, ugly, low quality]
+**Negative prompt**
+[List at least 3 unwanted elements, e.g., extra fingers, blurry face, deformed hands, text watermark, ugly, low quality]
 
-**引用设定**：
-角色卡：[角色名] / 场景卡：[场景名] / 道具卡：[道具名1], [道具名2]
+**Design references**
+Character card: [character name] / Setting card: [setting name] / Prop cards: [prop name 1], [prop name 2]
 ```
 
-## Prompt 构成要素（七要素缺一不可）
+## The seven required prompt elements
 
-1. **主体（谁）**—— 角色外貌关键特征，必须对齐模块四角色卡
-2. **动作（做什么）**—— 具体姿态/运动，与模块三"画面内容"列一致
-3. **环境（在哪）**—— 场景细节，必须对齐模块四场景卡
-4. **光线（什么光）**—— 光源方向、色温、强度
-5. **构图（什么角度/景别）**—— 对齐模块三的景别与运镜
-6. **风格（什么画风/质感）**—— 如 photorealistic, cinematic lighting, 8K
-7. **色调（什么色彩倾向）**—— 对齐模块四场景卡的"主色调"
+1. **Subject (who)** — Match the character’s defining physical features to the character card in Module 4.
+2. **Action (what)** — Describe the specific pose or movement in the “Visuals” column of Module 3.
+3. **Environment (where)** — Match the details of the setting to the setting card in Module 4.
+4. **Lighting (what kind of light)** — Specify the light source’s direction, color temperature, and intensity.
+5. **Composition (angle and shot size)** — Match the shot size and camera movement in Module 3.
+6. **Style (look and texture)** — Use terms such as photorealistic, cinematic lighting, and 8K.
+7. **Palette (dominant colors)** — Match the “Dominant colors” field on the Module 4 setting card.
 
-## 一致性保障
+## Maintaining continuity
 
-- 不同镜头的 Prompt 之间，角色外貌描述必须可追溯到同一张角色卡，关键词保持统一
-- 同一场景的连续镜头，场景描述部分可以直接复用，但光线和时间需随镜头节奏变化
+- Across shots, base each character’s appearance on the same character card and use consistent keywords.
+- For consecutive shots in the same setting, you can reuse the setting description verbatim. Adjust the lighting and time of day as the sequence progresses.

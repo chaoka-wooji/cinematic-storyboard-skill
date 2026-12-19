@@ -1,270 +1,270 @@
-# 模块四：铸造模具 —— 视觉设定资料库
+# Module 4 · Visual Bible
 
-> **角色**：美术指导/造型设计师
-> **风格匹配结果**：见下方
+> **Role** — Art director / character designer
+> **Style match** — See below
 
 ---
 
-## 第一步：风格匹配
+## Step 1 — Match the Visual Style
 
-### 匹配流程
+### Matching Process
 
-1. 用户输入核心风格关键词：**"温情励志"**
-2. 遍历 `visual-design/styles/general/` 下 4 个风格文件：
-   - `cinematic-real.md`：关键词「温情」命中「自然光主义」（适用情绪：温情、怀旧、田园诗意） ✅
-   - `animation.md`：未命中 ❌
-   - `painterly.md`：未命中 ❌
-   - `stylized.md`：未命中 ❌
+1. The user supplied the core style keywords **"heartwarming and inspirational"**.
+2. Check all four style files under `visual-design/styles/general/`.
+   - `cinematic-real.md` — "Heartwarming" matches "Natural Light" (suited to warmth, nostalgia, and pastoral lyricism). ✅
+   - `animation.md` — No match ❌
+   - `painterly.md` — No match ❌
+   - `stylized.md` — No match ❌
 
-3. 匹配结果：
+3. Match result
 
 ```
-✅ 风格匹配：自然光主义
-- Prompt 标签：golden hour, natural light, backlit, lens flare, soft shadows
-- 光线特征：纯自然光、逆光/侧逆光、黄金时刻
-- 色调倾向：暖金色、柔和高光
+✅ Matched style: Natural Light
+- Prompt tags: golden hour, natural light, backlit, lens flare, soft shadows
+- Lighting: natural light only, backlighting or three-quarter backlighting, golden hour
+- Palette: warm gold, soft highlights
 ```
 
-> "励志"为叙事基调而非视觉风格，不在预设库匹配范围内，以自然光主义的"温情"方向为主体视觉风格。
+> "Inspirational" describes the narrative tone and falls outside the visual preset library. The warmth of Natural Light sets the visual style for the film.
 
-### 风格生效范围
+### Where the Style Applies
 
-- **模块三**：分镜中光线/色温描述统一使用暖金色（2800K-3500K）、逆光/侧逆光
-- **模块五**：Prompt 第 6 要素「风格」填入 `golden hour, natural light, backlit, lens flare, soft shadows`
-- **模块六**：运镜风格偏柔和、从容，运动节奏与温暖情绪匹配
-
----
-
-## 第二步：视觉设定提取
-
-> 扫描模块三全部 58 个镜头，逐镜提取角色、场景、道具，去重后定义。
+- **Module 3** — Use warm gold (2800–3500 K) and backlighting or three-quarter backlighting consistently in the storyboard's lighting and color temperature descriptions.
+- **Module 5** — Fill in the sixth prompt element, "Style," with `golden hour, natural light, backlit, lens flare, soft shadows`.
+- **Module 6** — Keep camera moves gentle and unhurried, with a rhythm that matches the warmth of the scene.
 
 ---
 
-### 角色卡：小林
+## Step 2 — Extract Visual Details
 
-| 属性 | 设定 |
-|------|------|
-| 姓名/年龄 | 小林，13岁 |
-| 身高/体型 | 约150cm，偏瘦，四肢修长。肩宽约33cm，仍在发育中，骨架纤细但肌肉线条因长期训练已有初步轮廓 |
-| 发型/发色 | 黑色高马尾，发长约35cm至肩胛骨。碎刘海齐眉约1cm厚，鬓角散碎发丝约3-5cm。比赛时用白色发圈束紧，练习时偶有碎发散落 |
-| 脸型 | 鹅蛋脸，下颌线柔和但咬肌因运动习惯微凸。额头饱满，颧骨在流汗时反光明显 |
-| 眉毛 | 自然眉形，眉峰平缓不锐利，眉尾自然收束。颜色深棕近黑，眉间约2cm间距 |
-| 眼睛 | 杏眼，内眼角尖外眼角圆。虹膜深棕近黑，轻微下三白使得专注时眼神格外坚定。上睫毛长而直，下睫毛稀疏 |
-| 鼻子 | 鼻梁挺直，鼻头小巧圆润，鼻翼窄。运动后鼻尖和鼻翼泛红 |
-| 嘴唇 | 上唇薄、下唇略厚（约1.5:2比例）。唇色浅粉，缺水时下唇中间会出现约3mm横向干裂纹。放松时微张约3mm |
-| 肤色 | 基础肤色偏白，但长期户外训练后面部、手臂、小腿比躯干深约1-2个色号。鼻梁和颧骨有细微日晒斑（直径约1mm，3-5个散布）。膝盖肤色最深 |
-| 标志特征 | 左手腕内侧有一颗直径约1.5mm的小黑痣。右膝外侧有约2cm×0.3cm的纵向旧疤痕（浅白色，平整但可见）。左掌心有一道约1.5cm横向细疤（已愈合，淡粉色） |
-| 服装（训练） | 白色网球连衣裙，圆领无袖。领口有一圈约5mm宽的淡蓝色滚边。腰部收褶设计，裙摆A字形长约38cm（大腿中段）。材质为速干涤纶混纺，微透光时可见内衬轮廓。后背有透气网眼拼接 |
-| 服装（训练-汗湿） | 同上，但胸口、腋下、后背有大面积汗渍。湿透区域面料呈半透明，颜色比干燥区域深约2个色度。裙摆边缘偶有汗滴 |
-| 服装（比赛） | 同款白色网球连衣裙，但面料更挺括（洗过多次但比赛前熨过）。左胸有约3cm×2cm的小型学校标志刺绣（红色）。整体颜色比训练服更白净 |
-| 鞋/袜 | 蓝白配色网球鞋（蓝色为主，白色鞋带和鞋底侧边）。白色短筒运动袜，袜口距脚踝约5cm，袜口有两条蓝色细条纹 |
-| 配件 | 左手腕黑色硅胶运动手环（宽约1cm）。白色吸汗护腕（训练和比赛均戴右手腕，宽约7cm）。比赛时头发用白色发圈束马尾 |
-| 核心配色 | 白色 + 浅蓝 + 小麦肤色。整体明快清爽，与暖金色光线形成温暖对比 |
-| 出场镜头 | 镜1-3, 6-7, 10, 13-15, 17-28, 30-31, 33-37, 39-41, 43-45, 47-55, 58 |
+> Review all 58 shots in Module 3. List the characters, settings, and props in each shot, consolidate duplicates, and define each item once.
 
 ---
 
-### 角色卡：退休教练（老人）
+### Character Card — Xiao Lin
 
-| 属性 | 设定 |
+| Attribute | Description |
 |------|------|
-| 姓名/年龄 | 未提及姓名，约65岁，前网球教练 |
-| 身高/体型 | 约172cm，体型偏瘦但不虚弱。肩膀宽阔（过往运动员体格残迹），背部微驼约5°。步态沉稳，每一步落地扎实 |
-| 发型/发色 | 花白短发，发长约3cm，自然向后梳理。两鬓全白，头顶灰白相间。发际线后移约2cm，露出M形额头 |
-| 脸型 | 方脸，下颌角明显。额头三道横纹（中深，约3cm长）。法令纹深约1.5mm，从鼻翼延伸至嘴角下方 |
-| 眉毛 | 浓眉，眉尾夹杂白色。自然状态下眉梢微微下垂，显得和善 |
-| 眼睛 | 单眼皮，眼眶略有凹陷（年龄导致眼窝脂肪减少）。虹膜浅棕色，眼神沉稳。笑时外眼角出现三条鱼尾纹各约1cm |
-| 鼻子 | 鼻梁高挺，鼻头略宽。皮肤毛孔较粗大，鼻翼两侧有细小红血丝 |
-| 嘴唇 | 薄唇，唇色偏淡（年龄导致色素减退）。不说话时自然闭合，嘴角微微向下（并非不开心，只是面部肌肉自然松弛方向） |
-| 肤色 | 偏黄偏暗（亚洲老年男性典型肤色）。手背和额头有老年斑（直径2-5mm，不规则圆形，浅棕色）|
-| 标志特征 | 右眉尾上方有一颗直径约3mm的深色老年斑。双手手指关节粗大（长期握拍导致），但手指灵活性仍然极好 |
-| 服装（日常） | 浅灰色POLO衫（领口松开两颗扣），深卡其色宽松长裤。脚穿米色帆布便鞋，无鞋带 |
-| 配件 | 左手腕一块棕色皮表带手表（表盘直径约3.5cm，白色盘面，无数字只有刻度线）|
-| 核心配色 | 浅灰 + 卡其 + 米色。整体素净低调，不抢视觉焦点 |
-| 出场镜头 | 镜29-32, 34, 42, 45, 56-57 |
+| Name / age | Xiao Lin, 13 |
+| Height / build | About 150 cm tall, slim, with long limbs. Shoulders about 33 cm across. She is still growing, with a delicate frame and the first signs of muscle definition from years of training. |
+| Hair | Black, worn in a high ponytail. About 35 cm long, reaching her shoulder blades. Wispy bangs about 1 cm thick graze her eyebrows. Loose strands at her temples are about 3–5 cm long. She ties her hair back tightly with a white hair tie for matches. A few strands sometimes come loose during practice. |
+| Face | Oval, with a soft jawline and slightly prominent jaw muscles from exertion during training. Full forehead. Her cheekbones catch the light when she sweats. |
+| Eyebrows | Natural shape with a gentle arch and tapered ends. Very dark brown, almost black, with about 2 cm between them. |
+| Eyes | Almond-shaped, with pointed inner corners and rounded outer corners. Very dark brown irises, almost black. A sliver of white below the irises gives her gaze particular resolve when she concentrates. Long, straight upper lashes and sparse lower lashes. |
+| Nose | Straight bridge, small rounded tip, narrow nostrils. The tip and sides of her nose flush after exercise. |
+| Lips | Thin upper lip and slightly fuller lower lip (roughly 1.5:2). Pale pink. When dehydrated, she develops a horizontal crack about 3 mm long in the center of her lower lip. At rest, her lips part by about 3 mm. |
+| Skin tone | Naturally fair. Outdoor training has left her face, arms, and lower legs one to two shades darker than her torso. Three to five faint sun spots, each about 1 mm across, are scattered over the bridge of her nose and cheekbones. Her knees are the most deeply tanned. |
+| Distinguishing marks | A small black mole about 1.5 mm across on the inside of her left wrist. An old vertical scar about 2 cm × 0.3 cm on the outside of her right knee, pale white and flat but visible. A fine horizontal scar about 1.5 cm long across her left palm, healed and pale pink. |
+| Clothing (practice) | Sleeveless white tennis dress with a round neckline edged in pale blue piping about 5 mm wide. Gathered waist and A-line skirt about 38 cm long, reaching mid-thigh. Quick-drying polyester blend. The outline of the lining shows faintly when light passes through the fabric. Breathable mesh panel at the back. |
+| Clothing (practice, sweat-soaked) | Same dress, with large sweat patches across the chest, underarms, and back. Saturated areas turn translucent and appear about two shades darker than the dry fabric. Occasional drops of sweat cling to the hem. |
+| Clothing (match) | Same white tennis dress design, with a crisper finish. The dress has been washed many times and pressed before the match. A small red school emblem about 3 cm × 2 cm is embroidered on the left chest. The white looks brighter and cleaner than on her practice dress. |
+| Shoes / socks | Blue and white tennis shoes, predominantly blue with white laces and white sole edges. Short white athletic socks with cuffs about 5 cm above the ankle and two thin blue stripes around each cuff. |
+| Accessories | Black silicone sports band about 1 cm wide on her left wrist. White sweatband about 7 cm wide on her right wrist for both practice and matches. A white hair tie secures her ponytail during matches. |
+| Core palette | White + light blue + sun-tanned skin. The bright, fresh colors stand out against the warm golden light. |
+| Appears in | Shots 1–3, 6–7, 10, 13–15, 17–28, 30–31, 33–37, 39–41, 43–45, 47–55, 58 |
 
 ---
 
-### 角色卡：对手
+### Character Card — Retired Coach (Older Man)
 
-| 属性 | 设定 |
+| Attribute | Description |
 |------|------|
-| 姓名/年龄 | 未提及姓名，约14岁，短发少女 |
-| 身高/体型 | 约160cm，比小林高出约半头。体格结实，肩宽约38cm，大腿肌肉线条明显 |
-| 发型/发色 | 黑色短发，发长约5cm（耳际）。刘海向后梳，运动时发丝有湿润的尖刺感 |
-| 脸型 | 圆脸偏方，下巴有肉感。额头较窄 |
-| 眼睛 | 内双，虹膜深棕。眼神直接果断，比赛时带着较量的锐利感 |
-| 肤色 | 小麦色（长期户外训练），肤色均匀 |
-| 服装 | 深蓝色网球连衣裙，无袖，裙摆比小林略短约3cm。左腕戴深蓝色吸汗护腕 |
-| 鞋 | 白色网球鞋（全白，鞋底侧边有橙色细条） |
-| 核心配色 | 深蓝 + 白色。与小林的白色形成对比 |
-| 出场镜头 | 镜43, 46, 49, 55 |
+| Name / age | Unnamed, about 65, former tennis coach |
+| Height / build | About 172 cm tall, lean and still strong. Broad shoulders hint at his athletic past. His back stoops slightly, about 5°. He walks at a steady pace, planting each foot firmly. |
+| Hair | Short salt-and-pepper hair, about 3 cm long, brushed naturally back. White at both temples, gray and white on top. The hairline has receded about 2 cm, forming an M across his forehead. |
+| Face | Square, with pronounced angles at the jaw. Three moderately deep horizontal lines about 3 cm long cross his forehead. Nasolabial folds about 1.5 mm deep run from the sides of his nose to just below the corners of his mouth. |
+| Eyebrows | Thick, flecked with white at the ends. The outer tips droop slightly at rest, giving him a kindly expression. |
+| Eyes | Monolids. The eyes are slightly sunken from age-related loss of fat around the sockets. Light brown irises and a steady gaze. When he smiles, three crow's feet about 1 cm long appear at the outer corner of each eye. |
+| Nose | High, straight bridge and slightly broad tip. Large pores and fine red capillaries on either side of the nostrils. |
+| Lips | Thin, pale lips with some age-related loss of pigment. They close naturally when he is silent. The corners turn down slightly because of the way his facial muscles relax, even when he is content. |
+| Skin tone | A muted, slightly dark complexion with yellow undertones, typical of an older Asian man. Light brown age spots on his forehead and the backs of his hands are irregularly rounded, 2–5 mm across. |
+| Distinguishing marks | A dark age spot about 3 mm across above the outer end of his right eyebrow. Years of gripping a racket have thickened the knuckles on both hands, though his fingers remain exceptionally nimble. |
+| Clothing (everyday) | Light gray polo shirt with the top two buttons undone, loose dark khaki trousers, and beige slip-on canvas shoes. |
+| Accessories | Watch on his left wrist with a brown leather strap and a white dial about 3.5 cm across. The dial has tick marks only, without numerals. |
+| Core palette | Light gray + khaki + beige. The understated, neutral colors keep him from drawing the eye away from the main action. |
+| Appears in | Shots 29–32, 34, 42, 45, 56–57 |
 
 ---
 
-### 角色卡（动物）：柴犬
+### Character Card — Opponent
 
-| 属性 | 设定 |
+| Attribute | Description |
 |------|------|
-| 物种/品种 | 柴犬（Shiba Inu），成年，性别未定（外观偏雄性特征） |
-| 体型/体重 | 肩高约38cm，体长约55cm（不含尾），体重约10kg |
-| 毛色/皮毛 | 标准赤柴——身体主色为赤棕色，腹部、四肢内侧、脸颊、尾巴下侧为奶油白。外层毛硬挺直立，内层绒毛浓密柔软。背部有一条约3cm宽的深色毛脊线 |
-| 头部特征 | 三角形立耳（耳尖微圆，耳间距约6cm），吻部中等长度，鼻镜黑色湿润。脸颊白色区域与额部赤色形成清晰的分界线。嘴巴自然闭合时像一个"W"形弧线（柴犬特有的微笑嘴型） |
-| 眼睛 | 深棕色三角形眼（外眼角略上扬），眼白极少。眼神警觉但温驯 |
-| 尾巴 | 标准卷尾——向背部卷曲，尾尖指向身体右侧。尾部毛发浓密蓬松，静止时尾尖轻微颤晃 |
-| 标志特征 | 左耳耳尖内侧有一小撮白色毛（约0.5cm²） |
-| 项圈/配件 | 红色尼龙项圈（宽约2cm），银色圆形狗牌（直径约2.5cm，随动作轻响）。遛狗时用深蓝色尼龙牵引绳（长约1.5m） |
-| 核心配色 | 赤棕色 + 奶油白 + 红色项圈 |
-| 出场镜头 | 镜29, 31-32, 35, 42 |
+| Name / age | Unnamed girl with short hair, about 14 |
+| Height / build | About 160 cm tall, roughly half a head taller than Xiao Lin. Solid build, shoulders about 38 cm across, with clearly defined thigh muscles. |
+| Hair | Short black hair, about 5 cm long, reaching her ears. Bangs swept back. Damp strands form spikes during play. |
+| Face | Round with a slightly square outline, a full chin, and a relatively narrow forehead. |
+| Eyes | Hooded lids with a subtle crease and dark brown irises. Her direct, decisive gaze takes on a sharp competitive edge during the match. |
+| Skin tone | Even tan from long-term outdoor training. |
+| Clothing | Sleeveless dark blue tennis dress. The skirt is about 3 cm shorter than Xiao Lin's. Dark blue sweatband on her left wrist. |
+| Shoes | All-white tennis shoes with a thin orange stripe along the edge of each sole. |
+| Core palette | Dark blue + white. The dark blue contrasts with Xiao Lin's white dress. |
+| Appears in | Shots 43, 46, 49, 55 |
 
 ---
 
-### 场景卡：社区网球场（室外硬地）
+### Character Card (Animal) — Shiba Inu
 
-| 属性 | 设定 |
+| Attribute | Description |
 |------|------|
-| 地点名称 | 社区网球场（室外硬地） |
-| 空间描述 | 标准单打场地（23.77m×8.23m），深蓝色硬地地面，丙烯酸涂层有细砂质感。白色界线宽5cm，边线和底线清晰但略有磨损（底线上有几处颜色变浅的击球印记）。场地围网高3.5m，墨绿色钢网菱形网格约4cm×4cm，底部有约10cm高的水泥踢脚线。场地入口为双扇铁门（墨绿色漆，高2.5m），铰链有锈迹开合时发出干涩声。场边西北角有约2m长木制长椅，椅面深棕色漆已斑驳。练习墙在场地东侧，绿色涂料墙面高3m宽6m，表面布满黄色球印。4根8m高灯柱（金属灰）分布在场地四角外，每根配2盏2000W金卤灯。围网外东侧一排梧桐树（间距约5m），树冠高度约12m |
-| 时间/光线 | 清晨5:30（蓝灰冷调，色温约8000K）→ 日出黄金时刻（暖金，色温2800-3500K）→ 正午（刺眼白光）→ 傍晚（暖橙，色温约2800K）→ 夜间灯光（冷白泛青，金卤灯色温约4000K）。多数训练镜头发生在清晨黄金时刻和傍晚，光线呈暖金色逆光/侧逆光 |
-| 主色调 | 深蓝（地面）+ 墨绿（围网）+ 暖金（晨光/夕阳）+ 冷白泛青（夜间灯光） |
-| 关键环境元素 | 围网外一排梧桐树，黄色发球机，4根金属灰灯柱，木制长椅，绿色练习墙，围网铁门 |
-| 氛围关键词 | 空旷/安静/坚韧/孤独中带有温暖 |
-| 出场场面 | 场面2-12 |
+| Species / breed | Adult Shiba Inu. Sex unspecified, with a somewhat masculine appearance. |
+| Size / weight | About 38 cm at the shoulder, 55 cm long excluding the tail, and 10 kg. |
+| Coat / coloring | Classic red Shiba coloring. Reddish brown body with cream-white fur on the belly, inner legs, cheeks, and underside of the tail. Stiff, upright guard hairs over a dense, soft undercoat. A darker ridge of fur about 3 cm wide runs along the spine. |
+| Head | Upright triangular ears with slightly rounded tips, about 6 cm apart. Medium-length muzzle and a moist black nose. A sharp line separates the white cheeks from the red forehead. When closed, the mouth forms a curved "W," the characteristic Shiba smile. |
+| Eyes | Dark brown, triangular, with slightly upturned outer corners. Very little white shows. Alert but gentle expression. |
+| Tail | Classic curl over the back, with the tip pointing to the dog's right. Thick, fluffy fur. Even at rest, the tip quivers slightly. |
+| Distinguishing marks | A tiny tuft of white fur (about 0.5 cm²) inside the tip of the left ear. |
+| Collar / accessories | Red nylon collar about 2 cm wide with a round silver tag about 2.5 cm across that jingles softly as the dog moves. Dark blue nylon leash about 1.5 m long for walks. |
+| Core palette | Reddish brown + cream white + red collar |
+| Appears in | Shots 29, 31–32, 35, 42 |
 
 ---
 
-### 场景卡：社区网球场外围小路
+### Setting Card — Community Tennis Court (Outdoor Hard Court)
 
-| 属性 | 设定 |
+| Attribute | Description |
 |------|------|
-| 地点名称 | 社区网球场外围小路 |
-| 空间描述 | 网球场围网外侧，一条宽约2.5m的沥青小路。路面灰色，有细碎石纹理。路边有约15cm高的路缘石。小路一侧是球场围网，另一侧是低矮灌木丛（高度约80cm，品种为小叶黄杨）。路灯为黑色金属灯杆（高约4m），灯罩为复古球形乳白玻璃。小路在人经过时会有轻微回声 |
-| 时间/光线 | 清晨（与场内同步），路灯尚未熄灭时在雾中形成光晕。太阳升高后路灯关闭，光影从沥青路面上的斑驳树影切换 |
-| 主色调 | 灰（路面）+ 深绿（灌木）+ 墨绿（围网）+ 暖白（路灯） |
-| 氛围关键词 | 安静/社区日常/偶然 |
-| 出场场面 | 场面1, 9 |
+| Location | Community tennis court (outdoor hard court) |
+| Layout | Regulation singles court (23.77 m × 8.23 m) with a deep blue hard surface and a finely textured, sandy acrylic coating. The white lines are 5 cm wide. Sidelines and baselines are clear but slightly worn, with a few faded ball marks on the baseline. A 3.5 m dark green steel chain-link fence surrounds the court. The diamond openings measure about 4 cm × 4 cm, and a concrete curb about 10 cm high runs along the base. A pair of dark green painted iron gates, 2.5 m high, squeak on rusty hinges as they open and close. A wooden bench about 2 m long stands at the northwest corner of the court, its dark brown seat paint peeling in patches. On the east side is a green practice wall 3 m high and 6 m wide, covered in yellow ball marks. Four metallic gray light poles, each 8 m tall, stand just outside the four corners of the court. Each carries two 2000 W metal halide lamps. Beyond the east fence, a row of plane trees stands at intervals of about 5 m, with crowns reaching about 12 m high. |
+| Time / lighting | 5:30 a.m. (cool blue-gray, about 8000 K) → sunrise golden hour (warm gold, 2800–3500 K) → noon (harsh white light) → evening (warm orange, about 2800 K) → floodlit night (cool white with a greenish cast, metal halide lamps at about 4000 K). Most practice shots take place during morning golden hour or in the evening, with warm golden backlighting or three-quarter backlighting. |
+| Main palette | Deep blue (court) + dark green (fence) + warm gold (morning light / sunset) + cool white with a greenish cast (floodlights) |
+| Key elements | Row of plane trees beyond the fence, yellow ball machine, four metallic gray light poles, wooden bench, green practice wall, iron gates in the fence |
+| Mood keywords | Open / quiet / resilient / warmth in solitude |
+| Appears in | Scenes 2–12 |
 
 ---
 
-### 场景卡：市体育馆网球场（室内）
+### Setting Card — Path Outside the Community Tennis Court
 
-| 属性 | 设定 |
+| Attribute | Description |
 |------|------|
-| 地点名称 | 市体育馆网球场（室内硬地） |
-| 空间描述 | 标准室内网球比赛场地。硬地地面颜色较社区球场略浅（天蓝色），白色界线鲜亮无磨损。看台约200个座位（蓝色塑料折叠椅，6排×约35座），比赛时上座率约30%。天花板高约12m，钢架结构外露，顶部有天窗（可透入自然光，与室内荧光灯混合）。荧光灯管两排×8组，色温约4500K。场地两端有电子记分牌（黑底橙红色LED数字）。球员休息区在裁判椅两侧，各有一把折叠椅、一条白毛巾、两瓶水。场地周围有约2m高的深蓝色围幕 |
-| 时间/光线 | 下午（比赛时段），顶部天窗自然光 + 荧光灯混合照明。整体光线均匀偏冷，但在决胜分时刻有一束阳光从天窗斜射入场内形成戏剧性反差 |
-| 主色调 | 天蓝（地面）+ 深蓝（围幕/座椅）+ 冷白（灯光）+ 暖金（天窗光束） |
-| 关键环境元素 | 电子记分牌，裁判椅（高约2m金属高脚椅），蓝色塑料折叠看台椅，天花板天窗，深蓝色围幕，球员休息区 |
-| 氛围关键词 | 紧张/正式/竞技/决定性 |
-| 出场场面 | 场面13-17 |
+| Location | Path outside the community tennis court |
+| Layout | An asphalt path about 2.5 m wide runs along the outside of the court fence. The gray pavement has a fine gravel texture, with a curb about 15 cm high. The court fence lines one side and low shrubs (littleleaf boxwood, about 80 cm tall) line the other. Black metal streetlamp posts about 4 m high carry vintage spherical shades of milky white glass. Footsteps echo faintly along the path. |
+| Time / lighting | Early morning, in sync with the court. The streetlamps still glow, forming halos in the fog. As the sun rises, the lamps switch off and dappled tree shadows shift across the asphalt. |
+| Main palette | Gray (pavement) + deep green (shrubs) + dark green (fence) + warm white (streetlamps) |
+| Mood keywords | Quiet / everyday neighborhood life / chance encounters |
+| Appears in | Scenes 1, 9 |
 
 ---
 
-### 场景卡：市体育馆观众席
+### Setting Card — Municipal Arena Tennis Court (Indoor)
 
-| 属性 | 设定 |
+| Attribute | Description |
 |------|------|
-| 地点名称 | 市体育馆观众席（角落区域） |
-| 空间描述 | 看台最高层角落，最后一排位置。蓝色塑料折叠椅，椅面宽约40cm。该位置可俯瞰整个场地，但因角度偏斜，看底线时需转头约20°。周围座位稀疏。金属看台台阶有防滑菱形纹理，踩踏时有轻微金属共振声。扶手为不锈钢管（直径约4cm），手感冰凉 |
-| 时间/光线 | 比赛尾声，与场内光线同步。角落光线较暗——天窗光未覆盖此区域，主要依靠天花板荧光灯的间接照明 |
-| 主色调 | 蓝（座椅）+ 金属灰（台阶/扶手）+ 暗调 |
-| 氛围关键词 | 安静/旁观/克制/私密 |
-| 出场场面 | 场面17 |
+| Location | Municipal arena tennis court (indoor hard court) |
+| Layout | Regulation indoor competition court. The sky blue hard surface is slightly lighter than the community court, with bright, unworn white lines. The stands seat about 200 people in six rows of roughly 35 blue plastic folding seats. About 30% of the seats are occupied during the match. The ceiling is about 12 m high, with exposed steel framing and skylights that mix daylight with fluorescent light. Two rows of eight banks of fluorescent tubes provide light at about 4500 K. Electronic scoreboards at both ends of the court display orange-red LED digits against black. A player rest area on each side of the umpire's chair contains a folding chair, a white towel, and two bottles of water. Dark blue curtains about 2 m high surround the court. |
+| Time / lighting | Afternoon match. Daylight from the skylights mixes with fluorescent lighting. The light is generally even and cool, but at match point a shaft of sunlight cuts diagonally across the court through a skylight, creating dramatic contrast. |
+| Main palette | Sky blue (court) + dark blue (curtains / seats) + cool white (lights) + warm gold (shaft of sunlight from the skylight) |
+| Key elements | Electronic scoreboards, umpire's chair (raised metal chair about 2 m tall), blue plastic folding seats in the stands, overhead skylights, dark blue curtains, player rest areas |
+| Mood keywords | Tense / formal / competitive / decisive |
+| Appears in | Scenes 13–17 |
 
 ---
 
-### 道具卡：Wilson网球拍
+### Setting Card — Municipal Arena Stands
 
-| 属性 | 设定 |
+| Attribute | Description |
 |------|------|
-| 名称 | Wilson网球拍（小林的） |
-| 材质/颜色 | 碳纤维拍框，黑白涂装（拍喉处黑色为主，拍框外侧白色为主）。聚酯硬线（黄色），竖线16根横线19根。拍柄黑色合成胶皮，表面有菱形防滑纹理 |
-| 尺寸 | 标准成人拍长68.5cm，拍面100平方英寸（645cm²），拍柄周长4 1/4英寸（约10.8cm）。拍框厚度约2.2cm |
-| 细节 | 拍喉处有蓝色Wilson "W" logo（约3cm×3cm）。拍柄底盖有红色W标志。拍框顶部有几道长度不等的新旧擦痕——最长一道约2cm在11点钟位置（硬地摩擦痕迹，白色碳纤维露出）。拍线在甜区位置有轻微磨损起毛。拍柄胶皮在小林拇指接触位置颜色比其他区域略深 |
-| 出场镜头 | 镜7, 13-18, 24, 31, 34, 40-41, 55 |
+| Location | Municipal arena stands (corner section) |
+| Layout | A corner seat in the last row of the uppermost tier. The blue plastic folding seats are about 40 cm wide. The entire court is visible from here, though the oblique angle requires a head turn of about 20° to see the baseline. Few nearby seats are occupied. The metal steps have a nonslip diamond pattern and ring faintly underfoot. The stainless steel tube handrail, about 4 cm in diameter, feels cold to the touch. |
+| Time / lighting | End of the match, in sync with the court. The corner is dimmer because the skylight does not reach it. Most of its light comes indirectly from the overhead fluorescents. |
+| Main palette | Blue (seats) + metallic gray (steps / handrail) + subdued tones |
+| Mood keywords | Quiet / observant / restrained / private |
+| Appears in | Scene 17 |
 
 ---
 
-### 道具卡：网球
+### Prop Card — Wilson Tennis Racket
 
-| 属性 | 设定 |
+| Attribute | Description |
 |------|------|
-| 名称 | 标准网球（多颗） |
-| 材质/颜色 | 橡胶内胆 + 黄色毛毡外层。表面毛毡纤维约2mm长，新球毛毡均匀密集，旧球有磨损区域（毛毡变薄露出橡胶底色）。白色曲线接缝线（两条对称S形） |
-| 尺寸 | 直径约6.54-6.86cm（标准），重量约56-59.4g |
-| 细节 | 新球：毛毡饱满，黄色鲜艳，球罐刚取出带有轻微橡胶气味。旧球（训练用）：部分区域毛毡磨平泛灰，弹性减弱。比赛用球：黄色鲜亮，毛毡均匀，接缝线清晰。决胜分那个球在落地瞬间会在白线上留下直径约3cm的椭圆形球印 |
-| 出场镜头 | 镜8-9, 11, 13, 15-16, 25, 35-36, 41-42, 46, 50, 52-53 |
+| Name | Xiao Lin's Wilson tennis racket |
+| Materials / colors | Carbon fiber frame with a black and white finish, mostly black at the throat and mostly white around the outside of the head. Stiff yellow polyester strings, 16 mains and 19 crosses. Black synthetic rubber grip with a nonslip diamond texture. |
+| Dimensions | Standard adult length of 68.5 cm, head size of 100 in² (645 cm²), and grip circumference of 4¼ in (about 10.8 cm). Frame thickness about 2.2 cm. |
+| Details | Blue Wilson "W" logo (about 3 cm × 3 cm) at the throat. Red W on the butt cap. Several old and new scuffs of varying lengths along the top of the frame. The longest, about 2 cm at the 11 o'clock position, exposes white carbon fiber where the racket scraped the hard court. The strings are slightly worn and frayed at the sweet spot. The grip is a little darker where Xiao Lin's thumb rests. |
+| Appears in | Shots 7, 13–18, 24, 31, 34, 40–41, 55 |
 
 ---
 
-### 道具卡：发球机
+### Prop Card — Tennis Balls
 
-| 属性 | 设定 |
+| Attribute | Description |
 |------|------|
-| 名称 | 黄色发球机（Lobster品牌风格） |
-| 材质/颜色 | ABS工程塑料外壳，明黄色（类似交通锥的亮黄色）。顶部出球口为黑色橡胶。底部有四个黑色橡胶脚垫。控制面板为灰色，有旋钮和数字显示屏 |
-| 尺寸 | 约50cm长×40cm宽×45cm高。出球口直径约10cm。电源线长约5m，黑色橡胶外皮 |
-| 细节 | 外壳有几处轻微划痕和蹭痕（长期搬运使用）。出球口附近有黄色绒毛残留（来自网球的毛毡磨损）。操作面板上有"Speed""Feed Rate""Oscillation"三个旋钮。启动后黄色指示灯闪烁→常亮。工作时发出持续低频电机嗡鸣和定时气动射球的"砰"声（每次间隔约3-5秒） |
-| 出场镜头 | 镜6, 8, 11, 16, 25, 28 |
+| Name | Standard tennis balls (multiple) |
+| Materials / colors | Rubber core + yellow felt covering. The felt fibers are about 2 mm long, dense and even on new balls. Older balls have worn patches where the felt has thinned enough to reveal the rubber underneath. White curved seams form two symmetrical S shapes. |
+| Dimensions | Standard diameter of about 6.54–6.86 cm, weight about 56–59.4 g. |
+| Details | New balls have thick, bright yellow felt and smell faintly of rubber straight out of the can. Old practice balls have flat, grayish patches of felt and less bounce. Match balls are bright yellow, with even felt and distinct seams. When the ball lands on match point, it leaves an oval mark about 3 cm across on the white line. |
+| Appears in | Shots 8–9, 11, 13, 15–16, 25, 35–36, 41–42, 46, 50, 52–53 |
 
 ---
 
-### 道具卡：网球包
+### Prop Card — Ball Machine
 
-| 属性 | 设定 |
+| Attribute | Description |
 |------|------|
-| 名称 | 网球包（小林的） |
-| 材质/颜色 | 黑色防水尼龙面料，表面有细密的600D防撕裂纹理。正面有蓝色Wilson刺绣logo |
-| 尺寸 | 约75cm长×30cm宽×35cm高（可容纳2-3把球拍的大号球包） |
-| 细节 | 双肩背带设计，背带为黑色尼龙织带（宽约5cm，有灰色泡沫填充）。主仓拉链为蓝色。侧面有独立鞋仓。包底部有一处约5cm的灰色蹭痕。拉链头上有约3cm的蓝色尼龙拉绳 |
-| 出场镜头 | 镜1-2, 6-7 |
+| Name | Yellow ball machine (Lobster style) |
+| Materials / colors | Engineering-grade ABS plastic housing in bright yellow, like a yellow traffic cone. Black rubber launch port on top. Four black rubber feet underneath. Gray control panel with knobs and a digital display. |
+| Dimensions | About 50 cm long × 40 cm wide × 45 cm high. Launch port about 10 cm in diameter. Power cord about 5 m long with a black rubber sheath. |
+| Details | A few light scratches and scuffs on the housing from years of use and transport. Yellow fuzz from worn tennis ball felt clings near the launch port. The control panel has three knobs labeled "Speed," "Feed Rate," and "Oscillation." On startup, the yellow indicator flashes → glows steadily. A continuous low motor hum accompanies the pneumatic thump of each ball launch, about every 3–5 seconds. |
+| Appears in | Shots 6, 8, 11, 16, 25, 28 |
 
 ---
 
-### 道具卡：记分牌
+### Prop Card — Tennis Bag
 
-| 属性 | 设定 |
+| Attribute | Description |
 |------|------|
-| 名称 | 手动翻页记分牌 |
-| 材质/颜色 | 金属框架（深灰色），塑料分数牌为白色底+黑色数字 |
-| 尺寸 | 约宽60cm×高40cm。每张分数牌约15cm×12cm |
-| 细节 | 裁判椅旁的独立记分牌。操作人员手动翻转金属牌更新比分。翻动时发出"咔嗒"金属撞击声。显示格式：局分（上排，大字）+ 小分（下排，小字） |
-| 出场镜头 | 镜48 |
+| Name | Xiao Lin's tennis bag |
+| Materials / colors | Black waterproof nylon with a fine 600D ripstop weave. Blue Wilson logo embroidered on the front. |
+| Dimensions | About 75 cm long × 30 cm wide × 35 cm high. Large enough for two to three rackets. |
+| Details | Two backpack straps of black nylon webbing about 5 cm wide, padded with gray foam. Blue zipper on the main compartment. Separate shoe compartment on the side. A gray scuff about 5 cm long on the bottom of the bag. A blue nylon cord about 3 cm long hangs from the zipper pull. |
+| Appears in | Shots 1–2, 6–7 |
 
 ---
 
-### 道具卡：水瓶 / 护腕 / 狗绳与项圈
+### Prop Card — Scoreboard
 
-| 属性 | 设定 |
+| Attribute | Description |
 |------|------|
-| 名称 | 水瓶（小林的） |
-| 材质/颜色 | 透明塑料运动水壶，淡蓝色瓶盖和喷嘴。瓶身有刻度线（ml标记） |
-| 尺寸 | 约高22cm，直径7cm，容量750ml |
-| 细节 | 瓶身有轻微划痕和雾化（长期使用）。喝水时需咬住喷嘴向外拉出约1cm开启。水从嘴角溢出时会顺着下巴滑落 |
-| 出场镜头 | 镜48 |
-
-| 属性 | 设定 |
-|------|------|
-| 名称 | 吸汗护腕（小林的） |
-| 材质/颜色 | 白色纯棉毛巾布，表面有细密的毛圈纹理 |
-| 尺寸 | 宽约7cm，周长约22cm |
-| 细节 | 右手腕佩戴。吸汗后面料颜色变深，在眉骨擦拭后会留下一道湿痕 |
-| 出场镜头 | 镜47 |
-
-| 属性 | 设定 |
-|------|------|
-| 名称 | 狗绳与项圈（柴犬用） |
-| 材质/颜色 | 项圈：红色尼龙（宽约2cm），银色金属扣和D环。狗牌：银色圆形不锈钢（直径约2.5cm），有刻字。牵引绳：深蓝色尼龙织带（长约1.5m，宽约1.5cm），黑色塑料手柄 |
-| 细节 | 项圈在柴犬颈部自然贴合（约35cm颈围）。狗牌随狗的动作轻碰项圈发出清脆"叮铃"声 |
-| 出场镜头 | 镜29, 31-32, 42 |
+| Name | Manual flip scoreboard |
+| Materials / colors | Dark gray metal frame with white plastic scorecards and black numerals. |
+| Dimensions | About 60 cm wide × 40 cm high. Each scorecard measures about 15 cm × 12 cm. |
+| Details | Freestanding scoreboard beside the umpire's chair. An attendant flips the metal plates by hand to update the score. Each flip produces a metallic click. The top row shows games in large numerals and the bottom row shows points in smaller numerals. |
+| Appears in | Shot 48 |
 
 ---
 
-## 质量自查
+### Prop Card — Water Bottle / Sweatband / Leash and Collar
 
-- [x] 模块三中出现的所有角色均已定义（小林、教练、对手、柴犬） ✅
-- [x] 模块三中出现的所有场景均已定义（社区球场/小路/体育馆/观众席） ✅
-- [x] 模块三中出现的所有道具均已定义（球拍/网球/发球机/球包/记分牌/水瓶/护腕/狗绳项圈） ✅
-- [x] 每个设定卡精确到颜色、材质、尺寸 ✅
-- [x] 风格匹配结果清晰标注，光线/色调参数可供模块五/六统一引用 ✅
+| Attribute | Description |
+|------|------|
+| Name | Xiao Lin's water bottle |
+| Materials / colors | Clear plastic sports bottle with a pale blue cap and spout. Volume markings in mL along the side. |
+| Dimensions | About 22 cm high, 7 cm in diameter, 750 mL capacity. |
+| Details | Slight scratches and clouding from long use. To open the bottle, she bites the spout and pulls it out about 1 cm. Water spilling from the corner of her mouth runs down her chin. |
+| Appears in | Shot 48 |
+
+| Attribute | Description |
+|------|------|
+| Name | Xiao Lin's sweatband |
+| Materials / colors | White, pure cotton terry cloth with dense, fine loops. |
+| Dimensions | About 7 cm wide and 22 cm in circumference. |
+| Details | Worn on the right wrist. The fabric darkens as it absorbs sweat and leaves a damp streak when she wipes it across her brow bone. |
+| Appears in | Shot 47 |
+
+| Attribute | Description |
+|------|------|
+| Name | Shiba Inu's leash and collar |
+| Materials / colors | Red nylon collar about 2 cm wide with a silver metal buckle and D-ring. Round, engraved silver-colored stainless steel tag about 2.5 cm in diameter. Dark blue nylon webbing leash about 1.5 m long and 1.5 cm wide, with a black plastic handle. |
+| Details | The collar sits comfortably around the dog's neck (circumference about 35 cm). The tag taps against the collar as the dog moves, making a clear, light jingle. |
+| Appears in | Shots 29, 31–32, 42 |
+
+---
+
+## Quality Checklist
+
+- [x] All characters from Module 3 are defined (Xiao Lin, the coach, the opponent, and the Shiba Inu). ✅
+- [x] All settings from Module 3 are defined (community court, path, arena, and stands). ✅
+- [x] All props from Module 3 are defined (racket, tennis balls, ball machine, tennis bag, scoreboard, water bottle, sweatband, leash and collar). ✅
+- [x] Each card specifies exact colors, materials, and dimensions. ✅
+- [x] The style match is clearly marked, with consistent lighting and color parameters for Modules 5 and 6 to reference. ✅

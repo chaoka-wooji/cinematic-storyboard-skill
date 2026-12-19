@@ -1,15 +1,15 @@
-# 叙事选择
+# Choosing a narrative structure
 
-按观众需要获得的信息选择结构，给每次转折一个能在画面中指认的证据。
+Choose a structure based on what the audience needs to learn. Give each turn visible evidence.
 
-| 任务 | 结构 | 剪辑测试 |
+| Task | Structure | Editing test |
 |---|---|---|
-| 人物作出选择 | 三幕、起承转合或成长旅程 | 去掉中段挫折后选择是否仍成立？若是，重建因果 |
-| 延迟揭示 | 非线性或反转 | 二刷能否在开头找回公平线索？ |
-| 两条线汇合 | 平行叙事 | 每次切回时，另一条线改变了什么预期？ |
-| 建立记忆 | 环形叙事 | 同一构图在结尾获得何种新含义？ |
-| 解释产品 | 问题、操作、可见结果 | 结果是否直接来自展示的操作？ |
-| 讲抽象概念 | 概念递进或视觉联想 | 从个体到系统、从点到面，前态怎样产生后态？ |
-| 音乐驱动 | 乐句、变奏、回归 | 副歌重复时哪一项视觉规则升级？ |
+| A character makes a choice | Three acts, opening/development/turn/resolution, or a coming-of-age journey | Would the choice still make sense without the setback in the middle? If so, rebuild the chain of cause and effect. |
+| Delay a reveal | Nonlinear structure or reversal | On a second viewing, can the audience find a fair clue at the beginning? |
+| Bring two threads together | Parallel storytelling | At each return, how has the other thread changed expectations? |
+| Make an image memorable | Circular narrative | What new meaning does the original framing acquire at the end? |
+| Explain a product | Problem, action, visible result | Does the demonstrated action directly produce the result? |
+| Express an abstract idea | Conceptual progression or visual association | From individual to system or point to plane, how does each state produce the next? |
+| Follow music | Phrase, variation, return | Which visual rule develops when the chorus repeats? |
 
-短片可只保留一次变化。例如一个窗口始终不动，窗外四季替换，最后一只手从窗内伸到雪中。开场提出空间关系，结尾用动作改变关系。
+One change may be enough for a short. A window holds still as the seasons turn outside. At the end, a hand reaches out into the snow. The opening establishes a spatial relationship and the final action changes it.

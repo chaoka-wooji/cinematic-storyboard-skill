@@ -1,21 +1,21 @@
 {
-  "title": "一口风",
+  "title": "A Puff of Wind",
   "ratio": "9:16",
   "duration_ms": 8000,
   "coverage": "full",
   "loop": true,
   "brief": {
-    "goal": "让静音刷屏的观众一眼看懂，风把同一枚实心圆片吹成了透亮的泡泡，风停后它又落回原状。",
-    "given": ["8 秒竖屏 MG", "全程无声", "一镜到底", "圆片受风变成泡泡再复原", "首尾无缝循环", "只交付可续作的 JSON 制作包，不生成图片或视频"],
-    "assumed": ["手机观看", "1080×1920 像素、25 fps", "二维矢量平涂，不加标题或标识"],
-    "pending": ["成片尺寸、配色与帧率可在续作时调整"],
-    "source": "情节来自委托。全部形状为本案原创设计，无外部图片、视频、音源或品牌素材。"
+    "goal": "Viewers scrolling with the sound off should see at a glance that the wind blows a solid disc into a translucent bubble. When the wind dies down, the same disc settles back into its original shape.",
+    "given": ["8-second vertical motion graphic", "Silent throughout", "One continuous shot", "Wind transforms the disc into a bubble and the disc returns to its original form", "Seamless loop", "Deliver only a JSON production package that others can build on. Do not generate images or video."],
+    "assumed": ["Mobile viewing", "1080×1920 pixels at 25 fps", "Flat 2D vector art without titles or logos"],
+    "pending": ["Frame size, palette and frame rate can change in a later revision"],
+    "source": "The story comes from the brief. All shapes are original designs for this project. No external images, video, audio or brand assets are used."
   },
   "direction": {
-    "idea": "让颜色退到圆周去。左边的风线刚碰到圆片，迎风面便压扁，随后深色背景透过中央，左上亮弧显出膜的曲率。落下时，颜色重新填满圆片。",
-    "choice": "留下同一条完整外缘，观众能追踪这枚圆片。为避免透明阶段被看成圆环，加一条偏心亮弧和半透明内膜。",
-    "opening": "第一秒，三道短风线从左侧追上圆片，圆片随即收窄。",
-    "return": "泡泡在上方悬起，向左下回落时实心颜色回填，再次向右经过中线时已没有高光或风线。"
+    "idea": "Draw the color out to the rim. As the wind lines from the left touch the disc, the edge facing the wind flattens. The dark background then shows through the center, and a bright arc at upper left reveals the curve of the film. Color fills the disc again as it falls.",
+    "choice": "Keep the outer contour intact so viewers can follow the same disc throughout. An off-center highlight and a translucent film help the bubble read as a sphere instead of a ring.",
+    "opening": "In the first second, three short wind lines catch up with the disc from the left. The disc immediately narrows.",
+    "return": "The bubble hangs in the air, then fills with solid color as it falls down and left. By the time it crosses the centerline heading right again, the highlight and wind lines are gone."
   },
   "format": {
     "canvas_px": [1080, 1920],
@@ -24,27 +24,27 @@
     "source_ms": 8000,
     "use_ms": 8000,
     "audio_tracks": 0,
-    "coordinates": "原点在左上，向右、向下为正，单位为像素。时间区间左闭右开。"
+    "coordinates": "Measure in pixels from the top left. Positive x runs right and positive y runs down. Time intervals include the start and exclude the end."
   },
   "art": {
-    "style": "极简矢量构图，沿用大面积留白与单一强调色，去掉写实质感、投影和透视。画面上、下各留至少四分之一净空。",
-    "palette": "深靛底 #101D38 占画面至少 84%，薄荷青 #52E3CB 为主体，暖白 #FFFAE8 仅用于风线和反光，占比低于 1%。",
+    "style": "Minimal vector composition with generous negative space and a single accent color. Avoid realistic textures, drop shadows and perspective. Leave at least a quarter of the frame clear at both the top and the bottom.",
+    "palette": "Deep indigo #101D38 covers at least 84% of the frame. Mint #52E3CB is the subject color. Reserve warm white #FFFAE8 for wind lines and reflections, covering less than 1% of the frame.",
     "layers_back_to_front": ["BG", "WIND", "DISC", "GLINT"],
-    "type": "全程无字，无基线或字幕层。",
-    "mask": "外轮廓为唯一母形，沿轮廓向内 12 px 是不透明边缘。仅调整其内部填色的透明度，反光裁切在母形内。"
+    "type": "No text, baseline or subtitle layer at any point.",
+    "mask": "Use the outer contour as the sole master shape. Keep the outermost 12 px inside the contour opaque. Vary only the opacity of the interior fill and clip the reflection to the master shape."
   },
   "assets": {
-    "BG": "全画幅 #101D38 纯色背景，固定不动。",
-    "DISC": "唯一的薄荷青 #52E3CB 圆片，初始直径 324 px，边缘与内部同色。风碰到左缘才允许变形；内膜透明度最低 12%，轮廓始终闭合，回落后恢复实心。",
-    "WIND": "三条暖白细弧，4 px 圆头，弧长依次 86、146、62 px。左侧来风时向右上方掠过，接触圆片后沿边缘散开消失。",
-    "GLINT": "左上单条暖白反光弧，10 px 圆头。以水平向右为 0°、顺时针为正，覆盖 212° 至 252°，半轴各比外轮廓小 30 px。仅内膜变透时显现。"
+    "BG": "Static, full-frame solid #101D38 background.",
+    "DISC": "A single mint #52E3CB disc, initially 324 px in diameter, with a matching rim and fill. Deform it only once the wind touches the left edge. Keep the film at or above 12% opacity and the outline closed throughout. Restore the solid fill as the disc settles.",
+    "WIND": "Three thin warm white arcs with 4 px round-capped strokes, measuring 86, 146 and 62 px along their paths. Sweep them up and right from the left, then let them fan out along the disc's edge after contact and fade away.",
+    "GLINT": "A single warm white highlight arc at upper left with a 10 px round-capped stroke. Measure clockwise from 0° pointing right. Draw the arc from 212° to 252°, with each semiaxis 30 px shorter than the corresponding outer semiaxis. Show it only as the film turns translucent."
   },
   "arc": [
-    {"start_ms": 0, "end_ms": 1200, "evidence": "左侧风线抵住外缘，实心圆横向压窄。", "emotion": "平静转为期待", "cause": "风压让外缘蓄力。", "sound": "静默"},
-    {"start_ms": 1200, "end_ms": 2800, "evidence": "轮廓突然撑开，中心透出底色，左上出现反光。", "emotion": "意外", "cause": "膜鼓起，圆片获得浮力。", "sound": "静默"},
-    {"start_ms": 2800, "end_ms": 4000, "evidence": "完整泡泡缓缓升至最高点，直径占画宽 56%。", "emotion": "轻盈", "cause": "风线已散，上升速度减至零。", "sound": "静默"},
-    {"start_ms": 4000, "end_ms": 6800, "evidence": "泡泡向左下落，膜色加深，高光隐去，触及原高度后微微压扁。", "emotion": "释然", "cause": "轻微过冲引出回弹。", "sound": "静默"},
-    {"start_ms": 6800, "end_ms": 8000, "evidence": "实心轮廓回圆，沿水平轴轻漂至中线。", "emotion": "安静等待下一阵风", "cause": "连续横漂带入下一轮。", "sound": "静默"}
+    {"start_ms": 0, "end_ms": 1200, "evidence": "Wind lines press against the left edge, squeezing the solid disc horizontally.", "emotion": "Calm gives way to anticipation", "cause": "Wind pressure builds tension in the rim.", "sound": "Silence"},
+    {"start_ms": 1200, "end_ms": 2800, "evidence": "The outline springs open, the background shows through the center and a highlight appears at upper left.", "emotion": "Surprise", "cause": "The film balloons out and the disc becomes buoyant.", "sound": "Silence"},
+    {"start_ms": 2800, "end_ms": 4000, "evidence": "The fully formed bubble rises gently to its peak, reaching a diameter of 56% of the frame width.", "emotion": "Weightlessness", "cause": "The wind lines have dispersed and the upward speed drops to zero.", "sound": "Silence"},
+    {"start_ms": 4000, "end_ms": 6800, "evidence": "The bubble drifts down and left. The film deepens in color, the highlight fades and the disc flattens slightly as it reaches its starting height.", "emotion": "Relief", "cause": "A slight overshoot sets up the rebound.", "sound": "Silence"},
+    {"start_ms": 6800, "end_ms": 8000, "evidence": "The solid disc rounds out and drifts horizontally to the centerline.", "emotion": "Quiet anticipation of the next gust", "cause": "The uninterrupted sideways drift carries into the next loop.", "sound": "Silence"}
   ],
   "shots": [
     {
@@ -52,19 +52,19 @@
       "start_ms": 0,
       "end_ms": 8000,
       "assets": ["BG", "WIND", "DISC", "GLINT"],
-      "purpose": "目光从左侧风线转到圆片受压处，再跟随连续的青色外缘读出实心、透明、实心三态。",
-      "camera": "正面固定正交视图，全程无推拉、平移、摇移或切镜。圆片由画宽 30% 扩至约 56%，主体始终完整入画。",
-      "first": "F000，位于 (540,1060) 的实心正圆，直径 324 px，无风线、无反光，正向右漂移 18.85 px/s。",
-      "last": "F199，7960 ms，圆心约 (539.25,1060)，实心正圆直径 324 px，无风线、无反光，正向右漂移约 18.81 px/s。下一采样回到 F000。",
+      "purpose": "Draw the eye from the wind lines on the left to the point of compression. Let the viewer follow the unbroken mint rim as the disc goes from solid to translucent and back.",
+      "camera": "Locked, straight-on orthographic view. No dolly moves, zooms, tracking, pans or cuts. The disc grows from 30% to about 56% of frame width and stays fully in frame.",
+      "first": "F000. A solid circle centered at (540,1060), diameter 324 px, drifts right at 18.85 px/s. No wind lines or reflection.",
+      "last": "F199 at 7960 ms. A solid circle centered near (539.25,1060), diameter 324 px, drifts right at about 18.81 px/s. No wind lines or reflection. The next sample is F000.",
       "beats": [
-        [800, "圆片向右轻漂。160 ms 起三条风线由左边界依次进入，中心线前端于 800 ms 抵达圆片左缘约 (389,1060)。"],
-        [1200, "迎风侧内收，圆片横向压至 266 px、纵向伸至 352 px，风线沿轮廓上下分开。"],
-        [2800, "母形向右上方撑开，风线到 1600 ms 已消失。内膜变透，亮弧随之显现，2800 ms 时成为完整泡泡。"],
-        [4000, "透明泡泡再上升 100 px，轮廓慢慢舒展至直径 604 px，视线停在左上亮弧。"],
-        [5400, "保持透亮 1400 ms，泡泡向左下漂回，直径轻收至 552 px。"],
-        [6800, "向下落至原高度下方 12 px，内膜回填至实心，亮弧消失，外缘短暂横向压宽。"],
-        [7200, "回弹 12 px，恢复直径 324 px，回到原高度，保留水平漂移。"],
-        [8000, "仅沿水平轴向右轻漂，与下一轮起始位置和速度衔接。"]
+        [800, "The disc drifts gently right. Starting at 160 ms, three wind lines enter in sequence from the left edge. At 800 ms the tip of the middle line reaches the disc's left edge near (389,1060)."],
+        [1200, "The windward edge gives way. The disc narrows to 266 px and stretches to 352 px tall as the wind lines split above and below it along the contour."],
+        [2800, "The master shape expands up and right. The wind lines are gone by 1600 ms. The film turns translucent and the highlight emerges, completing the bubble by 2800 ms."],
+        [4000, "The translucent bubble rises another 100 px, slowly expanding to a diameter of 604 px. The eye settles on the highlight at upper left."],
+        [5400, "Keep the bubble translucent for 1400 ms as it drifts down and left, shrinking slightly to a diameter of 552 px."],
+        [6800, "The bubble drops 12 px below its starting height. The film fills back in, the highlight vanishes and the disc briefly flattens and widens."],
+        [7200, "Bounce back up 12 px to the starting height and restore the 324 px diameter while maintaining the horizontal drift."],
+        [8000, "Drift gently to the right with no vertical motion. Match the position and velocity at the start of the next loop."]
       ],
       "motion": {
         "columns": ["ms", "dx_px", "cy_px", "width_px", "height_px", "fill_pct", "glint_pct"],
@@ -79,37 +79,37 @@
           [7200,0,1060,324,324,100,0],
           [8000,0,1060,324,324,100,0]
         ],
-        "interpolation": "以秒 t 计算圆心水平坐标 x = 540 + 12 sin(πt/2) + dx。各列关键值用保形分段三次 Hermite 插值，首末导数取零。8000 ms 为虚拟边界，不输出该帧。"
+        "interpolation": "With t in seconds, calculate the horizontal position of the center as x = 540 + 12 sin(πt/2) + dx. Use shape-preserving piecewise cubic Hermite interpolation for the key values in each column, with zero derivatives at both endpoints. Treat 8000 ms as a virtual boundary and omit that frame from the export."
       },
-      "sound": "0–8000 ms 全程静默，不建立声音轨道。以 800 ms 风触、1200 ms 蓄力、4000 ms 滞空和 6800 ms 回弹标记视觉节奏。",
+      "sound": "Silence throughout 0–8000 ms. Create no audio track. Set the visual rhythm with wind contact at 800 ms, compression at 1200 ms, suspension at 4000 ms and rebound at 6800 ms.",
       "transition": {
         "to": "S01",
-        "anchor": "圆心高度 1060 px、直径 324 px、实心青色、深靛底、向右漂移。循环边界两侧的瞬时速度均为 6π px/s。",
-        "cut": "唯一的播放接缝位于 F199 与下一轮 F000 之间。圆心按正常帧间距向右约 0.75 px，下一阵风尚未入画。直接循环，无叠化、补帧或音桥。",
-        "risk": "若将虚拟 F200 一并输出，首帧会连续出现两次。",
-        "fallback": "裁到 200 帧。若漂移抖动，用同一正弦表达式重算整段水平位移，再核查 F198、F199、F000、F001。"
+        "anchor": "Center at y = 1060 px, diameter 324 px, solid mint against deep indigo, drifting right. Instantaneous velocity is 6π px/s on both sides of the loop boundary.",
+        "cut": "The only seam runs from F199 to F000 of the next loop. The center moves about 0.75 px right over a normal frame interval, before the next gust enters. Loop directly without a dissolve, extra frames or a sound bridge.",
+        "risk": "Exporting the virtual F200 would show the opening frame twice in a row.",
+        "fallback": "Trim to 200 frames. If the drift jitters, recalculate the horizontal motion throughout using the same sine expression, then check F198, F199, F000 and F001 again."
       },
-      "image": "首帧 F000，9:16 竖屏 1080×1920，正视极简二维矢量平涂，纯深靛 #101D38 背景，唯一一枚薄荷青 #52E3CB 实心正圆，圆心 (540,1060)，直径 324 像素。无风线、高光、文字、纹理、投影或其他物体。",
-      "image_peak": "F100，9:16 竖屏 1080×1920，正视二维矢量，纯深靛 #101D38 背景。唯一的泡泡居于 (600,800)，直径 604 像素。薄荷青 #52E3CB 边缘向内宽 12 像素，同色内膜不透明度 12%，左上距外缘 30 像素有一段 40 度的暖白反光弧，圆头宽 10 像素。无风线、文字、投影、其他气泡。",
-      "image_last": "F199，9:16 竖屏 1080×1920，正视极简二维矢量平涂，纯深靛 #101D38 背景，仅一枚薄荷青 #52E3CB 实心正圆，圆心 (539.25,1060)，直径 324 像素。无风线、高光、文字、纹理、投影或其他物体。",
-      "video": "8 秒 9:16 竖屏无声二维 MG，1080×1920，25 fps，正视固定一镜到底。纯深靛 #101D38 背景始终静止。0–0.8 秒，圆心 (540,1060) 的单枚薄荷青 #52E3CB 实心圆片直径 324 像素，向右轻漂，三道暖白风线从左吹来。0.8–1.2 秒，受风横向压窄。1.2–2.8 秒，风线沿边散尽，圆片向右上撑成泡泡，边缘保持 12 像素实色，内膜不透明度降至 12%，左上出现暖白亮弧。2.8–4 秒，泡泡减速上升到 (600,800)，直径 604 像素。4–5.4 秒，泡泡保持透亮向左下回落。5.4–6.8 秒，收小并填实，亮弧消失，略压扁。6.8–7.2 秒，回弹成直径 324 像素正圆。7.2–8 秒，沿 y=1060 轻漂向右，末次采样圆心 (539.25,1060)，下一帧接开场。无分裂、破裂、切镜、文字或背景运动。",
-      "acceptance": "只有一条主体外轮廓，风线先接触才出现形变，完整透亮状态持续 2.6 秒。逐帧检查接缝无停顿或闪白。",
-      "fallback": "若形变产生双圆，使用单个椭圆路径绑定内描边，单独为内部填色与反光弧设置透明度关键帧。"
+      "image": "Opening frame F000, vertical 9:16 at 1080×1920. Straight-on, minimal flat 2D vector art. Solid deep indigo #101D38 background with a single solid mint #52E3CB circle centered at (540,1060), diameter 324 px. No wind lines, highlights, text, textures, drop shadows or other objects.",
+      "image_peak": "F100, vertical 9:16 at 1080×1920. Straight-on 2D vector art on a solid deep indigo #101D38 background. One bubble centered at (600,800), diameter 604 px. A mint #52E3CB rim extends 12 px inward around a film of the same color at 12% opacity. At upper left, a 40-degree warm white highlight arc sits 30 px inside the outer edge with a 10 px round-capped stroke. No wind lines, text, drop shadows or other bubbles.",
+      "image_last": "F199, vertical 9:16 at 1080×1920. Straight-on, minimal flat 2D vector art. Solid deep indigo #101D38 background with a single solid mint #52E3CB circle centered at (539.25,1060), diameter 324 px. No wind lines, highlights, text, textures, drop shadows or other objects.",
+      "video": "8-second silent 2D motion graphic, vertical 9:16 at 1080×1920, 25 fps. One continuous locked shot, straight on. The solid deep indigo #101D38 background stays still. From 0–0.8 s, one solid mint #52E3CB disc, diameter 324 px, drifts gently right from (540,1060) as three warm white wind lines sweep in from the left. From 0.8–1.2 s, the wind squeezes the disc horizontally. From 1.2–2.8 s, the wind lines disperse along the rim and the disc expands up and right into a bubble. The 12 px rim stays opaque as the film drops to 12% opacity and a warm white highlight arc appears at upper left. From 2.8–4 s, the bubble slows as it rises to (600,800), reaching a diameter of 604 px. From 4–5.4 s, it stays translucent and floats down and left. From 5.4–6.8 s, it shrinks, fills in and flattens slightly as the highlight disappears. From 6.8–7.2 s, it springs back into a circle 324 px in diameter. From 7.2–8 s, it drifts gently right along y=1060. The last sample is centered at (539.25,1060) and the next frame is the opening frame. No splitting, bursting, cuts, text or background motion.",
+      "acceptance": "The subject has a single outer contour. Deformation starts only after wind contact. The bubble stays fully translucent for 2.6 seconds. Check the seam frame by frame for pauses or white flashes.",
+      "fallback": "If the deformation produces two circles, use one ellipse path with an inside stroke. Keyframe the opacity of the interior fill and highlight arc separately."
     }
   ],
   "review": {
-    "seam_check": "F198、F199、F000、F001 的计划横坐标依次为 538.496、539.247、540、540.753 px。接缝附近持续向右，没有重复采样。",
-    "basis": "仅按计划关键帧与时码纸面推演。未生成图像、视频或音频。",
-    "coverage": "目标 8000 ms，分镜排期 8000 ms，1/1 镜，静帧提示 1/1 镜，运动指令 1/1 镜。无外部素材依赖。",
-    "continuity": "800 ms 接触后才受压。2800–5400 ms 把薄膜亮弧留足 65 帧，避免瞬间被误读为圆环。6800 ms 恢复全实心，7200 ms 恢复正圆。无镜间切点，唯有 S01 回到自身。",
-    "pending": "后续制作后再验收实际无声、透明膜可读性与连续三轮回放的帧间位移。"
+    "seam_check": "The planned x coordinates for F198, F199, F000 and F001 are 538.496, 539.247, 540 and 540.753 px respectively. Motion continues to the right across the seam with no duplicate sample.",
+    "basis": "This review is based solely on the planned keyframes and timecodes. No images, video or audio have been generated.",
+    "coverage": "Target duration 8000 ms. Storyboard duration 8000 ms. Shots covered 1/1, still prompts 1/1, motion instructions 1/1. No external assets required.",
+    "continuity": "Compression begins after contact at 800 ms. From 2800–5400 ms, the highlight on the film stays visible for 65 frames so the bubble is easy to distinguish from a ring. The disc is fully opaque by 6800 ms and circular by 7200 ms. There are no cuts between shots. S01 loops back to itself.",
+    "pending": "After production, verify that the output is silent, the translucent film reads clearly and the frame-to-frame motion stays smooth over three consecutive loops."
   },
   "state": {
     "revision": "v1.0",
-    "locked": ["S01 单镜覆盖 0–8000 ms", "竖屏 MG、无声、受风变泡泡后复原、首尾循环"],
-    "confirmed": "仅委托明确给定的限制已确认。M01–M09 均有初稿，具体美术和运动曲线待复核。",
-    "changed": ["建立 S01 及 BG、WIND、DISC、GLINT 四项资产与循环边界。"],
-    "review": ["S01 改尺寸时同步调整风线接触位置、反光弧半轴与三条静帧提示。改帧率时同步重算末帧和接缝位移。"],
-    "next": "续作时保留 v1.0，另存新版本并沿用 S01。按改动同步 motion、beats、transition 与提示词，复核时长和循环。无需外部素材。"
+    "locked": ["S01 covers 0–8000 ms in one shot", "Silent vertical motion graphic in a seamless loop. Wind turns the disc into a bubble and the disc returns to its original form."],
+    "confirmed": "Only the constraints specified in the brief are confirmed. M01–M09 are drafted. Art direction and motion curves await review.",
+    "changed": ["Defined S01, the four assets BG, WIND, DISC and GLINT, and the loop boundary."],
+    "review": ["If S01 changes size, update the wind contact point, the highlight arc's semiaxes and all three still prompts. If the frame rate changes, recalculate the last frame and the displacement across the seam."],
+    "next": "Keep v1.0 and save further work as a new revision with the same S01 ID. Update motion, beats, transition and prompts together, then check the duration and loop. No external assets required."
   }
 }

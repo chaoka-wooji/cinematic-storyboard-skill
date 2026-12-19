@@ -1,14 +1,14 @@
-# 生成方式与平台适配
+# Adapting to generation tools
 
-先写不带供应商参数的核心提示词，再按可用工具组织输入。记录目标工具、已核实的能力、素材缺口与后期事项。用户指定平台时核对其当前工具接口或官方说明，未知时保留纯文本。不要猜测版本号、种子、权重、时长上限或一定支持的控制项。
+Write the core prompt without vendor parameters, then organize inputs for the available tool. Record the tool, verified capabilities, missing assets, and postproduction work. When the user specifies a platform, check its current interface or official documentation. Use plain text where capabilities are unknown. Never guess version numbers, seeds, weights, duration limits, or supported controls.
 
-| 输入 | 输出组织 | 能力不足时 |
+| Input | How to describe it | Fallback |
 |---|---|---|
-| 纯文本 | 主体、环境、动作顺序、机位、终态与限制 | 先制作关键帧 |
-| 单图 | 指定首图，强调运动和不变区域 | 将静态构图展开为文字 |
-| 首尾双图 | 校准两端比例和主体身份，指定中间路径 | 单图驱动加后期匹配剪辑 |
-| 参考图 | 按身份、构图、材质分别注明用途与优先级 | 重复可见的识别特征 |
-| 多镜头 | 全局约束加每镜局部描述与切点 | 分镜独立生成，保留前镜末帧参考 |
-| 视频参考 | 标记允许变化的层、保留的动作与时段 | 提取允许使用的关键帧再分镜制作 |
+| Text | Subject, environment, ordered action, camera, final state, and constraints | Make keyframes first |
+| One image | Name the first frame and emphasize motion and areas that remain fixed | Describe the composition in words |
+| First and last images | Align proportions and identity at both ends and specify the path between them | Animate from one image and match the cut in post |
+| Reference images | Assign a purpose and priority to each for identity, composition, or material | Repeat visible identifying traits |
+| Multiple shots | Global constraints plus shot-specific descriptions and cuts | Generate separately and retain each outgoing frame as a reference |
+| Video reference | Mark editable layers, movements to preserve, and time ranges | Extract permitted frames and work shot by shot |
 
-Midjourney 类参数式界面把经确认的画幅参数置于末尾。自然语言图像工具将画幅写入可用尺寸设置，正文保留构图约束。扩散工作流有独立负面输入时单列排除项。图生视频工具若不支持声音或精确时间点，把相应要求作为剪辑备注。涉及精确文字和品牌标志时保留可编辑的后期图层。
+In parameter-based interfaces such as Midjourney, put the verified aspect ratio parameter last. In natural-language image tools, use available size settings for aspect ratio and keep composition constraints in the prompt. Separate exclusions in diffusion workflows that offer a negative input. Where image-to-video tools lack audio or precise timing controls, put these requirements in edit notes. Keep exact text and logos on editable layers in post.

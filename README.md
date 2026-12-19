@@ -1,59 +1,59 @@
 # Cinematic Storyboard Skill
 
-**Storyboard Director v2.1** · 从一句创意到一份能检查时长、逐镜修改、离线预演的分镜方案。
+**Storyboard Director v2.1.0** turns an idea into a storyboard you can time, revise shot by shot, and preview offline.
 
-[使用入口](SKILL.md) · [12 秒品牌片](examples/pulse/README.md) · [8 秒竖屏循环](examples/loop/board.json) · [数据格式](schemas/board.md) · [MIT](LICENSE)
+[Skill instructions](SKILL.md) · [12-second brand film](examples/pulse/README.md) · [8-second vertical loop](examples/loop/board.json) · [Data format](schemas/board.md) · [Release notes](CHANGELOG.md) · [MIT license](LICENSE)
 
-## v2.1 · 用两场戏试一次改镜
+## Try a continuity edit across two scenes
 
-> 为一部 60 分钟的电影做分镜。按场设置节奏，检查角色知道了什么、道具到了谁手里，以及前面埋的线索在哪里得到回应。给可跳转的文字预演，保留有表演价值的长镜。无需出图。
+> Storyboard a 60-minute film. Set the pacing by scene, track what each character knows and who holds each prop, and show where earlier clues pay off. Give me a navigable text preview. Keep long takes that serve the performance. No images needed.
 
-[《替班》样例](examples/key/board.json) 用四镜演示这套检查。S02 的钥匙交到小岑手中，S03 清晨她独自来到店门前。把 S03 的 expect 改为“师傅手里”，检查器会指出入镜状态冲突。还原后可在预演中试以下操作。
+The four shots in [Covering the Shift](examples/key/board.json) demonstrate the checks. Xiao Cen takes the key in S02 and arrives alone at the shop the next morning in S03. In a copy, change the value of `Key` under S03's `expect` to `"With the master"`. The validator will flag a conflict at the start of the shot. Restore `"With Xiao Cen"`, then try these steps in the viewer.
 
-- 筛选“节奏待看”，查看 S02 第 4 秒的候选切点。S03 保留回望空巷的等待。
-- 展开“伏笔与回收”，从空钩跳到开门，核对问题与答案。
-- 展开“跨场状态”，沿钥匙转手和小岑的认知变化回看原镜。
-- 按场跳转、搜索对白、倍速播放、导出审阅标记。无需图片或联网服务。
+- Filter by **Review pacing** to inspect a possible cut four seconds into S02. S03 holds as Xiao Cen looks back down the empty alley.
+- Open **Setups and payoffs** to jump from the empty hook to the door opening. Check whether the ending answers the question.
+- Open **Continuity** to follow the key and see when Xiao Cen learns she will open the shop alone.
+- Jump between scenes, search dialogue, change playback speed, and export review marks. All work offline without images.
 
-详见 [字段和复核规则](schemas/continuity.md)。
+See the [continuity fields and review rules](schemas/continuity.md).
 
-## 先试一个镜头
+## Try a motion graphics brief
 
-> 使用 storyboard-director 做一条 12 秒的品牌 MG。让一颗蓝点的一次撞击引发十二颗点的接力，最后成为字标的句点。16:9，无旁白。给完整制作包、可续作 JSON 和离线预演。
+> Use storyboard-director for a 12-second brand film. A blue dot lands and sets off a relay of twelve dots before becoming the period after the wordmark. Use 16:9 with no voice-over. Deliver a full production package, editable project JSON, and an offline preview.
 
-| 时码 | 画面与声音 | 为什么在这里切 |
+| Time | Picture and sound | Why cut here? |
 |---|---|---|
-| 0–2.4s | 蓝点悬停、落下、压扁 | 在最大压缩时交接，让敲击声延续到下一镜 |
-| 2.4–3.9s | 反弹并扩散成圆环 | 位置不变，径向运动转成顺时针接力 |
-| 3.9–8.2s | 十二声木音逐点传递，只留顶部一点 | 停顿后重复开场动作 |
-| 8.2–12s | 蓝点落成句点，字标显现 | 留 2.3 秒读完整字标 |
+| 0–2.4 s | A blue dot hovers, falls, and flattens | Cut at maximum compression. Let the impact ring into the next shot. |
+| 2.4–3.9 s | The dot rebounds and spreads into a ring | Keep the center fixed as radial movement becomes a clockwise relay. |
+| 3.9–8.2 s | Twelve wooden taps travel around the ring. Only the top dot remains. | Pause before repeating the opening action. |
+| 8.2–12 s | The dot lands as a period and the wordmark appears | Leave 2.3 seconds to read the complete wordmark. |
 
-[查看四镜的关键帧与视频指令](examples/pulse/board.json)。可继续输入「只改 S03，节奏更紧，保留切入切出位置与总长」。沿用镜号，检查两侧交接，另存修订版。
+[See all four shots and their keyframe and video instructions](examples/pulse/board.json). Try asking “Tighten the rhythm of S03 only. Keep its in and out points and the total runtime.” Keep the same ID, check both transitions, and save a new revision.
 
-## 安装
+## Install
 
-将整个仓库放到工具可发现的技能目录，文件夹名用 `storyboard-director`。例如在支持项目级 `.agents/skills` 的环境中，从项目根目录运行以下命令。
+Place the entire repository in a skill directory your host recognizes. Name its folder `storyboard-director`. For hosts supporting project-level `.agents/skills`, run this from your project root.
 
 ```sh
 git clone https://github.com/chaoka-wooji/cinematic-storyboard-skill.git .agents/skills/storyboard-director
 ```
 
-其他目录可按宿主配置替换，例如 `~/.claude/skills/storyboard-director` 或 `~/.qoder/skills/storyboard-director`。已克隆的用户先保留本地更改，在仓库中运行 `git pull --ff-only`。手动下载请保留相对目录，只复制 SKILL.md 会丢失模块、模板和脚本。
+Adapt the path for other hosts, such as `~/.claude/skills/storyboard-director` or `~/.qoder/skills/storyboard-director`. For an existing clone, save local changes first and run `git pull --ff-only` inside the repository. When downloading manually, preserve the directory structure. The entry file depends on modules, templates, and scripts.
 
-## 选择交付范围
+## Choose a workflow
 
-| 需要什么 | 怎样提问 |
+| Workflow | Example request |
 |---|---|
-| A 快速生成 | “直接做 30 秒剧情分镜，包含声音和剪辑点。” 默认按要求交付，完整制作包才需要所有模块 |
-| B 分步确认 | “每一步等我确认，先做简报。” |
-| C 创意探索 | “先给三个不同方向，暂不拆镜。” |
-| D 局部执行 | “沿用这份分镜，仅补第 5–8 镜的视频指令。” |
+| A · Direct delivery (default) | “Storyboard a 30-second narrative with sound and cut points.” Only a full production package requires every module. |
+| B · Step-by-step approval | “Wait for approval at each step. Start with the brief.” |
+| C · Creative exploration | “Give me three distinct directions. Hold off on shot design.” |
+| D · Targeted work | “Use this board and add video instructions only for shots 5–8.” |
 
-[九步流程](SKILL.md) 从简报、创意、叙事、美术、场面节奏进入镜头、连续性、关键帧和视频指令。支持 [7 种类型及混合模式](modes/profiles.md)。按需读取叙事、摄影、艺术、剪辑、动效与声音六类参考，含 [25 种视觉预设](knowledge/art.md)。[生成适配](adapters/generation.md) 分离画面描述、平台参数和后期任务。制作指令可交给其他工具，仓库本身不调用付费生成接口。
+The [nine steps](SKILL.md) cover the brief, concept, story, art direction, scene rhythm, shot design, continuity, keyframes, and video direction. Choose from [seven profiles or combine them](modes/profiles.md). The references cover narrative, cinematography, art, editing, motion, and sound, including [25 visual presets](knowledge/art.md). [Tool adaptation](adapters/generation.md) separates visual descriptions, platform parameters, and postproduction work. You can use the instructions in other tools. The repository makes no paid generation API calls.
 
-## 本地检查与预演
+## Validate and preview locally
 
-以仓库根目录为工作目录，使用 Python 3.9+ 标准库。下列命令将覆盖同名导出文件。
+Run these commands from the repository root using Python 3.9 or later. Only the standard library is required. Existing exports with the same names will be overwritten.
 
 ```sh
 mkdir -p outputs
@@ -63,14 +63,18 @@ python3 scripts/board.py examples/loop/board.json --html outputs/loop.html
 python3 -m unittest discover -s tests -v
 ```
 
-打开导出的 HTML 即可播放。进度条按成片时间定位，支持跳镜、首尾帧查看、提示词复制、明暗切换和审阅状态导出。没有图片时展示动作文字。可选择镜号命名的本地 PNG、JPEG 或 WebP 关键帧，如 `S01.png` 与 `S01-end.png`。在页面选择的图片仅供本次查看。显式追加 `--frames 本地目录` 可把已有图片嵌入 HTML。用导出的审阅 JSON 重新生成页面即可恢复标记。预演为无声静帧序列，声音以时间提示呈现。
+Open an exported HTML file to play the board. Scrub the timeline, jump to a shot, compare its first and last frames, copy prompts, switch themes, and export review marks. With no images, the viewer displays action text. Sound cues appear as timed notes in a silent preview.
 
-检查脚本会拒绝重复镜号、空隙或重叠、时长错误、无效引用、缺失交接和全量包缺失的提示词。它无法判断实际画面的运动、表演和节奏是否自然。剪辑前请复核关键帧与实际音轨。
+You can load local PNG, JPEG, or WebP files named by shot ID, such as `S01.png` and `S01-end.png`, for the current tab. Add `--frames DIRECTORY` when exporting to embed existing images in the HTML. Rebuild from the exported review JSON to restore your marks.
 
-## 从 v1.4 迁移
+The validator rejects duplicate shot IDs, gaps, overlaps, incorrect durations, broken references, missing transitions, and missing prompts in full packages. Review keyframes and actual audio before editing. Motion, performance, and rhythm still require human judgment.
 
-旧模块一至六依次对应 M03、M05、M06、M04、M08、M09。美术提前到分镜前，新加 M01 简报、M02 创意和 M07 连续性。旧路径保留历史规则，运行时以 [SKILL.md](SKILL.md) 的 v2 导航为准。[网球女孩](examples/tennis-girl/README.md) 保留旧编号，58 镜共 180 秒，提示词为 16 镜图像与 11 镜视频节选。
+## Migrating from v1.4
 
-## 贡献
+The original six modules map to M03, M05, M06, M04, M08, and M09 respectively. Art direction now precedes shot design. M01 adds the brief, M02 creative direction, and M07 continuity. The legacy paths preserve historical rules. Follow the v2 workflow in [SKILL.md](SKILL.md) for new work.
 
-公开示例请使用可分享的原创或获授权素材。私人项目放在本地 projects 目录，导出放在 outputs 目录。提交前检查暂存文件和差异，忽略规则无法保护已追踪文件或识别写在正文里的密钥。
+[Tennis Girl](examples/tennis-girl/README.md) retains its original numbering and runs for 180 seconds across 58 shots. Its prompt excerpts cover 16 image shots and 11 video shots.
+
+## Contributing
+
+Use original or properly licensed material that you can share publicly. Keep private projects in `projects/` and exports in `outputs/` locally. Inspect staged changes and diffs before committing. Ignore rules cannot protect tracked files or detect secrets embedded in text.

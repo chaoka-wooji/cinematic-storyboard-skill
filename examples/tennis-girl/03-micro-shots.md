@@ -1,220 +1,220 @@
-# 模块三：注入灵魂 —— 微观蒙太奇分镜
+# Module 3 · Shot-by-Shot Montage Storyboard
 
-> **角色**：摄影指导/分镜师
-> **镜头语法参考**：`story-framework/reference/camera-grammar.md`
-> **风格基准**：自然光主义（golden hour, natural light, backlit, soft shadows，暖金色调）
-> **总时长**：3 分钟（180 秒）
-
----
-
-## 起（00:00-00:40）| 情绪：孤寂中的专注
-
-### 时间段 起 — 场面 1 分镜拆解：社区网球场外小路 — 小林走向球场
-
-| 镜号 | 景别 | 运镜 | 画面内容 | 声音设计 | 时长 |
-|:---:|------|------|---------|---------|:---:|
-| 1 | WS 远景 | 固定 | 天光未亮，灰蓝色薄雾笼罩空无一人的社区道路。路灯杆上的灯仍亮着，光晕在雾中扩散。远处，一个小小的身影（小林）背着大号网球包，从画面右侧走入。包几乎和她一样高。 | 环境：远处零星鸟鸣、晨风穿过树叶沙沙声。BGM：极轻的钢琴单音，延音踏板踩住。 | 5s |
-| 2 | MS 中景 | 固定 | 侧面跟拍角度切换：小林的双脚入画——白色网球鞋踩在沥青路面上，鞋底与地面摩擦发出轻微"沙沙"声。左脚鞋带有一截松散，随步伐摆动。 | Foley：脚步摩擦沥青声（沙——沙——），网球包内球拍轻微碰撞闷响。环境：远处一只狗的低吠。 | 4s |
-| 3 | CU 特写 | 固定 | 小林的脸——侧光来自路灯光，光线勾勒出下颌线但面部大半在暗处。鼻尖微红（清晨凉意），嘴唇紧抿，眼睛直视前方。眼神平静但透着一股不说话的坚决。 | BGM：钢琴加入第二个音，构成小二度音程（微妙张力）。环境音减弱。 | 3s |
-
-> 场面时长小计：12s
-
-### 时间段 起 — 场面 2 分镜拆解：社区网球场 — 进入球场、摆放器材
-
-| 镜号 | 景别 | 运镜 | 画面内容 | 声音设计 | 时长 |
-|:---:|------|------|---------|---------|:---:|
-| 4 | WS 远景 | 缓慢 Pan 右 | 球场的全景横摇：墨绿色围网占满前景，菱形网格模糊。焦点在围网后的深蓝色硬地场地上。白色界线在晨光中泛着微弱的反光。场地空旷，练习墙在画面最右端。 | 环境：球场特有的空旷回声，远处汽车驶过的低频嗡鸣（渐弱消失）。 | 5s |
-| 5 | MS 中景 | 固定 | 小林推开围网铁门——金属铰链发出"吱——"干涩长音。门反弹合拢时"铛"一声闷响。她走进场内，网球包带从肩膀上滑落，左手接住。 | Foley：铁门铰链干涩长音（吱——）、门合拢闷响（铛）、包带滑落布料摩擦声。 | 3s |
-| 6 | FS 全景 | 固定（微俯） | 小林蹲在底线后，从包中取出黄色发球机。双手抱住机器底座，膝盖蹬地发力搬运至对面底线。放定后弯腰插电源线，按开关——机器嗡声启动，黄色指示灯闪烁。 | Foley：机器底座触地闷响、电源线塑料插头"咔嗒"入座。道具声：发球机电机嗡鸣启动（低频持续）。 | 4s |
-| 7 | MCU 近景 | 固定 | 小林取球拍——手指拉开球拍套拉链（"嗤——"），握住碳纤维拍柄抽出。拍框在晨光中呈现哑光黑白涂装。她单手甩了甩拍子，腕部转动两下试手感。 | Foley：拉链滑开、球拍抽出时与包内壁摩擦、空气划过拍线的细微"嗡"。 | 3s |
-
-> 场面时长小计：15s
-
-### 时间段 起 — 场面 3 分镜拆解：社区网球场 — 开始挥拍练习
-
-| 镜号 | 景别 | 运镜 | 画面内容 | 声音设计 | 时长 |
-|:---:|------|------|---------|---------|:---:|
-| 8 | CS 牛仔镜头 | 固定 | 小林站底线后，双脚与肩同宽，重心微沉。发球机"砰"一声射出第一颗球——她转肩引拍，右臂后拉至最大角度，左手前指来球方向。晨光（黄金时刻初段，色温约3500K）从她右侧斜射过来，在地面拖出一道长影。 | 道具声：发球机射球——"砰"（气动压缩声），球飞行呼啸。BGM：钢琴单音节奏开始规律化。 | 4s |
-| 9 | MS 中景 | 缓慢 Dolly In | 小林向前挥拍——身体重心从左腿转移至右腿，髋部旋转带动肩部。球拍面以约45°角迎向飞来的黄球。"啪"——球与拍线碰撞，声音清脆但略带闷（未击中甜区）。球飞回对面，但轨迹偏左，落入单打边线外侧。 | 击球声："啪"（非甜区击球声，偏闷）。球落地：弹跳声在空旷场地形成回声。 | 3s |
-| 10 | CU 特写 | 固定 | 小林的眼睛——球飞出后，她的视线紧追球的轨迹。球落在线外的一瞬，她的瞳孔微微缩动，下眼睑轻微收紧。但只持续半秒，随即眼轮匝肌放松，眼神恢复平静。嘴唇张开约2mm，呼出一口白气（清晨低温）。 | BGM：钢琴在球出界瞬间有一个极轻的不协和音，随即回到主音。呼吸声：一口白气的微弱呼气声。 | 3s |
-| 11 | WS 远景 | 缓慢 Dolly Out | 俯瞰角度：小林在画面中央重新摆好预备姿势，发球机再次射出下一颗球。整个球场把她框在正中心，围网外的梧桐树叶在晨风中轻轻摆动。天空从深灰蓝逐渐向暖橙过渡。 | 环境：风声渐起，梧桐叶"沙沙"响。旁白（VO）切入："每天太阳升起之前，这里已经有一个女孩。" | 3s |
-
-> 场面时长小计：13s | 起阶段累计：40s
+> **Role** — Director of photography / storyboard artist
+> **Camera grammar reference** — `story-framework/reference/camera-grammar.md`
+> **Style baseline** — Natural Light (golden hour, natural light, backlighting, soft shadows, and warm golden tones)
+> **Running time** — 3 minutes (180 seconds)
 
 ---
 
-## 承（00:40-01:30）| 情绪：挫折 → 坚持
+## Opening (00:00-00:40) | Mood — Focus in solitude
 
-### 时间段 承 — 场面 4 分镜拆解：社区网球场 — 发球失败
+### Section 1 (Opening) — Scene 1 shot breakdown — Path outside the community tennis court — Xiao Lin walks to the court
 
-| 镜号 | 景别 | 运镜 | 画面内容 | 声音设计 | 时长 |
+| Shot | Shot size | Camera movement | Visuals | Sound design | Duration |
 |:---:|------|------|---------|---------|:---:|
-| 12 | MS 中景 | 固定（微仰）| 太阳已升高，光线变为明显的暖金色（黄金时刻鼎盛，色温约2800K）。小林站在底线后，左手托球至胸前，右手握拍自然下垂。她抬头看了一眼对面场地，喉结位置轻微滚动（吞咽）。 | 环境：比开场时更暖的环境光，远处有晨跑者的脚步声（渐近→渐远）。 | 2s |
-| 13 | FS 全景 | 固定 | 小林抛球——球从左手垂直上升约2.5m，她同时屈膝下蹲，右臂向后拉拍。球到最高点停顿瞬间，她蹬地起跳，右臂快速向前挥出。但拍面接触角度偏了约10°——球拍框而非拍面击中球。球以异常角度飞向球网，"噗"一声打在网带上，沿网格滚落。 | 击球声（拍框触球）："噗"（钝响）。球触网："嗒"（打击声），滚落时尼龙网线弹颤音。 | 3s |
-| 14 | CU 特写 | 手持（微晃） | 小林的双手——球拍握柄在指间，指节因过分用力而泛白。右手拇指在拍柄胶皮上来回搓动（约2次/秒，焦虑小动作）。左手无意识地揪了揪裙摆褶皱。 | Foley：手指搓胶皮的细微摩擦声（叽——叽——）。呼吸声：一次较深的吸气（鼻吸），节奏略快。 | 3s |
-| 15 | MCU 近景 | 固定 | 小林弯腰捡起滚回脚边的球。弯腰动作中，一缕碎发从耳后滑落遮住右眼。她把球在掌心握了握（用握力感知球压），然后重新走回底线。 | Foley：球从地面拾起的轻响、球在掌心被握紧的轻微"吱"声（橡胶与皮肤摩擦）。 | 2s |
+| 1 | WS wide shot | Static | Before dawn, gray-blue mist hangs over an empty neighborhood street. The streetlights are still on, their halos diffusing through the mist. In the distance, a tiny figure (Xiao Lin) enters from frame right with an oversized tennis bag on her back. The bag is almost as tall as she is. | Scattered birdsong in the distance. A morning breeze rustles the leaves. A single, very soft piano note rings out with the sustain pedal held down. | 5s |
+| 2 | MS medium shot | Static | Cut to a side angle following Xiao Lin’s stride. Her feet enter the frame, white tennis shoes brushing softly against the asphalt. A loose end of the lace on her left shoe swings with each step. | Foley captures the soft scuff, scuff of shoes on asphalt and the muffled knock of rackets inside the bag. A dog barks low in the distance. | 4s |
+| 3 | CU close-up | Static | Xiao Lin’s face. Light from a streetlamp catches her jaw in profile, leaving most of her face in shadow. The tip of her nose is pink from the morning chill. Lips pressed tight, she looks straight ahead. There’s a quiet resolve in her steady gaze. | A second piano note forms a minor second, adding a hint of tension. Ambient sound recedes. | 3s |
 
-> 场面时长小计：10s
+> Subtotal: 12s
 
-### 时间段 承 — 场面 5 分镜拆解：社区网球场 — 连续回球失误
+### Section 1 (Opening) — Scene 2 shot breakdown — Community tennis court — Entering the court and setting up
 
-| 镜号 | 景别 | 运镜 | 画面内容 | 声音设计 | 时长 |
+| Shot | Shot size | Camera movement | Visuals | Sound design | Duration |
 |:---:|------|------|---------|---------|:---:|
-| 16 | MS 中景 | 固定 | 发球机连续射出三球——小林挥拍三次。第一球：拍面过早闭合，球打向地面。第二球：挥拍过晚，球从拍面上方飞过。第三球：全力挥出却完全打空，身体因力量落空失去平衡踉跄两步。 | 击球声渐次变化：第一球——地面反弹闷响。第二球——空气切割呼啸。第三球——挥空后拍框在空气中"嗡"一声。BGM：钢琴节奏被打乱，出现不规则的休止。 | 4s |
-| 17 | FS 全景 | 固定 | 球拍从她汗湿的手中脱出，在空中旋转两圈半，"咔嗒"落在硬地上，弹跳一下后滑行约1.5m停下。小林站在原地，双臂自然下垂，手掌张开——手指在微微发抖。阳光照在她后背上，球衣肩胛骨位置有一小片汗渍。 | Foley：球拍脱手——空中旋转（呼啸）、落地（咔嗒+弹跳）、滑行（硬地摩擦"叽——"）。BGM：完全静止，2拍空白。 | 3s |
-| 18 | CU 特写 | 固定 | 落在地上的球拍——拍框顶部有一道2cm长的擦痕（新鲜），下方地面有一滴透明液体坠落砸开微小水花（汗滴）。拍弦在阳光下投出细密的网格阴影。 | 环境音放大：球场外的风声突然变得清晰。汗滴落地——极细微的"嗒"。 | 3s |
+| 4 | WS wide shot | Slow pan right | Pan across the court. Dark green chain-link fencing fills the foreground, its diamond mesh out of focus. Focus rests on the deep blue hard court beyond. The white lines glint faintly in the morning light. The court is deserted, with a practice wall at the far right of frame. | The hollow echo of an empty court. The low hum of a passing car fades into the distance. | 5s |
+| 5 | MS medium shot | Static | Xiao Lin pushes open the iron gate. The metal hinges give a long, dry creak. The gate springs shut with a muffled clang. As she walks onto the court, the bag strap slips off her shoulder. She catches it with her left hand. | Foley picks up the drawn-out creak of the hinges, the dull clang of the closing gate, and the rustle of fabric as the strap slips. | 3s |
+| 6 | FS full shot | Static (slight high angle) | Crouched behind the baseline, Xiao Lin takes a yellow ball machine out of her bag. She grasps the base with both hands, pushes up through her legs, and carries it to the opposite baseline. She sets it down, bends to plug in the power cord, and flips the switch. The machine hums to life. A yellow indicator light flashes. | A dull thud as the base touches down. The plastic plug clicks into its socket. The motor starts up with a sustained low hum. | 4s |
+| 7 | MCU medium close-up | Static | Xiao Lin unzips the racket cover with a long rasp, grasps the carbon-fiber handle, and draws the racket out. Morning light reveals the matte black-and-white finish on the frame. She gives the racket a few one-handed flicks, rolling her wrist twice to test the feel. | The zipper slides open. The racket brushes against the lining as she draws it out. Air moving through the strings makes a faint hum. | 3s |
 
-> 场面时长小计：10s
+> Subtotal: 15s
 
-### 时间段 承 — 场面 6 分镜拆解：社区网球场 — 追球摔倒
+### Section 1 (Opening) — Scene 3 shot breakdown — Community tennis court — Swing practice begins
 
-| 镜号 | 景别 | 运镜 | 画面内容 | 声音设计 | 时长 |
+| Shot | Shot size | Camera movement | Visuals | Sound design | Duration |
 |:---:|------|------|---------|---------|:---:|
-| 19 | WS 远景 | 手持跟拍 | 小林全速向右前方冲刺追一颗角度刁钻的回球。她的影子在深蓝色硬地上拉长变形，球鞋与地面剧烈摩擦发出尖锐的"吱——"声。身体前倾角度超过30°，右臂向前伸展到极限。 | Foley：球鞋与硬地剧烈摩擦（尖声吱——）。呼吸：急促喘气（频率约3次/秒）。风切过人耳廓的低频呼啸。 | 3s |
-| 20 | MS 中景 | 手持（剧烈晃）| 摔倒瞬间——右膝先触地，身体惯性继续向前，左膝紧接着擦地。双手本能向前撑出，手掌外侧与地面刮擦。整个身体在硬地上滑出约40cm后停住。球早已飞出场外，在场外水泥地上弹跳远去。 | Foley：膝盖触地——硬质撞击"砰"，皮肤与地面摩擦"沙——"。手掌擦地——更尖锐的摩擦声。球远去弹跳声渐弱。BGM：一个低沉的不协和和弦突然砸入，随即悬停。 | 3s |
-| 21 | CU 特写 | 固定 | 镜头切近——小林右膝外侧，表皮擦破面积约3cm×2cm，真皮浅层露出，少量组织液渗出而非流血。细小的沙粒嵌在擦伤边缘。左掌心一道横向擦痕，表皮翻起。 | 声音骤静：所有环境音压低至几乎消失，只留小林一次颤抖的呼气（——哈——）。BGM弦乐长音，极轻的颤弓。 | 2s |
-| 22 | MCU 近景 | 固定 | 小林的脸——眉毛因疼痛皱起约2mm，下唇被牙齿咬住（能看到咬痕变白）。眼睛里有水光但未溢出，眼眶红了一圈。她眨了两下眼，睫毛上沾了细微的尘土。持续2秒后，眉间肌肉缓缓松开。 | 呼吸：两次快速吸气（鼻吸）→ 一次深的呼气（嘴呼）。BGM：弦乐颤弓渐弱，钢琴单音重新出现。 | 2s |
+| 8 | CS cowboy shot | Static | Xiao Lin stands behind the baseline with her feet shoulder-width apart and her weight slightly lowered. The machine fires the first ball with a pop. She turns her shoulders, draws her right arm all the way back, and points her left hand toward the incoming ball. Early golden-hour light (about 3500K) cuts in from her right, casting a long shadow across the court. | The compressed-air pop of the machine, then the whistle of the ball in flight. The single piano notes begin to settle into a regular pulse. | 4s |
+| 9 | MS medium shot | Slow dolly in | Xiao Lin swings forward, shifting her weight from her left leg to her right. Her hips turn, bringing her shoulders around. The racket face meets the yellow ball at about 45°. A sharp pop, slightly muted as the ball misses the sweet spot. Her return veers left and lands just outside the singles sideline. | A slightly dull pop from the off-center hit. The bounce echoes across the empty court. | 3s |
+| 10 | CU close-up | Static | Xiao Lin’s eyes track the ball closely. The instant it lands out, her pupils contract slightly and her lower lids tighten. Half a second later, the muscles around her eyes relax and her gaze steadies again. Her lips part about 2 mm. Her breath forms a white cloud in the morning cold. | The piano sounds a very soft dissonance as the ball goes out, then returns to the tonic. A faint exhale accompanies the puff of white breath. | 3s |
+| 11 | WS wide shot | Slow dolly out | High angle. The whole court frames Xiao Lin as she returns to her ready position dead center. The machine fires the next ball. Beyond the fence, plane tree leaves stir in the morning breeze. The sky gradually shifts from deep gray-blue to warm orange. | The wind picks up, rustling the plane tree leaves. The voiceover comes in. “Every morning, before the sun comes up, a girl is already here.” | 3s |
 
-> 场面时长小计：10s
-
-### 时间段 承 — 场面 7 分镜拆解：社区网球场 — 站起来、重新开始
-
-| 镜号 | 景别 | 运镜 | 画面内容 | 声音设计 | 时长 |
-|:---:|------|------|---------|---------|:---:|
-| 23 | FS 全景 | 固定（微俯） | 小林从地上撑起——先用手掌按压地面推起上半身，再单膝跪地转换成蹲姿。站起时身体轻微晃了一下（膝盖疼痛导致重心不稳），但随即稳定。她低头用手背拍打膝盖和小腿上的尘土，拍打动作干脆（啪、啪、啪三下）。 | Foley：手掌撑地——"啪"、蹲起时关节轻响、拍打尘土三声（啪/啪/啪）。环境：远处围网外有孩子笑声，声源距离约30m。 | 3s |
-| 24 | MS 中景 | 固定 | 小林走回球拍掉落处，弯腰捡起球拍。她没有立刻回底线，而是站在原地，用左手拇指擦了擦拍柄上的尘土。然后她把球拍翻了个面，看了看拍框上那道新增的擦痕，停留约1.5秒。 | Foley：拍柄被擦拭——手掌与胶皮橡胶摩擦（叽——）。BGM：钢琴以一个清晰的单音重新开始，节奏比之前更慢、更坚定。 | 3s |
-| 25 | WS 远景 | 缓慢 Dolly In | 天空从暖金转为淡橙，太阳位置更低（时间跳跃至傍晚）。同一片球场，同一个身影。小林重新站回底线，后背挺直。发球机再次启动，橙黄色的球从机器中射出。她的挥拍动作与开场时略有不同——转肩幅度更大，击球瞬间小臂内旋更加明显。 | 环境：傍晚的虫鸣（蟋蟀微弱的唧——），球场灯光柱顶端开始发出微弱电流声（即将亮起）。BGM旋律开始有上扬趋势。 | 4s |
-
-> 场面时长小计：10s
-
-### 时间段 承 — 场面 8 分镜拆解：社区网球场 — 汗水与伤痕
-
-| 镜号 | 景别 | 运镜 | 画面内容 | 声音设计 | 时长 |
-|:---:|------|------|---------|---------|:---:|
-| 26 | CU 特写 | 缓慢 Dolly In | 小林后背——白色网球连衣裙大V型汗渍从肩胛骨蔓延至腰线，面料因湿透而半透明，隐约透出内衬轮廓。汗珠沿脊椎沟缓缓下滑（速度约1cm/s），在腰部收褶处被布料吸收。 | Foley：汗珠滑落——极轻，被布料吸收时声音消失。呼吸：较沉的腹式呼吸（持续背景）。BGM保持在稳定的中低音区。 | 3s |
-| 27 | ECU 大特写 | 固定 | 膝盖特写——右膝外侧，昨天的擦伤已结成深红色血痂，表面干燥但边缘有微微翘起的死皮。血痂正下方，新的擦伤区域呈粉红色，组织液刚刚干涸形成一层透明薄膜。两处伤痕叠在一起，中间只隔约1cm。 | 环境音：全场静默，只有小林自己的呼吸声和远处发球机电机的持续低频嗡鸣。旁白（VO）切入："失败不是成功的反面，失败是成功的必经之路。" | 3s |
-| 28 | MS 中景 | 缓慢 Dolly Out | 夜幕降临——球场灯柱亮起，四盏2000W金卤灯投下冷白泛青的光。小林仍在底线后挥拍，球场灯光在她身后投下一个拉得很长的影子。画面缓慢拉远，她的身影在灯光下越来越小，但挥拍动作没有停。 | 环境：灯光电流嗡鸣（高频）、夜虫鸣叫（比傍晚更密集）。BGM：钢琴旋律转为小调，带有一丝倔强的重复音型。 | 4s |
-
-> 场面时长小计：10s | 承阶段累计：50s
+> Subtotal: 13s | Opening total: 40s
 
 ---
 
-## 转（01:30-02:15）| 情绪：温暖转机
+## Development (00:40-01:30) | Mood — Frustration → Perseverance
 
-### 时间段 转 — 场面 9 分镜拆解：社区网球场外围小路 — 老人驻足观看
+### Section 2 (Development) — Scene 4 shot breakdown — Community tennis court — A failed serve
 
-| 镜号 | 景别 | 运镜 | 画面内容 | 声音设计 | 时长 |
+| Shot | Shot size | Camera movement | Visuals | Sound design | Duration |
 |:---:|------|------|---------|---------|:---:|
-| 29 | WS 远景 | 缓慢 Pan 左 | 清晨再次降临（新的一天）。镜头在球场外围小路上，透过墨绿色菱形围网看到小林在底线后挥拍。围网的网格将画面切割成数百个菱形碎片，小林的动作被网格分割成抽象的光影运动。画面左移——一位约65岁的老人入画，左手牵一条米色柴犬，右手自然垂在身侧。他停下脚步，面朝球场方向。 | 环境：晨间鸟鸣、柴犬项圈铃铛轻微摇晃（叮铃——）。Foley：老人的布鞋踩在碎石路面上的碎响。 | 4s |
-| 30 | MCU 近景 | 固定（平视） | 老人的脸——花白短发，额头上三道横纹。眼睛半眯（透过围网聚焦场内），嘴唇微张约1cm。他看了约2秒后，左眉微微上挑——这个微表情暴露了他的专业判断：他在看小林的握拍方式，而且看出了问题。 | 环境音压低。BGM：新的旋律动机悄然进入——温暖、从容的木管音色（类似单簧管），与之前的钢琴形成对话。 | 3s |
-| 31 | OTS 过肩（老人视角） | 固定 | 从老人肩后看向球场——透过围网，小林正在挥拍。她的握拍手型清晰可见：食指过于靠拢，拇指位置偏低，东方式握拍角度偏差约15°。球击中拍框而非甜区，发出"噗"的沉闷声。老人的右手手指在画面左下角微微屈伸了一下——克制住了立刻纠正的本能。 | 击球声："噗"（拍框触球）。环境：柴犬轻轻"呜——"一声，像是在催促主人继续走。 | 3s |
+| 12 | MS medium shot | Static (slight low angle) | The sun is higher now. The light has turned a distinct warm gold (peak golden hour, about 2800K). Behind the baseline, Xiao Lin cradles the ball at chest height in her left hand. Her right hand holds the racket loosely at her side. She glances up at the far court. Her throat moves slightly as she swallows. | The ambient light is warmer than in the opening. A distant jogger’s footsteps approach, then recede. | 2s |
+| 13 | FS full shot | Static | Xiao Lin tosses the ball straight up about 2.5 m from her left hand, bending her knees and drawing the racket back with her right arm. As the ball pauses at its peak, she springs up and whips her right arm forward. Her racket angle is off by about 10°, and the frame clips the ball. It flies at an odd angle into the net, strikes the tape with a soft thump, and rolls down the mesh. | A dull thump off the frame. The ball taps the net tape. Nylon cords vibrate as it rolls down. | 3s |
+| 14 | CU close-up | Handheld (slight shake) | Xiao Lin’s hands. Her knuckles blanch as she grips the handle too tightly. Her right thumb rubs anxiously back and forth over the rubber grip about twice a second. Her left hand absently tugs at a pleat in her skirt. | The faint squeak, squeak of a finger rubbing rubber. A single deeper breath in through the nose, a little hurried. | 3s |
+| 15 | MCU medium close-up | Static | Xiao Lin bends to pick up the ball that has rolled back to her feet. A wisp of hair slips from behind her ear and falls across her right eye. She squeezes the ball in her palm to gauge the pressure and walks back to the baseline. | A soft sound as she lifts the ball off the court. Rubber squeaks faintly against her skin as she squeezes. | 2s |
 
-> 场面时长小计：10s
+> Subtotal: 10s
 
-### 时间段 转 — 场面 10 分镜拆解：社区网球场 — 老人进场调整握拍
+### Section 2 (Development) — Scene 5 shot breakdown — Community tennis court — A string of missed returns
 
-| 镜号 | 景别 | 运镜 | 画面内容 | 声音设计 | 时长 |
+| Shot | Shot size | Camera movement | Visuals | Sound design | Duration |
 |:---:|------|------|---------|---------|:---:|
-| 32 | WS 远景 | 固定 | 围网铁门再次被推开——这次是老人推的，动作很慢，铰链的声音比小林推时更干涩。他把狗绳系在门边的长椅脚上，拍了拍狗头。然后直起腰，双手背在身后，不急不缓地走向小林。 | Foley：铁门铰链（更干涩的吱——）、狗绳扣环碰撞金属椅腿的"叮"、老人的布鞋在硬地上轻踏。BGM：木管单簧管旋律持续，加入大提琴的低音拨弦作为脚步声的节奏呼应。 | 4s |
-| 33 | MS 中景 | 固定 | 小林注意到有人走近，停下挥拍，转过身。她的表情从疑惑（眉头微蹙）→ 戒备（球拍下意识横在身前）→ 迟疑（头略微歪了约5°）。老人没说话，只是伸出右手，掌心向上——一个"把球拍给我"的手势。 | 环境：发球机仍在运转的嗡声。Foley：小林转身时球鞋与地面摩擦（吱）。片刻的沉默，只有远处鸟鸣。 | 3s |
-| 34 | CU 特写 | 固定 | 握拍调整——老人的手（手背有老年斑，指节粗大但动作极其灵活）覆盖在小林握拍柄的手上。他把她的食指向上挪了约1.5cm，拇指逆时针旋转约10°，让拍面在击球时自然闭合。调整完他松开手，退后两步，什么也没说。 | Foley：手掌覆盖球拍时轻微的触碰声、手指在胶皮上挪动的摩擦声。老人退后两步的脚步声。BGM：此时单簧管和大提琴同时演奏同一个音——融合、圆满。 | 3s |
+| 16 | MS medium shot | Static | The machine fires three balls in succession. Xiao Lin takes three swings. On the first, she closes the racket face too early and drives the ball into the ground. On the second, she swings late and the ball sails over the racket. On the third, she swings with all her strength and misses completely. The momentum throws her off balance and she staggers two steps. | First, a dull bounce off the court. Next, a whistle through the air. Finally, the hum of the frame after the missed swing. Irregular rests break up the piano rhythm. | 4s |
+| 17 | FS full shot | Static | The racket slips from her sweaty hand, spins two and a half times in the air, and clatters onto the hard court. It bounces once and skids about 1.5 m to a stop. Xiao Lin stands where she is, arms hanging at her sides, palms open, fingers trembling slightly. Sunlight falls on her back. A small patch of sweat marks her dress at the shoulder blades. | A whoosh as the racket spins, a clack and a bounce as it lands, then a long squeal as it skids across the court. The music cuts out for two full beats. | 3s |
+| 18 | CU close-up | Static | The fallen racket. A fresh 2 cm scuff marks the top of the frame. A clear drop of sweat hits the court below, breaking into a tiny splash. In the sunlight, the strings cast a fine grid of shadows. | Bring up the ambience. Suddenly the wind outside the court is clear. The drop of sweat lands with the faintest tick. | 3s |
 
-> 场面时长小计：10s
+> Subtotal: 10s
 
-### 时间段 转 — 场面 11 分镜拆解：社区网球场 — 教练指导蒙太奇
+### Section 2 (Development) — Scene 6 shot breakdown — Community tennis court — A fall while chasing the ball
 
-| 镜号 | 景别 | 运镜 | 画面内容 | 声音设计 | 时长 |
+| Shot | Shot size | Camera movement | Visuals | Sound design | Duration |
 |:---:|------|------|---------|---------|:---:|
-| 35 | MS 中景 | 固定（蒙太奇切换） | 蒙太奇第1日：脚步训练——老人用球拍指着地面画圈，小林在圈内做快速小碎步。脚踝上的护踝白色，在快速移动中形成残影。老人的柴犬趴在长椅下打盹。 | 击球节奏声与脚步摩擦声交替。BGM：旋律从单簧管扩展为小重奏，节奏渐快。 | 3s |
-| 36 | FS 全景 | 固定（蒙太奇切换） | 蒙太奇第3日：反手练习——老人站在网前手动抛球，小林在底线做反手挥拍。老人的抛球弧线平直精准，每次都落在同一位置（误差不超15cm）。小林的反手随挥动作从初次的僵硬（手臂伸直）逐渐变为流畅（肘部自然弯曲，随挥至肩高）。 | 老人抛球时轻微的衣物摩擦声、击球声清脆度逐渐提高（接近甜区）。 | 3s |
-| 37 | MS 中景 | 固定（蒙太奇切换） | 蒙太奇第5日：发球教学——老人站在小林身后，用右手引导她的抛球手臂轨迹。从侧面看，两人的影子在硬地上叠在一起，老人的手臂像在推着小林的手臂向上。小林的抛球高度从最初的约2m提升至约2.8m。 | 老人低声指令（不清晰的男中音，只闻节奏不闻字句）。发球击球声更加清脆响亮。 | 3s |
-| 38 | WS 远景 | 缓慢 Pan | 时间流逝——同一机位，球场的光线从清晨的金色（5:30）→ 晨光白（7:00）→ 正午刺眼（12:00）→ 傍晚暖橙（17:00），四次光线变化快速叠化。每一次光线转换，围网外的梧桐树叶从嫩绿渐变至深绿。 | 环境音随光线变化：清晨鸟鸣→午间蝉鸣→傍晚虫鸣。BGM：钢琴与木管合奏，旋律越来越明亮。 | 3s |
-| 39 | CU 特写 | 固定 | 小林的脸——第7日。她的表情已经不同了：嘴角有不易察觉的上扬（约1mm），颧骨位置的皮肤因日晒加深了一个色号。额头上细密的汗珠在阳光下闪光，但她没有擦，眼睛盯着来球方向，瞳孔稳定追踪。 | BGM：旋律来到全曲最温暖的段落，主音稳稳落定。旁白（VO）："最好的老师，有时不会说'我来教你'，而是说'再来一次'。" | 3s |
+| 19 | WS wide shot | Handheld tracking | Xiao Lin sprints forward and to her right after a sharply angled return. Her shadow stretches and distorts across the deep blue court. Her shoes squeal against the hard surface. She leans forward more than 30°, reaching as far as she can with her right arm. | A sharp, sustained squeal of shoes on the hard court. Short, rapid gasps (about 3 per second). The low rush of wind past her ears. | 3s |
+| 20 | MS medium shot | Handheld (heavy shake) | The fall. Her right knee hits first. Momentum carries her forward and her left knee scrapes the court a moment later. She instinctively throws out both hands, scraping the outer edges of her palms. She slides about 40 cm before coming to a stop. The ball is already well out, bouncing away across the concrete beyond the court. | A hard thud as her knees hit, then the rasp of skin on the court. A sharper scrape as her palms slide. The bounces fade into the distance. A low, dissonant chord crashes in and hangs in the air. | 3s |
+| 21 | CU close-up | Static | Cut in tight on the outside of Xiao Lin’s right knee. A patch of skin about 3 cm × 2 cm has scraped away, exposing the upper dermis. A little clear fluid seeps out without any bleeding. Fine grains of sand cling to the edges of the graze. A horizontal scrape crosses her left palm, the skin peeling back. | Sudden hush. Pull the ambience down almost to silence, leaving a single shaky exhale from Xiao Lin. The strings sustain a note with the faintest tremolo. | 2s |
+| 22 | MCU medium close-up | Static | Xiao Lin’s face. Pain draws her brows together by about 2 mm. She bites her lower lip, leaving a visible white imprint. Tears glisten in her red-rimmed eyes without spilling over. She blinks twice. Fine dust clings to her lashes. After 2 seconds, the muscles between her brows slowly relax. | Two quick breaths in through the nose → one deep breath out through the mouth. The string tremolo fades and single piano notes return. | 2s |
 
-> 场面时长小计：15s
+> Subtotal: 10s
 
-### 时间段 转 — 场面 12 分镜拆解：社区网球场 — 完美一击
+### Section 2 (Development) — Scene 7 shot breakdown — Community tennis court — Getting up and starting again
 
-| 镜号 | 景别 | 运镜 | 画面内容 | 声音设计 | 时长 |
+| Shot | Shot size | Camera movement | Visuals | Sound design | Duration |
 |:---:|------|------|---------|---------|:---:|
-| 40 | CS 牛仔镜头 | 缓慢 Dolly In（微仰） | 小林在底线后，身体重心放低。来球高速旋转飞来——她判断落点，侧身移动两步，左脚踏定后右脚跟上。引拍动作流畅完整——拍头从身后划出完整圆弧，击球瞬间手腕锁紧。 | 来球呼啸声。鞋底快速移动两步的"吱、吱"。 | 3s |
-| 41 | FS 全景 | 固定 | 反手击球——小林的双反击球动作舒展如教科书：肩部旋转带动手臂，拍面以约85°角迎球。"啪——"一声清脆的击球（击中甜区），球以极低弧线飞越球网，在对面底线角落落地，刚好压在白线上。 | 击球声："啪——"（清脆甜区声，余韵长）。球落地：精准的"嗒"声，在白线上弹起一小团白粉。 | 3s |
-| 42 | WS 远景 | 固定 | 球场全景——球落在角落白线上弹起。小林保持随挥结束姿势（球拍在左肩上方）。画面右下角，远处围网外，老人的身影站在小路旁。他左手牵狗，右手缓缓抬起——竖起的大拇指穿过围网网格，在晨光中投下一个细长的影子。小林看不见这个手势。 | 环境：安静——只有球弹跳渐弱的回声和远处鸟鸣。BGM：旋律以一个温暖的大三和弦结束，余韵悠长。 | 4s |
+| 23 | FS full shot | Static (slight high angle) | Xiao Lin presses her palms into the court to raise her torso, comes up onto one knee, then shifts into a squat. As she stands, pain in her knee makes her sway briefly before she steadies herself. Looking down, she brushes dust from her knees and shins with the back of her hand in three brisk pats. | A slap as her palms meet the court, a faint click of joints as she rises, and three distinct pats as she dusts herself off. Children laugh beyond the fence, about 30 m away. | 3s |
+| 24 | MS medium shot | Static | Xiao Lin walks back to the fallen racket and bends to pick it up. Before returning to the baseline, she pauses to wipe the dust off the grip with her left thumb. She turns the racket over and studies the new scuff on the frame for about 1.5 seconds. | The squeak of her hand against the rubber grip as she wipes it clean. The piano starts again with a single clear note, slower and more deliberate than before. | 3s |
+| 25 | WS wide shot | Slow dolly in | Jump ahead to evening. The sky shifts from warm gold to pale orange, the sun lower now. The same court, the same lone figure. Xiao Lin stands tall at the baseline again. The machine starts up and fires a yellow-orange ball. Her swing has changed slightly since the opening. Her shoulders turn farther and her forearm rotates inward more distinctly at contact. | The faint chirp of evening crickets. A soft electrical buzz starts at the tops of the floodlight poles just before the lights come on. The melody begins to climb. | 4s |
 
-> 场面时长小计：10s | 转阶段累计：45s
+> Subtotal: 10s
+
+### Section 2 (Development) — Scene 8 shot breakdown — Community tennis court — Sweat and scrapes
+
+| Shot | Shot size | Camera movement | Visuals | Sound design | Duration |
+|:---:|------|------|---------|---------|:---:|
+| 26 | CU close-up | Slow dolly in | Xiao Lin’s back. A broad V of sweat spreads from her shoulder blades to the waist of her white tennis dress. The soaked fabric is translucent, faintly revealing the outline of the lining. A bead of sweat travels slowly down the groove of her spine (about 1 cm/s) and soaks into the gathered fabric at the waist. | The barely audible slide of the droplet falls silent as the cloth absorbs it. Deep, steady abdominal breathing continues in the background. The music holds in the lower middle register. | 3s |
+| 27 | ECU extreme close-up | Static | The outside of her right knee. Yesterday’s scrape has formed a dark red scab, dry on the surface with flakes of dead skin lifting slightly at the edges. Just below it, a fresh pink scrape has a thin, clear film of fluid that has just dried. The two marks sit one above the other, barely 1 cm apart. | The court is silent apart from Xiao Lin’s breathing and the steady low hum of the distant ball machine. The voiceover comes in. “Failure and success aren’t opposites. You have to go through one to reach the other.” | 3s |
+| 28 | MS medium shot | Slow dolly out | Night falls. The court lights come on. Four 2000W metal-halide lamps cast cool white light with a bluish tint. Xiao Lin is still swinging behind the baseline, the floodlights throwing a long shadow behind her. The camera slowly pulls back. She grows smaller and smaller under the lights, still swinging. | The high electrical hum of the lights. Night insects call more insistently than at dusk. The piano moves into a minor key, repeating a figure with a hint of defiance. | 4s |
+
+> Subtotal: 10s | Development total: 50s
 
 ---
 
-## 合（02:15-03:00）| 情绪：紧张 → 胜利
+## Turn (01:30-02:15) | Mood — A heartwarming turn
 
-### 时间段 合 — 场面 13 分镜拆解：市体育馆网球场 — 比赛入场
+### Section 3 (Turn) — Scene 9 shot breakdown — Path outside the community tennis court — An older man stops to watch
 
-| 镜号 | 景别 | 运镜 | 画面内容 | 声音设计 | 时长 |
+| Shot | Shot size | Camera movement | Visuals | Sound design | Duration |
 |:---:|------|------|---------|---------|:---:|
-| 43 | WS 远景 | 缓慢 Pan | 市体育馆室内网球场——标准的室内硬地球场，看台约200个座位，上座率约30%。荧光灯投射均匀白光。小林从球员通道走出，穿着洗得发白但仍干净的白色网球连衣裙。对手已在对面底线做拉伸。 | 环境：体育馆特有的混响空间——脚步声、远处的交谈声、球拍轻敲鞋底声（选手准备动作）。氛围：轻微紧张。 | 3s |
-| 44 | CU 特写 | 固定（手持微晃） | 小林的手——她握着球拍柄，左手手指在拍弦上逐一拨过（检查磅数）。手指轻微颤抖（频率约4Hz），她察觉到后，用力握紧拍柄——指节泛白，颤抖停止。 | Foley：手指拨弦——每根发出不同音高的"叮"（由低至高5声）。握紧时胶皮压缩的细微"叽"。BGM：低音区开始铺垫，悬而未决的减七和弦。 | 3s |
-| 45 | MS 中景 | 固定 | 小林走到底线后，转身看了一眼观众席角落——镜头随着她的视线方向推去。观众席最上方角落，教练独自坐着。他没有挥手，只是双手交叉搭在膝盖上，表情平静。他今天没有带狗。 | 环境：观众的零星掌声和交谈。BGM暂停——观众席方向的画面静默。 | 3s |
+| 29 | WS wide shot | Slow pan left | Dawn again, a new day. From the path outside the court, we see Xiao Lin swinging behind the baseline through dark green chain-link fencing. The mesh divides the image into hundreds of diamonds, breaking her movements into abstract shifts of light and shadow. Pan left. A man of about 65 enters the frame, leading a cream-colored Shiba Inu with his left hand. His right arm hangs loosely at his side. He stops and faces the court. | Morning birdsong. A bell on the Shiba Inu’s collar jingles softly. Gravel crunches under the man’s cloth shoes. | 4s |
+| 30 | MCU medium close-up | Static (eye level) | The man’s face. Short, graying hair and three horizontal creases across his forehead. He squints slightly to focus on the court through the fence, lips parted about 1 cm. After watching for about 2 seconds, he raises his left eyebrow a fraction. The tiny movement gives away his trained eye. He’s watching Xiao Lin’s grip and has spotted a problem. | Lower the ambient sound. A new motif slips in, a warm, unhurried woodwind voice like a clarinet answering the piano. | 3s |
+| 31 | OTS over the shoulder (man’s POV) | Static | Over the man’s shoulder, through the fence, we see Xiao Lin swinging. Her grip is clearly visible. Her index finger is too close to the others, her thumb too low, and her Eastern grip off by about 15°. The ball misses the sweet spot and strikes the frame with a dull thump. In the lower left of frame, the fingers of the man’s right hand flex slightly, then relax. He checks the impulse to correct her straight away. | A muffled thump as the ball hits the frame. The Shiba Inu gives a soft whine, as if urging its owner to keep walking. | 3s |
 
-> 场面时长小计：9s
+> Subtotal: 10s
 
-### 时间段 合 — 场面 14 分镜拆解：市体育馆网球场 — 比分胶着
+### Section 3 (Turn) — Scene 10 shot breakdown — Community tennis court — The man steps in and adjusts her grip
 
-| 镜号 | 景别 | 运镜 | 画面内容 | 声音设计 | 时长 |
+| Shot | Shot size | Camera movement | Visuals | Sound design | Duration |
 |:---:|------|------|---------|---------|:---:|
-| 46 | FS 全景 | 固定 | 对手扣杀——一个高大的短发女孩跳起，在最高点全力扣杀。球像一道黄色闪电砸向小林一侧的边线。小林横向冲刺但差半步，球弹地后飞上看台。 | 扣杀声：极响的"啪——！"，体育馆混响延长尾音。裁判报分（男声）"Thirty-Forty"。 | 3s |
-| 47 | CU 特写 | 固定 | 小林的脸——额头布满细密汗珠，两颊潮红。她用护腕擦了擦额角，护腕在眉骨上留下一道深色湿痕。她的呼吸明显——胸廓起伏幅度大（深度腹式呼吸，频率约2次/3秒）。舌头舔了舔下唇——嘴唇因缺水而起皮。 | Foley：护腕擦拭皮肤的湿润摩擦声。呼吸声加重。BGM：在减七和弦基础上加了一个小二度——紧张度升级。 | 2s |
-| 48 | MS 中景 | 固定 | 分数牌翻动——裁判椅旁的手动记分牌，工作人员将比分牌从5-4翻至5-5。金属牌翻动时"咔嗒"两声。小林走到场边拿起水瓶，喝了一口，水从嘴角溢出顺着下巴滴落。 | Foley：记分牌翻动"咔嗒、咔嗒"。水瓶塑料挤压声、吞咽声、水滴落地声。 | 2s |
-| 49 | OTS 过肩（小林视角） | 固定 | 从她肩后看对面场地——对手在对面底线前后跳跃热身，动作有力而自信。场地两边，白色界线在荧光灯下泛着冷光。小林深呼吸一次，胸廓扩张至最大后缓慢呼出（约2秒呼气过程，能看到呼出的微雾——体育馆空调温度偏低）。 | 呼吸声放大——小林吸气（1s）和缓慢呼气（2s）。对手鞋底跳跃的节奏声传入。 | 3s |
+| 32 | WS wide shot | Static | The iron gate opens again. This time the man pushes it slowly, and the hinges creak even more harshly than when Xiao Lin came in. He ties the leash to the leg of a bench by the gate and pats the dog’s head. Then he straightens, clasps his hands behind his back, and walks at an easy pace toward Xiao Lin. | A dry, grating creak from the hinges. The leash clip chimes against the metal bench leg. Cloth shoes tread softly on the hard court. The clarinet melody continues, joined by low pizzicato cello notes echoing the rhythm of his steps. | 4s |
+| 33 | MS medium shot | Static | Xiao Lin notices someone approaching, stops mid-drill, and turns. Confusion (a slight frown) → caution (she instinctively brings the racket across her body) → hesitation (she tilts her head about 5°). Without a word, the man holds out his right hand, palm up, asking for the racket. | The ball machine is still humming. Xiao Lin’s shoes squeak against the court as she turns. A moment of silence, broken only by distant birdsong. | 3s |
+| 34 | CU close-up | Static | The man places his hand over Xiao Lin’s on the handle. Age spots mark the back of his hand. His large knuckles move with remarkable dexterity. He slides her index finger up about 1.5 cm and turns her thumb about 10° counterclockwise so the racket face will close naturally at contact. He lets go and takes two steps back, still silent. | A soft touch as his palm settles over her grip. Fingers rub against the rubber. Two retreating footsteps. Clarinet and cello sound a single note in unison, bringing a sense of harmony and resolution. | 3s |
 
-> 场面时长小计：10s
+> Subtotal: 10s
 
-### 时间段 合 — 场面 15 分镜拆解：市体育馆网球场 — 决胜分
+### Section 3 (Turn) — Scene 11 shot breakdown — Community tennis court — Coaching montage
 
-| 镜号 | 景别 | 运镜 | 画面内容 | 声音设计 | 时长 |
+| Shot | Shot size | Camera movement | Visuals | Sound design | Duration |
 |:---:|------|------|---------|---------|:---:|
-| 50 | WS 远景 | 缓慢 Dolly In | 全场静默——跳切到小林的赛点，裁判报分（"Forty-Thirty"）。小林站底线后，左手将球在地面拍两下（砰、砰），然后握住球，抬眼看对面。看台上所有人都静止了，只有一个小孩手里的薯片袋发出细微的窸窣声。 | 环境：体育馆的完全静默——你能听到荧光灯的电流声（高频、微弱）。球拍地声：砰、砰（两次，间隔均匀）。远处：一个薯片袋被捏响的微弱窸窣。 | 3s |
-| 51 | MCU 近景 | 缓慢 Dolly In（微仰） | 小林深呼吸——这次吸气的幅度比之前都大，能看到锁骨上窝凹陷加深。她闭眼约1.5秒，眼球在眼睑下缓慢移动。睁眼时，眼神变了——之前的不安消失了，瞳孔锁定对面发球区的T点。嘴唇紧抿后放松微张。 | 呼吸声——集中注意力的深吸气和闭眼时的绝对安静（0.5s完全无声）。BGM：全乐器休止。 | 3s |
-| 52 | FS 全景 | 慢动作（约40%速度） | 发球动作慢放——抛球（球从指尖离开，旋转着上升，每一圈旋转清晰可见）→ 屈膝下蹲（大腿与地面呈约120°）→ 蹬地起跳（鞋底离地约10cm）→ 转肩引拍（右臂向后伸展至最大，肱骨与躯干夹角约90°）→ 向前挥拍（拍头在身后划出完整弧线）→ 击球瞬间（拍面正中甜区，球被压缩变形约3mm后弹出）。阳光从体育馆天窗斜射进来，球的轨迹中能看到尘埃在光线中飘浮。 | 慢动作音效——呼吸成为低频持续嗡鸣，心跳声（"咚——咚——"拉长），球拍破空声被拉伸为金属质感的长音。击球瞬间还原正常速度——"啪——！！！"极其清脆洪亮，混响在体育馆内回荡超过2秒。 | 5s |
+| 35 | MS medium shot | Static (montage cut) | Montage, day 1. Footwork drills. The man points his racket at the ground and traces a circle. Xiao Lin takes quick, short steps inside it. Her white ankle support blurs as she moves. The man’s Shiba Inu dozes under the bench. | The rhythmic sound of racket strikes alternates with the scuff of footwork. A small ensemble takes up the clarinet melody as the tempo picks up. | 3s |
+| 36 | FS full shot | Static (montage cut) | Montage, day 3. Backhand practice. The man feeds balls by hand from the net. Xiao Lin hits backhands from the baseline. His feeds follow a low, precise arc, landing within 15 cm of the same spot every time. Her follow-through gradually loosens. At first her arm is rigidly straight. Soon her elbow bends naturally as she finishes at shoulder height. | The soft rustle of the man’s clothes as he tosses each ball. The strikes sound crisper as Xiao Lin finds the sweet spot more consistently. | 3s |
+| 37 | MS medium shot | Static (montage cut) | Montage, day 5. Serving lesson. The man stands behind Xiao Lin, guiding the path of her tossing arm with his right hand. In profile, their shadows overlap on the hard court. His arm seems to push hers upward. Her toss rises from roughly 2 m at first to about 2.8 m. | Quiet instructions in a low baritone. We hear the rhythm of his voice without making out the words. The sound of each serve grows sharper and louder. | 3s |
+| 38 | WS wide shot | Slow pan | Time passes. From a single camera position, quick dissolves carry the court through four changes of light. Dawn gold (5:30) → clear white morning light (7:00) → harsh noon glare (12:00) → warm evening orange (17:00). With each transition, the leaves of the plane trees beyond the fence deepen from fresh green to dark green. | The ambience changes with the light. Morning birdsong → midday cicadas → evening insects. Piano and woodwinds play together, the melody growing brighter. | 3s |
+| 39 | CU close-up | Static | Xiao Lin’s face on day 7. Something has changed. The corners of her mouth lift almost imperceptibly (about 1 mm). The sun has deepened the skin over her cheekbones by one shade. Fine beads of sweat glint on her forehead. She leaves them there, eyes trained on the incoming ball, pupils tracking steadily. | The score reaches its warmest passage and settles firmly on the tonic. Voiceover — “Sometimes the best teachers never say ‘Let me teach you.’ They just say ‘One more time.’” | 3s |
 
-> 场面时长小计：11s
+> Subtotal: 15s
 
-### 时间段 合 — 场面 16 分镜拆解：市体育馆网球场 — 球压线、获胜
+### Section 3 (Turn) — Scene 12 shot breakdown — Community tennis court — A perfect shot
 
-| 镜号 | 景别 | 运镜 | 画面内容 | 声音设计 | 时长 |
+| Shot | Shot size | Camera movement | Visuals | Sound design | Duration |
 |:---:|------|------|---------|---------|:---:|
-| 53 | ECU 大特写 | 固定 | 黄色网球从空中落下——以极慢速度（延续前镜慢动作）砸在白色边线上。球与白线接触的瞬间，白粉被震起一小团，黄球侧面被压扁变形，然后反弹——弹起的轨迹与来球方向呈约30°折射角。线上留下了直径约3cm的椭圆形球印。 | 球落地——"嗒！"声结实。伴随白线粉末被震起的极轻"噗"。BGM：所有乐器同步进入一个辉煌的大三和弦（主和弦的回归）。 | 3s |
-| 54 | MCU 近景 | 固定 | 小林的反应——她保持随挥结束姿势约1秒（定格），眼睛盯着球印的位置，瞳孔放大。然后她眨了两次眼，嘴角缓慢上扬——不是爆发式的，而是像冰融化一样的渐变（0.0s → 1.5s：嘴角从平到上扬约15°）。眼眶泛红，但眼泪没掉，只在眼眶里转了一圈。 | 声音：裁判的高喊声（"Game, Set, Match——Kobayashi!"）从远处传来但被处理成带混响的远景声。小林自己的呼吸声占据前景——一次深深的、颤抖的呼气。BGM：大三和弦持续，弦乐以温暖的震音铺底。 | 3s |
-| 55 | FS 全景 | 固定 | 小林慢慢放下球拍，对手走到网前伸出手——两人握手。对手拍了拍小林的肩膀说了句什么（口型像是"打得好"）。小林点头，然后她转过身，抬起头——视线越过看台，找到那个角落。 | 环境：观众掌声开始涌起（从稀疏到密集，3秒内达到峰值）。网前握手时球拍轻碰声。对手低声说话（不清晰的女中音）。 | 2s |
+| 40 | CS cowboy shot | Slow dolly in (slight low angle) | Xiao Lin sinks into a low stance behind the baseline. A ball comes at her spinning fast. She judges the bounce, moves two steps sideways, plants her left foot, and brings her right foot up. Her backswing is smooth and complete. The racket head traces a full arc behind her, and her wrist locks at contact. | The whistle of the incoming ball. Two quick squeaks from her shoes as she moves. | 3s |
+| 41 | FS full shot | Static | A textbook two-handed backhand. Xiao Lin swings freely, her shoulder turn driving her arms. The racket face meets the ball at about 85°. A crisp crack as she finds the sweet spot. The ball skims over the net on a low arc and lands squarely on the white line in the far corner of the opposite baseline. | A clean, resonant crack off the sweet spot, with a long tail. The ball lands with a precise tap, kicking up a small puff of white powder from the line. | 3s |
+| 42 | WS wide shot | Static | The entire court. The ball bounces off the white line in the corner. Xiao Lin holds her finish, racket above her left shoulder. In the lower right of frame, far beyond the fence, the man stands beside the path. He holds the leash in his left hand and slowly raises his right. His upturned thumb pokes through the mesh, casting a long, slender shadow in the morning light. Xiao Lin can’t see the gesture. | Quiet apart from the fading echoes of the bounce and distant birdsong. The melody ends on a warm major triad that lingers in the air. | 4s |
 
-> 场面时长小计：8s
-
-### 时间段 合 — 场面 17 分镜拆解：市体育馆观众席 — 教练的回应
-
-| 镜号 | 景别 | 运镜 | 画面内容 | 声音设计 | 时长 |
-|:---:|------|------|---------|---------|:---:|
-| 56 | MS 中景 | 缓慢 Dolly In | 观众席角落——教练独自坐在最后一排。周围观众的欢呼和站立鼓掌形成模糊的背景，只有他是静止的。他双手仍交叉搭在膝盖上，背部靠在塑料座椅靠背上，姿态放松。 | 环境：周围的欢呼声和掌声被处理成低频轰隆（像是水下听水面上的声音），教练周围的声场是安静的。 | 3s |
-| 57 | CU 特写 | 固定 | 教练的脸——他微微点头——动作幅度极小（头部前倾约3°，下颌微收），但节奏非常缓慢（约2秒完成）。嘴角上扬——右侧嘴角先动（约0.3秒先于左侧），上扬角度约10°，形成一个不对称的微笑。眼角三条鱼尾纹加深，但眼睛里的光是平静的——像在看一个早就知道会发生的结局。 | 声音：欢呼声突然恢复清晰——"哗——！"全场掌声与喝彩涌入。BGM：钢琴弹出一个轻柔的高音，然后旋律转为片尾式下行音阶，温暖安详。 | 2s |
-| 58 | WS 远景 | 缓慢 Dolly Out | 最终画面——从看台最高处俯瞰整个体育馆。小林的白色身影站在场地中央，周围有人在祝贺她。镜头缓缓拉远，画面逐渐融入暖金色的光晕（与开场凌晨的蓝灰形成完整的色彩闭环）。硬地场地上，那个黄色的球印还清晰可见。 | 旁白（VO）："梦不会一夜成真，但它会在每一个清晨到来。" BGM：钢琴最后一个音落下，延音踏板踩住——声音缓缓消散。全场持续掌声渐弱。 | 2s |
-
-> 场面时长小计：7s | 合阶段累计：45s
+> Subtotal: 10s | Turn total: 45s
 
 ---
 
-## 全片统计
+## Resolution (02:15-03:00) | Mood — Tension → Triumph
 
-| 阶段 | 场面数 | 镜头数 | 累计时长 |
+### Section 4 (Resolution) — Scene 13 shot breakdown — Municipal arena tennis court — Taking the court
+
+| Shot | Shot size | Camera movement | Visuals | Sound design | Duration |
+|:---:|------|------|---------|---------|:---:|
+| 43 | WS wide shot | Slow pan | The indoor tennis court at the municipal arena. A regulation hard court under even white fluorescent light. The stands seat about 200 and are roughly 30% full. Xiao Lin emerges from the players’ tunnel in a clean white tennis dress faded by repeated washing. Her opponent is already stretching at the far baseline. | The arena’s distinctive reverberation carries footsteps, distant conversation, and the light tap of a racket against a shoe sole as a player gets ready. A hint of tension. | 3s |
+| 44 | CU close-up | Stationary, handheld (slight shake) | Xiao Lin’s hands. Holding the racket by the grip, she plucks the strings one by one with her left fingers to check the tension. Her fingers tremble slightly (about 4 Hz). She notices, tightens her grip until her knuckles whiten, and the trembling stops. | Five successive plucks, each string ringing at a different pitch, low to high. The rubber squeaks faintly as she squeezes the grip. An unresolved diminished seventh chord begins to build in the low register. | 3s |
+| 45 | MS medium shot | Static | Xiao Lin walks behind the baseline and turns to glance toward a corner of the stands. Push in along her eyeline. High up in the far corner, the coach sits alone. His expression is calm, his hands folded on his knees. He doesn’t wave. He’s come without the dog today. | Scattered applause and conversation in the stands. The music pauses. Silence as the view shifts to the stands. | 3s |
+
+> Subtotal: 9s
+
+### Section 4 (Resolution) — Scene 14 shot breakdown — Municipal arena tennis court — A close score
+
+| Shot | Shot size | Camera movement | Visuals | Sound design | Duration |
+|:---:|------|------|---------|---------|:---:|
+| 46 | FS full shot | Static | Her opponent, a tall girl with short hair, jumps and hits a full-power overhead smash at the peak of her leap. The ball streaks like yellow lightning toward the sideline on Xiao Lin’s side. Xiao Lin sprints across the court, half a step short. The ball bounces into the stands. | An explosive crack from the smash, its tail prolonged by the arena’s reverberation. The male umpire calls, “Thirty-Forty.” | 3s |
+| 47 | CU close-up | Static | Xiao Lin’s face. Fine beads of sweat cover her forehead, her cheeks flushed. She wipes her temple with her wristband, leaving a dark, damp streak across her brow bone. Her chest rises and falls visibly with deep abdominal breaths, about 2 every 3 seconds. She licks her lower lip. Her lips are dry and peeling from dehydration. | The damp rub of the wristband against skin. Her breathing grows heavier. A minor second over the diminished seventh chord heightens the tension. | 2s |
+| 48 | MS medium shot | Static | Beside the umpire’s chair, an attendant flips the manual scoreboard from 5-4 to 5-5. The metal plates click twice. Xiao Lin walks to the sideline, picks up her water bottle, and takes a sip. Water spills from the corner of her mouth and drips down her chin. | Two clicks from the scoreboard. The plastic bottle crinkles as she squeezes it, followed by a swallow and water dripping onto the court. | 2s |
+| 49 | OTS over the shoulder (Xiao Lin’s POV) | Static | Over Xiao Lin’s shoulder toward the far court. Her opponent warms up by bouncing forward and back at the baseline, movements strong and confident. The white lines on both sides of the court gleam coldly under fluorescent lights. Xiao Lin draws a deep breath, expanding her chest fully, then breathes out slowly for about 2 seconds. A faint mist forms in the chilly air-conditioned arena. | Bring Xiao Lin’s breathing forward. She inhales for 1s and exhales slowly for 2s. The rhythm of her opponent’s shoes landing comes through. | 3s |
+
+> Subtotal: 10s
+
+### Section 4 (Resolution) — Scene 15 shot breakdown — Municipal arena tennis court — Match point
+
+| Shot | Shot size | Camera movement | Visuals | Sound design | Duration |
+|:---:|------|------|---------|---------|:---:|
+| 50 | WS wide shot | Slow dolly in | The arena falls silent. Jump cut to match point for Xiao Lin. The umpire calls, “Forty-Thirty.” Behind the baseline, Xiao Lin bounces the ball twice with her left hand, catches it, and looks up at the far court. Everyone in the stands sits motionless. Only a bag of chips in a child’s hand rustles faintly. | The arena is quiet enough to hear the faint, high electrical buzz of the fluorescent lights. Two evenly spaced bounces, thump, thump. In the distance, the faint crinkle of a hand squeezing a chip bag. | 3s |
+| 51 | MCU medium close-up | Slow dolly in (slight low angle) | Xiao Lin draws her deepest breath yet. The hollows above her collarbones deepen visibly. She closes her eyes for about 1.5 seconds. Her eyes move slowly beneath the lids. When she opens them, the uncertainty is gone. Her gaze locks onto the T in the opposite service box. She presses her lips together, then relaxes them slightly apart. | A deep, focusing breath, then absolute silence for 0.5s while her eyes are closed. All instruments rest. | 3s |
+| 52 | FS full shot | Slow motion (about 40% speed) | Slow-motion serve. Toss (the ball spins up from her fingertips, each revolution distinct) → knee bend (thighs at about 120° to the ground) → jump (soles about 10 cm off the court) → shoulder turn and backswing (right arm extended fully behind her, upper arm at about 90° to her torso) → forward swing (racket head tracing a full arc behind her) → contact (the ball hits the center of the sweet spot, compresses about 3 mm, then springs away). Sunlight angles in through the arena skylight, illuminating dust suspended in the ball’s path. | In slow motion, breathing becomes a low, continuous hum. Heartbeats stretch out into long, deep thuds. The rush of the racket through the air lengthens into a sustained metallic note. Sound snaps back to normal speed at contact. An exceptionally clear, powerful crack echoes through the arena for more than 2 seconds. | 5s |
+
+> Subtotal: 11s
+
+### Section 4 (Resolution) — Scene 16 shot breakdown — Municipal arena tennis court — The ball catches the line for the win
+
+| Shot | Shot size | Camera movement | Visuals | Sound design | Duration |
+|:---:|------|------|---------|---------|:---:|
+| 53 | ECU extreme close-up | Static | Continuing the previous shot in extreme slow motion, the yellow tennis ball drops onto the white sideline. A small cloud of white powder rises at contact. The side of the ball flattens, then springs back as the ball rebounds at about 30° to its incoming path. An oval mark roughly 3 cm across remains on the line. | A solid smack as the ball lands, with the faintest puff of powder rising from the line. All instruments enter together on a triumphant major triad, the return of the tonic chord. | 3s |
+| 54 | MCU medium close-up | Static | Xiao Lin holds her finish, frozen for about 1 second, pupils dilated as she stares at the mark. She blinks twice. A smile spreads slowly, like ice melting. From 0.0s → 1.5s, the corners of her mouth rise from level to about 15°. Her eyes redden. Tears well up and glimmer along the rims without falling. | The umpire’s shout, “Game, Set, Match—Xiao Lin!” comes from far away, mixed with reverb to keep it in the distance. Xiao Lin’s own breath fills the foreground, one deep, trembling exhale. The major triad holds over a bed of warm string tremolo. | 3s |
+| 55 | FS full shot | Static | Xiao Lin slowly lowers her racket. Her opponent comes to the net and offers her hand. They shake. Her opponent pats her shoulder and seems to mouth “Well played.” Xiao Lin nods, turns, and lifts her head. Her gaze sweeps the stands until she finds that corner. | Scattered claps swell into full applause, peaking within 3 seconds. The rackets touch lightly as the girls shake hands at the net. Her opponent speaks softly in an indistinct mezzo-soprano. | 2s |
+
+> Subtotal: 8s
+
+### Section 4 (Resolution) — Scene 17 shot breakdown — Municipal arena stands — The coach responds
+
+| Shot | Shot size | Camera movement | Visuals | Sound design | Duration |
+|:---:|------|------|---------|---------|:---:|
+| 56 | MS medium shot | Slow dolly in | In the corner of the stands, the coach sits alone in the last row. The spectators around him rise, cheering and applauding, a blur of movement behind him. He alone is still. His hands remain folded on his knees. He rests easily against the back of the plastic seat. | Process the cheers and applause into a low rumble, like hearing sounds from the surface underwater. The space around the coach is quiet. | 3s |
+| 57 | CU close-up | Static | The coach’s face. He gives a tiny, very slow nod, tipping his head forward about 3° and drawing his chin in slightly over roughly 2 seconds. The right corner of his mouth lifts about 0.3 seconds before the left. The corners rise about 10°, forming a lopsided smile. Three crow’s feet deepen at the corners of his eyes. His gaze stays serene, as if he’s watching an ending he knew all along. | The cheering snaps back into focus. Applause and shouts of joy flood in from the whole arena. The piano sounds a soft high note, then the melody descends the scale in a warm, peaceful closing phrase. | 2s |
+| 58 | WS wide shot | Slow dolly out | Final image. From the highest point in the stands, we look down over the whole arena. Xiao Lin stands in white at center court, surrounded by people congratulating her. The camera slowly pulls back as the image dissolves into a warm golden halo, completing the shift in color from the blue-gray predawn opening. The yellow ball mark is still clearly visible on the hard court. | Voiceover — “Dreams don’t come true overnight. They come true one morning at a time.” The last piano note sounds with the sustain pedal held down, then slowly dies away. The sustained applause fades. | 2s |
+
+> Subtotal: 7s | Resolution total: 45s
+
+---
+
+## Film Totals
+
+| Section | Scenes | Shots | Duration |
 |:---:|:---:|:---:|:---:|
-| 起 | 3 | 11 | 40s |
-| 承 | 5 | 17 | 50s |
-| 转 | 4 | 14 | 45s |
-| 合 | 5 | 16 | 45s |
-| **总计** | **17** | **58** | **180s = 3:00** |
+| Opening | 3 | 11 | 40s |
+| Development | 5 | 17 | 50s |
+| Turn | 4 | 14 | 45s |
+| Resolution | 5 | 16 | 45s |
+| **Total** | **17** | **58** | **180s = 3:00** |
 
-## 质量自查
+## Quality Check
 
-- [x] 每个场面 ≥ 3 个镜头 ✅
-- [x] "画面内容"列避免了概括性情绪词，全部用可观测的视觉细节 ✅
-- [x] 景别在特写/中景/全景之间灵活切换（ECU/CU/MCU/MS/CS/FS/WS 全部使用） ✅
-- [x] "声音设计"列为每个镜头填写了完整内容 ✅
-- [x] 镜头时长总和与总时长一致（180s） ✅
-- [x] 每一处镜头选择均参考了 camera-grammar.md 情绪映射表 ✅
+- [x] Every scene contains at least 3 shots. ✅
+- [x] The “Visuals” column conveys emotion entirely through observable details. ✅
+- [x] The framing varies across close-ups, medium shots, and wider views, using the full range of ECU/CU/MCU/MS/CS/FS/WS. ✅
+- [x] Every shot has a complete entry in the “Sound design” column. ✅
+- [x] The shot durations add up to the full running time (180s). ✅
+- [x] Every shot choice draws on the emotion mapping table in `camera-grammar.md`. ✅

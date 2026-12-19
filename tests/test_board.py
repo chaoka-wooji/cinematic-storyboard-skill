@@ -26,7 +26,7 @@ class BoardTests(unittest.TestCase):
         validate(loop)
         self.assertTrue(loop["loop"])
         loop["shots"][0].pop("transition")
-        with self.assertRaisesRegex(ValueError, "交接"):
+        with self.assertRaisesRegex(ValueError, "transition"):
             validate(loop)
 
     def test_invalid_edits(self):
@@ -44,7 +44,7 @@ class BoardTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     validate(board)
         self.board["duration_ms"] += 1
-        with self.assertRaisesRegex(ValueError, "实际"):
+        with self.assertRaisesRegex(ValueError, "Actual duration"):
             validate(self.board)
 
     def test_partial(self):
@@ -57,9 +57,9 @@ class BoardTests(unittest.TestCase):
     def test_local_retime(self):
         original = deepcopy(self.shots)
         changed = self.shots[2]
-        changed["beats"] = [[1800, "十二点依次放大"], [2900, "十一点退场"], [4300, "停留"]]
-        changed["sound"] = "0–1800ms 每 150ms 一次木音，随后静默"
-        changed["video"] = "十二点各占 150ms 接力，1100ms 退场，停留 1400ms"
+        changed["beats"] = [[1800, "Enlarge the twelve dots in sequence"], [2900, "Eleven dots exit"], [4300, "Hold"]]
+        changed["sound"] = "0–1800 ms, one woodblock strike every 150 ms, then silence"
+        changed["video"] = "Relay across twelve dots at 150 ms each, exit over 1100 ms, hold for 1400 ms"
         validate(self.board)
         self.assertEqual([s["id"] for s, old in zip(self.shots, original) if s != old], ["S03"])
         self.assertEqual(self.shots[1]["transition"]["to"], "S03")
@@ -92,11 +92,13 @@ class BoardTests(unittest.TestCase):
         rows = re.findall(r"^\| (\d+) \|.*\| (\d+)s \|$", data, re.M)
         self.assertEqual([int(k) for k, _ in rows], list(range(1, 59)))
         self.assertEqual(sum(int(s) for _, s in rows), 180)
-        for scene in data.split("### 时间段 ")[1:]:
+        scenes = data.split("### Section ")[1:]
+        self.assertEqual(len(scenes), 17)
+        for scene in scenes:
             times = re.findall(r"^\| \d+ \|.*\| (\d+)s \|$", scene, re.M)
-            self.assertEqual(sum(map(int, times)), int(re.search(r"小计：(\d+)s", scene)[1]))
+            self.assertEqual(sum(map(int, times)), int(re.search(r"Subtotal: (\d+)s", scene)[1]))
         for name, count in [("05-text-to-image.md", 16), ("06-image-to-video.md", 11)]:
-            shots = re.findall(r"^### .*?镜(\d+)", read(path + name), re.M)
+            shots = re.findall(r"^### .*?Shot (\d+)", read(path + name), re.M)
             self.assertEqual(len(shots), count)
             self.assertEqual(len(set(shots)), count)
 

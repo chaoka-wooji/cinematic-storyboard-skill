@@ -1,60 +1,60 @@
 {
-  "title": "替班",
+  "title": "Covering the Shift",
   "ratio": "16:9",
   "duration_ms": 22000,
   "coverage": "board",
-  "assets": {"A": "小岑，蓝工装", "B": "师傅，白围裙", "K": "一把带橙绳的钥匙"},
+  "assets": {"A": "Xiao Cen in blue work clothes", "B": "Master in a white apron", "K": "A key on an orange cord"},
   "characters": {
-    "A": {"name": "小岑", "identity": "左眉短疤，齐耳发", "ref": "S01"},
-    "B": {"name": "师傅", "identity": "鬓角灰白", "ref": "S02"}
+    "A": {"name": "Xiao Cen", "identity": "Short scar on her left eyebrow, ear-length hair", "ref": "S01"},
+    "B": {"name": "Master", "identity": "Gray at the temples", "ref": "S02"}
   },
   "pace_ms": [1500, 5000],
   "scenes": [
-    {"n": 1, "title": "打烊", "start_ms": 0, "end_ms": 12000, "ids": ["S01", "S02"]},
-    {"n": 2, "title": "清晨", "start_ms": 12000, "end_ms": 22000, "ids": ["S03", "S04"], "pace_ms": [2000, 6000]}
+    {"n": 1, "title": "Closing time", "start_ms": 0, "end_ms": 12000, "ids": ["S01", "S02"]},
+    {"n": 2, "title": "Early morning", "start_ms": 12000, "end_ms": 22000, "ids": ["S03", "S04"], "pace_ms": [2000, 6000]}
   ],
   "threads": {
-    "空钩": {"question": "谁开明天的门？", "plant": "S01", "clues": ["S02"], "payoff": "S04", "answer": "小岑第一次独自开店。"}
+    "Empty hook": {"question": "Who will open the shop tomorrow?", "plant": "S01", "clues": ["S02"], "payoff": "S04", "answer": "Xiao Cen opens the shop on her own for the first time."}
   },
   "tracks": {
-    "钥匙": {
-      "kind": "prop", "owners": ["K"], "initial": "师傅手里",
+    "Key": {
+      "kind": "prop", "owners": ["K"], "initial": "With the master",
       "changes": [
-        {"at": "S02", "before": "师傅手里", "after": "小岑手里", "why": "师傅松手"},
-        {"at": "S04", "before": "小岑手里", "after": "门锁上", "why": "小岑开门"}
+        {"at": "S02", "before": "With the master", "after": "With Xiao Cen", "why": "The master lets go"},
+        {"at": "S04", "before": "With Xiao Cen", "after": "In the lock", "why": "Xiao Cen unlocks the door"}
       ]
     },
-    "开店安排": {
-      "kind": "memory", "owners": ["A"], "initial": "以为师傅会来",
-      "changes": [{"at": "S02", "before": "以为师傅会来", "after": "知道要独立开店", "why": "师傅交钥匙"}]
+    "Opening shift": {
+      "kind": "memory", "owners": ["A"], "initial": "Expects the master to come in",
+      "changes": [{"at": "S02", "before": "Expects the master to come in", "after": "Knows she has to open alone", "why": "The master hands her the key"}]
     }
   },
   "shots": [
     {
       "id": "S01", "scene": 1, "start_ms": 0, "end_ms": 4000, "assets": ["A"],
-      "purpose": "习惯落空", "camera": "柜后近景，焦点由左眉移至墙钩", "first": "小岑伸手去摸墙钩", "last": "手指悬在空钩前",
-      "beats": [[1700,"伸手"],[4000,"碰到空钩，转向画右"]], "sound": "右侧传来金属轻响",
-      "transition": {"to": "S02", "anchor": "右侧响声", "cut": "顺视线揭示钥匙去向"}
+      "purpose": "Break a familiar routine", "camera": "Close-up from behind the counter. Rack focus from her left eyebrow to the hook on the wall.", "first": "Xiao Cen reaches for the wall hook", "last": "Her fingers hover in front of the empty hook",
+      "beats": [[1700,"She reaches out"],[4000,"She touches the empty hook and turns toward screen right"]], "sound": "A faint metallic clink from the right",
+      "transition": {"to": "S02", "anchor": "The clink from the right", "cut": "Follow her eyeline to reveal where the key went"}
     },
     {
       "id": "S02", "scene": 1, "start_ms": 4000, "end_ms": 12000, "assets": ["A","B","K"],
-      "purpose": "第一次交班", "camera": "同轴双人中景，师傅在右", "first": "师傅举起钥匙", "last": "橙绳从小岑手边垂下",
-      "beats": [[3200,"师傅把钥匙递到两人中间"],[8000,"小岑伸手，师傅松开橙绳"]], "sound": "对白后橙绳扫过桌面",
-      "dialogue": [[500,2900,"小岑","您明早几点来？"],[4000,6200,"师傅","我明早睡个懒觉。"]],
-      "transition": {"to": "S03", "anchor": "橙绳垂下", "cut": "匹配橙绳位置，跳至晨光"}
+      "purpose": "Hand over the opening shift for the first time", "camera": "Medium two-shot on the same axis, with the master on the right", "first": "The master holds up the key", "last": "The orange cord dangles from Xiao Cen's hand",
+      "beats": [[3200,"The master holds the key out between them"],[8000,"Xiao Cen reaches for it and the master releases the orange cord"]], "sound": "After the dialogue, the orange cord brushes the counter",
+      "dialogue": [[500,2900,"Xiao Cen","When will you be here tomorrow morning?"],[4000,6200,"Master","I'm sleeping in tomorrow."]],
+      "transition": {"to": "S03", "anchor": "The dangling orange cord", "cut": "Match the position of the cord as we cut to morning light"}
     },
     {
       "id": "S03", "scene": 2, "start_ms": 12000, "end_ms": 19000, "assets": ["A","K"],
-      "purpose": "自己做决定", "camera": "门口侧面跟移", "first": "橙绳垂在她手边", "last": "小岑把钥匙举到锁眼前",
-      "expect": {"钥匙": "小岑手里", "开店安排": "知道要独立开店"},
-      "hold": "让观众等她回头看完空巷，再跟她走完门前的三步。",
-      "beats": [[3000,"她回望空巷"],[7000,"走到门前，抬手"]], "sound": "远处自行车铃，接三步脚音",
-      "transition": {"to": "S04", "anchor": "抬起的右手", "cut": "钥匙接近锁眼时切近"}
+      "purpose": "Show Xiao Cen making her own decision", "camera": "Track alongside her at the entrance", "first": "The orange cord dangles from her hand", "last": "Xiao Cen raises the key to the keyhole",
+      "expect": {"Key": "With Xiao Cen", "Opening shift": "Knows she has to open alone"},
+      "hold": "Hold as she looks back down the empty alley, then follow her all three steps to the door.",
+      "beats": [[3000,"She looks back down the empty alley"],[7000,"She walks up to the door and lifts her hand"]], "sound": "A distant bicycle bell, then three footsteps",
+      "transition": {"to": "S04", "anchor": "Her raised right hand", "cut": "Cut in as the key approaches the keyhole"}
     },
     {
       "id": "S04", "scene": 2, "start_ms": 19000, "end_ms": 22000, "assets": ["A","K"],
-      "purpose": "独自开门", "camera": "锁孔特写", "first": "钥匙尖触到锁眼", "last": "门缝透出晨光，钥匙留在锁上",
-      "beats": [[1400,"插入钥匙右转"],[3000,"松开钥匙，推开门"]], "sound": "锁舌弹回，门铃响"
+      "purpose": "Open the shop alone", "camera": "Extreme close-up of the keyhole", "first": "The tip of the key touches the keyhole", "last": "Morning light spills through the crack in the door. The key stays in the lock.",
+      "beats": [[1400,"She inserts the key and turns it to the right"],[3000,"She lets go of the key and pushes the door open"]], "sound": "The latch clicks back and the shop bell rings"
     }
   ]
 }

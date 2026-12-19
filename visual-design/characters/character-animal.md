@@ -1,30 +1,30 @@
-# 动物角色卡模板
+# Animal character card template
 
-## 适用范围
+## Scope
 
-故事中出现的非人类角色（宠物、野生动物、幻想生物等）。
+Use this template for nonhuman characters in the story, including pets, wild animals, and fantasy creatures.
 
-## 输出格式
+## Output format
 
 ```
-### 角色卡（动物）：{角色名称/物种}
+### Character card (animal): {Character name/species}
 
-| 属性 | 设定 |
+| Attribute | Design |
 |------|------|
-| 物种/品种 | [如：金毛寻回犬，成年雄性] |
-| 体型/体重 | [如：肩高60cm，体长约100cm，体重约30kg] |
-| 毛色/皮毛 | [如：全身金黄色长毛，背部颜色较深趋近棕金色，腹部和四肢内侧为浅奶油色。毛发质感浓密蓬松，尾部毛发尤其丰厚呈扇形散开] |
-| 头部特征 | [如：头骨宽阔，吻部长度中等，鼻镜黑色湿润，耳朵自然下垂长度约15cm] |
-| 眼睛 | [如：深棕色圆眼，眼白少，眼神温驯。内眼角下方有约1cm深色泪痕线] |
-| 尾巴 | [如：尾根粗尾尖细，自然状态下呈微弯上扬约30°，兴奋时高举并大幅度左右摇摆] |
-| 标志特征/伤痕 | [如：右耳边缘有一处约1.5cm的V形缺口，左前腿肘部有约3cm浅色旧疤痕] |
-| 项圈/配件 | [如：红色尼龙项圈（宽约2.5cm），银色金属名牌吊坠（圆形直径约2.5cm）] |
-| 核心配色 | [如：金棕色+奶油白+红色项圈] |
-| 出场镜头 | [如：镜8，镜12-15，镜20-22] |
+| Species/breed | [e.g., Adult male golden retriever] |
+| Build/weight | [e.g., 60 cm at the shoulder, about 100 cm long, approximately 30 kg] |
+| Coat color/texture | [e.g., Long golden coat, shading to a deeper brownish gold along the back and pale cream on the belly and inner legs. The fur is thick and fluffy, with especially full feathering that fans out along the tail.] |
+| Head | [e.g., Broad skull, medium-length muzzle, moist black nose, and naturally floppy ears about 15 cm long] |
+| Eyes | [e.g., Round, dark brown eyes with little white showing and a gentle gaze. A dark tear stain runs about 1 cm below the inner corner of each eye.] |
+| Tail | [e.g., Thick at the base and tapering to the tip. At rest, the tail curves gently upward at about 30°. When excited, the dog holds it high and wags it in broad sweeps.] |
+| Distinctive marks/scars | [e.g., A V-shaped notch about 1.5 cm across on the edge of the right ear and a pale old scar about 3 cm long on the left front elbow] |
+| Collar/accessories | [e.g., Red nylon collar about 2.5 cm wide with a round silver-colored metal name tag about 2.5 cm in diameter] |
+| Core palette | [e.g., Golden brown + cream white + red collar] |
+| Shot appearances | [e.g., Shots 8, 12–15, 20–22] |
 ```
 
-## 填写指南
+## Instructions
 
-- 动物的外形属性维度与人类不同，重点描述：毛色/皮毛纹理、体型比例、标志性姿态
-- 如有项圈、衣物、缰绳等配件，需单独列出
-- 若动物在故事中有外观变化（如受伤、沾泥、剃毛），分行列出时间点
+- Adapt the physical description to the animal's anatomy. Focus on coat color and texture, body proportions, and characteristic postures.
+- List accessories such as collars, clothing, and reins separately.
+- Give each change in appearance (such as an injury, a coating of mud, or a shaved patch) its own row and indicate when it occurs.

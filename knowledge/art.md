@@ -1,12 +1,12 @@
-# 视觉参考
+# Visual references
 
-按媒介读取一张或多张表。共 25 个可组合起点，使用风格标签前核对用户画面限制。
+Read one or more tables for the chosen medium. The 25 presets can be combined. Check each style label against the user's visual constraints.
 
-- [电影写实 6](../visual-design/styles/general/cinematic-real.md) 选择主光来源、反差与曝光余量。
-- [动画 5](../visual-design/styles/general/animation.md) 选择轮廓、质感、造型和运动方式。
-- [绘画 6](../visual-design/styles/general/painterly.md) 锁定笔触尺寸、边缘软硬与底材。
-- [风格化 8](../visual-design/styles/general/stylized.md) 提取主导图形、空间特征与颜色。
+- [Cinematic realism · 6](../visual-design/styles/general/cinematic-real.md) — Choose the key light, contrast, and exposure latitude.
+- [Animation · 5](../visual-design/styles/general/animation.md) — Choose silhouettes, texture, form, and movement.
+- [Painterly · 6](../visual-design/styles/general/painterly.md) — Set stroke size, edge softness, and the working surface.
+- [Stylized · 8](../visual-design/styles/general/stylized.md) — Identify dominant graphics, spatial qualities, and colors.
 
-把抽象词翻译成检查项。“轻盈”可由大面积浅背景、细轮廓和短促离地后慢落实现；“压迫”可由窄边界、低顶和逐渐侵占主体空间的暗部实现。缺少光线列时自行定义适用的照明或平涂方式。
+Turn abstract words into observable choices. Lightness might come from a broad pale background, fine contours, and a quick lift followed by a slow descent. A sense of confinement might come from tight framing, low ceilings, and shadows gradually encroaching on the subject. If a table lacks lighting information, specify appropriate lighting or flat fills.
 
-混合媒介先做连接帧，例如三维圆管正对镜头时截面与二维圆环重合，再改变深度。记录连接帧的中心、外径、色值及遮挡层级。
+When mixing media, design the transition frame first. For example, point a 3D tube straight at the camera so its cross section coincides with a 2D ring before changing depth. Record the center, outer diameter, color values, and occlusion order at the match.

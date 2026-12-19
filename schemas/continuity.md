@@ -1,30 +1,30 @@
-# 长片分镜与连续性 · v2.1
+# Long-form storyboards and continuity · v2.1
 
-这些字段可以单独使用。参阅 [基础格式](board.md) 和 [两场四镜样例](../examples/key/board.json)。所有时间均用整数毫秒。镜号顺序取自 shots 数组，允许插入 S02B。
+Use these extensions independently as needed. See the [base format](board.md) and [four-shot, two-scene example](../examples/key/board.json). All times are integer milliseconds. The `shots` array determines order, so you can insert an ID such as `S02B`.
 
-## 场次与节奏
+## Scenes and pacing
 
-- 项目 `scenes` 为非空数组。每场写唯一正整数 `n`、非空 `title`、成片时间 `start_ms` 和 `end_ms`、有序镜号数组 `ids`。各镜 `scene` 填所属场号。各场依次覆盖全片，场界与所属首尾镜对齐。
-- 项目或场次 `pace_ms` 填 [建议最短, 建议最长]，两个正整数，场次优先。未指定范围时只统计。镜头 `hold` 填具体的长镜保留理由，只豁免超长提醒。
-- 每镜 `dialogue` 填多行 [镜内起点, 镜内终点, 说话人, 台词]。起点可为零，终点须在本镜内，允许多人同期说话。文字说明和实际录音另行核对。
-- 超长镜从动作边界与说话人变化处找候选。排除落在任一台词内部或造成一侧过短的点，优先减少两段超长量，再取靠近中点者。两段仍可能偏长。超短或没有可用切点只给建议。该操作保留原片时间轴。
-- `--report` 中 overall 和 scenes 含镜数、均值、中位数、最短和最长镜长、flags 和 holds。frames 以镜号为键。pace 中 offset_ms 为候选镜内时间，at_ms 为成片时间。比如样例 S02 从第 4 秒起，镜内第 4 秒换人说话，对应成片第 8 秒。
+- When supplied, the project's `scenes` array must contain at least one scene. Each scene needs a unique positive integer `n`, a nonempty `title`, absolute `start_ms` and `end_ms`, and an ordered array of shot `ids`. Set each shot's `scene` to its scene number. Scenes cover the entire edit in order, aligned to their first and last shots.
+- Set `pace_ms` to a pair of positive integers giving the suggested minimum and maximum shot length. A scene setting overrides the project range. Without a range the report provides statistics only. A specific reason in a shot's `hold` field exempts it from the long-shot warning only.
+- Each shot's `dialogue` contains rows of `[local start, local end, speaker, line]`. Start may be zero. End must be within the shot. Overlapping voices are allowed. Check descriptions separately against the recording.
+- For long shots, candidate cuts come from beat boundaries and speaker changes. Discard points inside any line or with too little time on either side. Minimize the larger excess over the upper limit, then prefer the point closest to the midpoint. Both parts could still be long. Short shots and shots without a viable cut receive advice only. This review preserves the timeline.
+- The `--report` output includes counts, mean, median, shortest and longest shot durations, `flags`, and `holds` under `overall` and `scenes`. The `frames` object uses shot IDs as keys. Under `pace`, `offset_ms` gives the candidate's local time and `at_ms` its absolute time. In the example, S02 starts at 4 seconds and the speaker changes 4 seconds into the shot, at 8 seconds in the edit.
 
-## 伏笔
+## Story threads
 
-`threads` 用简短的线索名称作键。每项写 question、plant 和可选的 clues 数组。已经回收时填 payoff 与 answer，有意留白时只填 open_reason。镜号必须存在、顺序严格递增。用一镜内的动作表达同镜的多次变化。报告中的 threads 列全表，每镜的 threads 列关联名称。预演默认折叠答案，供内部审阅。
+Key `threads` by short descriptive names. Each entry contains a `question`, a `plant` shot ID, and an optional array of `clues`. For a resolved thread, supply `payoff` and `answer`. For a deliberately unresolved question, supply `open_reason` instead. Referenced shots must exist and follow strictly increasing playback order. Describe multiple developments within a single shot through its action beats. The report includes all threads at project level and related names per shot. The viewer initially collapses the answers for internal review.
 
-## 角色和状态
+## Characters and state
 
-- `characters` 的键为资产 ID，值含 name、identity。可选 ref 指向引用这个角色的镜号。角色的固定特征与临时外观分开记录。
-- `tracks` 用易读名称作键，填写 kind、owners、initial、changes。kind 可选 look 外观、prop 道具、memory 角色认知、relationship 关系。owners 是非空资产 ID 数组。initial 是初始状态文本。
-- 变化数组按播放顺序写，每条含 at 镜号、before、after 与 why。before 必须与累积状态逐字相同。变化在该镜结束时生效，每条轨在每镜最多一次。循环项目的 look 和 prop 在尾镜结束时必须复位。
-- 镜头 `expect` 用轨道名映射到**入镜**应有状态。例如 S02 末交钥匙，S03 填 `{"钥匙":"小岑手里"}`。校验失败会定位到镜号及冲突项。报告 entry 展示涉及本镜资产、变化或断言的状态，changes 列本镜变化，references 列角色参考镜号。未标注的剧情矛盾仍需人工审阅。
+- Key `characters` by asset ID. Include `name` and `identity`. An optional `ref` points to a shot that references this character. Separate stable traits from temporary appearance.
+- Key `tracks` by readable names. Each track needs `kind`, `owners`, `initial`, and `changes`. Choose `look` for appearance, `prop` for objects, `memory` for what a character knows, or `relationship` for interpersonal changes. Use a nonempty array of asset IDs for `owners` and text for the initial state.
+- List changes in playback order. Each entry includes a shot ID in `at`, plus `before`, `after`, and `why`. The `before` value must match the accumulated state exactly. Changes take effect at the end of the shot, at most once per track per shot. A looping project's appearance and prop tracks must reset by the end of its final shot.
+- Each shot's `expect` maps track names to their required **entry** states. For example, after the key changes hands at the end of S02, S03 specifies `{"Key":"With Xiao Cen"}`. A failure identifies the shot and conflicting item. In the report, `entry` covers states relevant to the shot's assets, changes, or assertions. The `changes` object lists changes in that shot, and `references` lists character reference shots. Unannotated story contradictions require human review.
 
-## 导出和复核
+## Export and review
 
-用 `--html` 直接查看文字预演，可按场次、镜号、人物、对白、轨道名和线索名检索或跳转。地址尾部可加 `#S03`。刷新前导出审阅 JSON，使用该文件重新生成 HTML 即可保留审阅标记。
+Use `--html` for a text preview. Jump by scene or search by shot ID, character, dialogue, track, or thread name. Append `#S03` to the URL to open a specific shot. Export review JSON before refreshing. Rebuild the HTML from that file to retain review marks.
 
-可选 `--plan` 导出逐镜参考清单，含参考镜号、待补参考、首帧文字及出镜变化。清单只自动附加角色固定特征和外观、道具入镜状态。已写在原提示词中的内容原样保留。需自行核对原文与状态表是否冲突。
+The optional `--plan` export lists references by shot, missing references, first-frame text, and changes at the end of the shot. It automatically adds only stable character traits and entry states for appearance and props. Original prompt text stays intact. Check that text against the state log yourself.
 
-如已有本地素材，可搭配 `--html` 或 `--plan` 指定 `--frames 目录`。使用与镜号大小写相同的文件名，如 S01.png、S01-end.webp。支持 PNG、JPEG、WebP，匹配文件总量上限 64 MiB。检查文件头，不做图像内容识别。首图状态仅指是否匹配文件。HTML 会携带内嵌图片和项目全文，分享前检查授权与剧透。通过页面载入的本地图仅在当前页面使用。以上步骤均可离线执行。
+If you have local assets, combine `--frames DIRECTORY` with `--html` or `--plan`. Match the case of each shot ID, as in `S01.png` and `S01-end.webp`. Supported formats are PNG, JPEG, and WebP. Matching files may total up to 64 MiB. The script checks file headers only. First-frame status tells you whether a matching file exists. HTML includes embedded images and the entire project, so check permissions and spoilers before sharing. Images selected through the viewer stay in the current tab. All steps work offline.

@@ -1,15 +1,15 @@
-# 类型选择
+# Choosing a profile
 
-用主类型决定观众要读懂什么，用辅助类型决定如何呈现。只采用适用字段。
+The primary profile determines what the audience needs to understand. The secondary profile shapes the presentation. Use only relevant fields.
 
-| 类型 | 先锁定 | 设计动作与审阅方法 |
+| Profile | Lock first | Design and review |
 |---|---|---|
-| 剧情 Film | 人物所求、阻碍与选择 | 先画人物方位，决定何时从行动者切到观察者。遮住对白仍能看见选择的后果吗？ |
-| 动画 Animation | 身体比例、关节和变形限度 | 为关键姿态做剪影检查，预备后发力，跟随部件延迟停下，接地脚避免滑移 |
-| 广告 Commercial | 单一卖点、可验证的产品依据 | 一次使用动作展示前后差别，给包装和行动指引留阅读时间。标出未经核实的主张 |
-| 品牌 Brand | 品牌命题与识别资产 | 从识别形态提取一条运动规则，先以局部出现，结尾完整回收。移除落版后还有何辨识点？ |
-| 动态图形 MG | 网格、母形、字体层级 | 在同一空间内变换尺度、遮罩或拓扑，交接时保留一个锚点。检查文字可读时间和连续速度 |
-| 音乐影像 MV | 乐段、重音、呼吸和歌词 | 选一个反复出现的声音对应同一视觉动作，第二次改变尺度或相位。未听到音频时把节拍标为暂定 |
-| 纪录 Documentary | 可核实事实、采访和素材清单 | 分开列实拍、待拍和示意重建，引用原始时码。缺失的引语和事实留空，不把重建标为实录 |
+| Narrative film | Desire, obstacle, and choice | Map character positions before deciding when to cut from actor to observer. Are the consequences still visible with dialogue muted? |
+| Animation | Body proportions, joints, deformation limits | Check key poses in silhouette. Anticipate force, delay settling in trailing parts, and prevent planted feet from sliding. |
+| Commercial | One selling point and verifiable evidence | Show the difference before and after one use. Allow time to read packaging and the call to action. Flag unverified claims. |
+| Brand film | Brand proposition and identifying assets | Derive a motion rule from the brand shape. Reveal part of it early and the full form at the end. What identifies the brand without the end card? |
+| Motion graphics (MG) | Grid, base shape, type hierarchy | Transform scale, masks, or topology within a shared space. Keep an anchor through each transition. Check reading time and speed continuity. |
+| Music video (MV) | Sections, accents, breaths, lyrics | Pair a repeated sound with a visual action. Change its scale or phase on the second occurrence. Mark timing as provisional until the audio is available. |
+| Documentary | Verifiable facts, interviews, and footage inventory | Separate recorded material, planned shots, and illustrative reconstructions. Cite source timecodes. Leave missing facts or quotes blank and label reconstructions accurately. |
 
-混合示例，品牌 × MG 先锁定字标的不可变轮廓，再让负形带动图形变化。纪录 × 动画先保留证据来源，再用明确标识的动画解释不可见过程。
+For brand motion graphics, lock the wordmark's silhouette and let negative space drive the transformation. In an animated documentary, retain the evidence trail and clearly label animation that explains otherwise invisible processes.

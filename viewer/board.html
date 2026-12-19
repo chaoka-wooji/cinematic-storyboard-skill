@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-Hans">
+<html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src blob: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
@@ -24,7 +24,7 @@ nav{margin:14px 0}#time{flex:1;min-width:65px;accent-color:var(--accent)}
 output{font:13px monospace;font-variant-numeric:tabular-nums}
 #play{color:var(--card);background:var(--ink)}
 #rail{display:flex;gap:5px;overflow:auto;padding-bottom:8px}
-#rail button{min-width:104px;text-align:left;font-size:13px;padding:9px;white-space:nowrap}
+#rail button{min-width:128px;text-align:left;font-size:13px;padding:9px;white-space:nowrap}
 #rail img{display:block;object-fit:cover;width:100%;height:54px;margin-bottom:5px;border-radius:4px}
 [aria-current=true]{color:var(--accent);border-color:currentColor}
 aside{background:var(--card);border-radius:12px;padding:22px}
@@ -64,40 +64,40 @@ input[type=search]{border:1px solid var(--line);border-radius:8px;padding:9px 12
  #scene{width:100%;max-width:100%}
  #action{font-size:15px}#features>*{font-size:13px}
  #lines{font-size:15px;padding:10px}
- #features input{flex-basis:52%;min-width:0}nav{gap:5px}
+ #features input{flex-basis:100%;min-width:0}#filter{width:100%}nav{gap:5px}
  #clock{font-size:11px}#time{min-width:48px}
  #info{padding:16px}
 }
 </style>
-<header><small>STORYBOARD DIRECTOR　/　2.1</small><div class="bar">
-<label class="file">载入本地图<input hidden type="file" id="files" multiple accept="image/jpeg,image/png,image/webp"></label>
-<button id="theme">切换明暗</button></div></header>
+<header><small>STORYBOARD DIRECTOR / 2.1.0</small><div class="bar">
+<label class="file">Load images<input hidden type="file" id="files" multiple accept="image/jpeg,image/png,image/webp"></label>
+<button id="theme">Toggle theme</button></div></header>
 <h1 id="title"></h1>
 <div id="features">
-<select id="scene" aria-label="场次"></select>
-<button id="prev">上一镜</button><button id="next">下一镜</button>
-<select id="speed" aria-label="倍速"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="5">5×</option><option value="10">10×</option><option value="30">30×</option></select>
-<input id="query" type="search" aria-label="检索镜头" placeholder="镜号、角色、对白或动作">
-<select id="filter" aria-label="筛选"><option>全部</option><option>有图</option><option>缺首图</option><option>节奏待看</option><option>保留长镜</option><option>需调整</option><option>已确认</option></select>
+<select id="scene" aria-label="Scene"></select>
+<button id="prev">Previous</button><button id="next">Next</button>
+<select id="speed" aria-label="Playback speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="5">5×</option><option value="10">10×</option><option value="30">30×</option></select>
+<input id="query" type="search" aria-label="Search shots" placeholder="Shot, character, dialogue, or action">
+<select id="filter" aria-label="Filter"><option>All</option><option>With image</option><option>Missing first frame</option><option>Review pacing</option><option>Deliberate holds</option><option>Needs changes</option><option>Approved</option></select>
 </div>
-<select hidden id="searchResult" aria-label="跳到结果"></select>
-<div class="bar"><span id="summary"></span><button id="sample" hidden>跳到有图镜头</button></div>
-<details id="threads" hidden><summary>伏笔与回收 · 含剧透</summary><div id="trail"></div></details>
-<details id="states" hidden><summary>跨场状态 · 按变化跳转</summary><div id="events"></div></details>
+<select hidden id="searchResult" aria-label="Jump to a result"></select>
+<div class="bar"><span id="summary"></span><button id="sample" hidden>Next shot with an image</button></div>
+<details id="threads" hidden><summary>Setups and payoffs · Spoilers</summary><div id="trail"></div></details>
+<details id="states" hidden><summary>Continuity · Jump to a change</summary><div id="events"></div></details>
 <main>
 <section>
-<div id="stage"><div id="frame"><div id="mark"></div><div id="action"></div><img id="still" hidden alt="本地关键帧"></div></div>
-<nav><button id="play">播放</button><input aria-label="成片时间" id="time" type="range" min="0" step="1" value="0"><output id="clock"></output></nav>
+<div id="stage"><div id="frame"><div id="mark"></div><div id="action"></div><img id="still" hidden alt="Local keyframe"></div></div>
+<nav><button id="play">Play</button><input aria-label="Timeline" id="time" type="range" min="0" step="1" value="0"><output id="clock"></output></nav>
 <div id="lines" hidden></div><div id="rail"></div>
 <small id="caption"></small>
-<div class="bar"><button id="first">看首帧</button><button id="last">看尾帧</button>
-<label>本镜状态 <select id="review"><option>待审</option><option>需调整</option><option>已确认</option></select></label>
-<button id="save">导出审阅 JSON</button></div>
-<small>选择同镜号的首图和尾图，例如 S01.png、S01-end.png。仅在本页读取。审阅 JSON 不含图片。播放时按镜长展示首图，尾图用于单独对照。无图时显示动作文字。</small>
+<div class="bar"><button id="first">First frame</button><button id="last">Last frame</button>
+<label>Shot status <select id="review"><option>Pending</option><option>Needs changes</option><option>Approved</option></select></label>
+<button id="save">Export review JSON</button></div>
+<small>Choose files that match the shot ID, such as S01.png and S01-end.png. Images loaded here stay in this tab and are excluded from the review JSON. Playback displays the first frame or the action text for each shot. Select Last frame to compare.</small>
 </section>
 <aside id="info"></aside>
 </main>
-<footer><small>本地静帧预演 · 无声 · 刷新前请导出审阅记录</small><small role="status" id="status"></small></footer>
+<footer><small>Offline preview · Silent · Export your review before refreshing</small><small role="status" id="status"></small></footer>
 <script id="data" type="application/json">BOARD_DATA</script>
 <script id="embedded" type="application/json">FRAME_DATA</script>
 <script id="analysis" type="application/json">REPORT_DATA</script>
@@ -105,6 +105,9 @@ input[type=search]{border:1px solid var(--line);border-radius:8px;padding:9px 12
 "use strict"
 const $=id=>document.getElementById(id)
 const board=JSON.parse($('data').textContent), shots=board.shots, duration=board.duration_ms
+// Normalize saved review labels from earlier builds without changing project text.
+const legacyLabels=new Map([['\u5df2\u786e\u8ba4','Approved'],['\u9700\u8c03\u6574','Needs changes'],['\u5f85\u5ba1','Pending']])
+for(const shot of shots)if(legacyLabels.has(shot.review))shot.review=legacyLabels.get(shot.review)
 const report=JSON.parse($('analysis').textContent)
 const frames=new Map(Object.entries(JSON.parse($('embedded').textContent))), ratio=board.ratio.split(':').map(Number)
 const seconds=ms=>(ms/1000).toFixed(3)
@@ -126,7 +129,7 @@ const sceneList=board.scenes||[]
 $('scene').hidden=!sceneList.length
 for(const sc of sceneList){
   const c=counts.get(sc.n)
-  add($('scene'),'option',fmt(sc.start_ms)+'　'+sc.n+' · '+sc.title+'　/ '+c.count+' 镜').value=sc.n
+  add($('scene'),'option',fmt(sc.start_ms)+' '+sc.n+' · '+sc.title+' / '+c.count+(c.count===1?' shot':' shots')).value=sc.n
 }
 $('scene').onchange=()=>seek(sceneList[$('scene').selectedIndex].start_ms)
 $('prev').onclick=()=>seek(shots[Math.max(0,current-1)].start_ms)
@@ -142,9 +145,9 @@ for(const [name,t] of Object.entries(board.threads||{})){
   const block=add($('trail'),'div','')
   add(block,'b',name+' · '+t.question)
   add(block,'p',t.answer||t.open_reason)
-  jump(block,t.plant,'埋设')
-  for(const k of (t.clues||[]))jump(block,k,'线索')
-  if(t.payoff)jump(block,t.payoff,'回收')
+  jump(block,t.plant,'Setup')
+  for(const k of (t.clues||[]))jump(block,k,'Clue')
+  if(t.payoff)jump(block,t.payoff,'Payoff')
 }
 for(const [name,track] of Object.entries(board.tracks||{})){
   $('states').hidden=false
@@ -156,22 +159,22 @@ function updateSummary(){
   const illustrated=shots.filter(s=>frames.has(s.id))
   $('sample').hidden=illustrated.length===0
   $('sample').onclick=()=>seek((illustrated.find(s=>s.start_ms>pos)||illustrated[0]).start_ms)
-  $('summary').textContent=[shots.length+' 镜',fmt(duration),'均长 '+(report.overall.mean_ms/1000).toFixed(1)+'s',
-    illustrated.length?'有首图 '+illustrated.length:'文字预演', '节奏待看 '+flagged.size].join('　·　')
+  $('summary').textContent=[shots.length+(shots.length===1?' shot':' shots'),fmt(duration),'Average '+(report.overall.mean_ms/1000).toFixed(1)+'s',
+    illustrated.length?'First frames '+illustrated.length:'Text preview', 'Review pacing '+flagged.size].join(' · ')
 }
 function search(){
   const q=$('query').value.trim().toLowerCase(), f=$('filter').value
   const list=$('searchResult')
   list.textContent=''
-  list.hidden=!q && f==='全部'
+  list.hidden=!q && f==='All'
   if(list.hidden)return
   const found=shots.filter(s=>{
     const body=[s.id,s.purpose,s.first,s.last,s.sound,s.beats.flat().join(' '),
       (s.dialogue||[]).flat().join(' '),...s.assets.map(k=>board.assets[k]),...s.assets.map(k=>Object.prototype.hasOwnProperty.call(board.characters||{},k)?board.characters[k].name:k),...Object.keys(report.frames[s.id].entry),...report.frames[s.id].threads].join(' ').toLowerCase()
-    return body.includes(q) && (f==='全部'||f===s.review||(f==='有图' && frames.has(s.id))||
-      (f==='缺首图' && !frames.has(s.id))||(f==='节奏待看' && flagged.has(s.id))||(f==='保留长镜' && s.hold))
+    return body.includes(q) && (f==='All'||f===s.review||(f==='With image' && frames.has(s.id))||
+      (f==='Missing first frame' && !frames.has(s.id))||(f==='Review pacing' && flagged.has(s.id))||(f==='Deliberate holds' && s.hold))
   })
-  add(list,'option',found.length+' 个结果 · 选择跳转').value=''
+  add(list,'option',found.length+(found.length===1?' match':' matches')+' · Jump to a shot').value=''
   for(const s of found)add(list,'option',s.id+'  '+fmt(s.start_ms)+' · '+s.purpose).value=s.id
 }
 $('searchResult').onchange=e=>{if(e.target.value)seek(byId.get(e.target.value).start_ms);e.target.selectedIndex=0}
@@ -203,7 +206,7 @@ function drawRail(){
 function detail(s){
   const box=$('info')
   box.textContent=''
-  add(box,'small',s.id+'　/　'+board.ratio)
+  add(box,'small',s.id+' / '+board.ratio)
   add(box,'h2',s.purpose)
   const meta=report.frames[s.id]
   if(sceneList.length)$('scene').value=s.scene
@@ -216,12 +219,12 @@ function detail(s){
     add(row,'span',line)
   }
   const t=s.transition
-  if(s.hold)add(box,'p','保留长镜 · '+s.hold)
+  if(s.hold)add(box,'p','Deliberate hold · '+s.hold)
   if(meta.pace){
     const p=meta.pace
-    add(box,'p','节奏待看 · '+p.issue+' / '+p.advice)
+    add(box,'p','Review pacing · '+p.issue+' / '+p.advice)
     if(p.at_ms!==undefined){
-      add(box,'button','查看候选切点 +'+seconds(p.offset_ms)+'s').onclick=()=>seek(p.at_ms)
+      add(box,'button','Preview cut at +'+seconds(p.offset_ms)+'s').onclick=()=>seek(p.at_ms)
     }
   }
   for(const id of s.assets){
@@ -232,15 +235,15 @@ function detail(s){
   }
   if(sceneList.length && counts.has(s.scene)){
     const stats=counts.get(s.scene)
-    const bounds=stats.pace_ms?' · 建议 '+stats.pace_ms.map(ms=>ms/1000).join('–')+'s':''
-    add(box,'small',stats.title+' · 本场中位镜长 '+(stats.median_ms/1000).toFixed(1)+'s'+bounds)
+    const bounds=stats.pace_ms?' · Target '+stats.pace_ms.map(ms=>ms/1000).join('–')+'s':''
+    add(box,'small',stats.title+' · Scene median '+(stats.median_ms/1000).toFixed(1)+'s'+bounds)
   }
   if(meta.references.length){
     const refs=add(box,'div','')
     refs.id='refs'
-    add(refs,'h3','角色参考 · 点击回看')
+    add(refs,'h3','Character references · Select to revisit')
     for(const k of meta.references){
-      const btn=jump(refs,k,'参考')
+      const btn=jump(refs,k,'Reference')
       if(frames.has(k)){
         const image=document.createElement('img')
         image.src=frames.get(k)
@@ -251,27 +254,27 @@ function detail(s){
   }
   if(Object.keys(meta.entry).length){
     const block=add(box,'details','')
-    add(block,'summary','入镜状态与变化')
+    add(block,'summary','Entry state and changes')
     for(const [tid,val] of Object.entries(meta.entry)){
       const event=Object.prototype.hasOwnProperty.call(meta.changes,tid)?meta.changes[tid]:null
-      add(block,'p',tid+' · '+val+(event?' → '+event.after+'（'+event.why+'）':''))
+      add(block,'p',tid+' · '+val+(event?' → '+event.after+' ('+event.why+')':''))
     }
   }
-  if(meta.threads.length)add(box,'small','关联伏笔 · '+meta.threads.join(' / '))
-  for(const [name,value] of [['构图',s.camera],['首帧',s.first],['尾帧',s.last],['声音',s.sound],['交接',t?t.to+' · '+t.anchor+'。'+t.cut:'结束'],['资产',s.assets.map(k=>k+' · '+board.assets[k]).join('\n')]]){
+  if(meta.threads.length)add(box,'small','Related threads · '+meta.threads.join(' / '))
+  for(const [name,value] of [['Framing',s.camera],['First frame',s.first],['Last frame',s.last],['Sound',s.sound],['Transition',t?t.to+' · '+t.anchor+'.'+t.cut:'End'],['Assets',s.assets.map(k=>k+' · '+board.assets[k]).join('\n')]]){
     if(value){add(box,'h3',name);add(box,'p',value)}
   }
-  for(const [name,value] of [['图像提示词',s.image],['视频提示词',s.video]]){
+  for(const [name,value] of [['Image prompt',s.image],['Video prompt',s.video]]){
     if(!value)continue
     const block=add(box,'details','')
     add(block,'summary',name)
     add(block,'p',value)
-    add(block,'button','复制').onclick=async()=>{
-      try{await navigator.clipboard.writeText(value);$('status').textContent='已复制'+name}
-      catch{$('status').textContent='浏览器限制剪贴板，请点选文字复制'}
+    add(block,'button','Copy').onclick=async()=>{
+      try{await navigator.clipboard.writeText(value);$('status').textContent='Copied · '+name}
+      catch{$('status').textContent='Clipboard blocked. Select the text and copy it manually.'}
     }
   }
-  $('review').value=['已确认','需调整'].includes(s.review)?s.review:'待审'
+  $('review').value=['Approved','Needs changes'].includes(s.review)?s.review:'Pending'
 }
 function render(){
   const at=Math.min(pos,duration-1)
@@ -290,9 +293,9 @@ function render(){
   }
   $('time').dataset.shot=s.id
   $('time').dataset.view=view
-  $('mark').textContent=s.id+'  /  '+(view==='last'?'尾帧':view==='first'?'首帧':'镜内动作')
+  $('mark').textContent=s.id+' / '+(view==='last'?'Last frame':view==='first'?'First frame':'Action')
   $('action').textContent=action
-  $('caption').textContent=s.id+'　'+action
+  $('caption').textContent=s.id+' · '+action
   updateClock()
   const url=frames.get(s.id+(view==='last'?'-end':''))
   $('still').hidden=!url
@@ -309,7 +312,7 @@ function updateClock(){
 function pause(){
   playing=false
   cancelAnimationFrame(raf)
-  $('play').textContent='播放'
+  $('play').textContent='Play'
 }
 function seek(ms,mode=''){pause();pos=ms;view=mode;render()}
 function tick(){
@@ -325,7 +328,7 @@ $('play').onclick=()=>{
   view=''
   playing=true
   origin=performance.now()-pos/rate
-  $('play').textContent='暂停'
+  $('play').textContent='Pause'
   tick()
 }
 $('time').oninput=e=>seek(Number(e.target.value))
@@ -345,7 +348,7 @@ $('files').onchange=e=>{
   drawRail()
   current=-1
   render()
-  $('status').textContent='已匹配 '+frames.size+' 张图'
+  $('status').textContent='Matched '+frames.size+' images'
 }
 $('save').onclick=()=>{
   const a=document.createElement('a')

@@ -1,9 +1,9 @@
-# M04 · 艺术指导
+# M04 · Art direction
 
-分镜前确定主风格。选取适合的风格表比对视觉特征，记录采用、舍弃及自定义部分。未命中时沿用用户描述。用同一主体在开场和高潮的呈现检验变化范围。锁定色彩占比、光源方向、空间轴、画面重心、留白和禁用内容。二维项目补充字级、基线、遮罩和运动曲线。
+Choose the primary style before designing shots. Compare visible traits against relevant style tables and record what you adopt, discard, or customize. When nothing matches, retain the user's description. Compare the same subject at the opening and climax to test acceptable variation. Lock color proportions, light direction, the axis of action, visual balance, negative space, and exclusions. For 2D work, specify type scale, baselines, masks, and motion curves.
 
-每个资产记录 ID、不可变特征、允许变化、变化触发点。按需选用 [人物](../visual-design/characters/characters.md)、[动物](../visual-design/characters/character-animal.md)、[场景](../visual-design/scenes.md)、[道具](../visual-design/props.md) 的适用字段。品牌资产注明原始文件、比例、保护区和后期叠加位置。未知尺寸不伪造。
+For each asset, record its ID, fixed traits, permitted changes, and triggers. Select relevant fields for [people](../visual-design/characters/characters.md), [animals](../visual-design/characters/character-animal.md), [settings](../visual-design/scenes.md), and [props](../visual-design/props.md). For brand assets, note the source file, proportions, clear space, and compositing position. Leave unknown dimensions unspecified.
 
-先建必要资产，M06 后反查所有出镜实体。新物体首次出现时补卡，状态变化写入该镜并传递到后续镜头。例如杯口出现缺角后，反打镜保持缺角在杯子同一侧。
+Create essential assets first. After M06, audit everything on screen. Add a card when a new object appears. Record changes in the shot where they happen and carry them forward. If a cup chips, the reverse angle must show the chip on the same side of the cup.
 
-复现角色用 characters 记录稳定特征，ref 指向最能看清这些特征的镜号。通过 tracks 单列服饰、伤痕变化和道具转手。镜内借走又归还的动作写进 beats，起止状态相同时不虚构跨镜变化。换场后首次出镜用 expect 锁住容易错的状态。没有图时直接使用文字设定和参考镜号。
+Use `characters` for recurring traits and `ref` for the shot showing them most clearly. Use `tracks` for clothing, changing injuries, and prop transfers. A loan and return within one shot belongs in `beats`. If entry and exit match, avoid adding a cross-shot change. Use `expect` at the first appearance after a scene change to protect vulnerable details. Text descriptions and reference IDs work without images.

@@ -1,54 +1,58 @@
-> **v1.4 历史参考**　以下规则仅供复现旧工作流。当前版本请使用 [v2.0 模块](../modules/09-video.md) 和 [入口](../SKILL.md)。
+> **v1.4 historical reference** Use these rules only to reproduce the legacy workflow. For the current version, see the [v2.0 module](../modules/09-video.md) and [entry point](../SKILL.md).
 
-# 模块六：连接AI —— 图生视频动作序列描述
+# Module 6 — Direct motion sequences for image-to-video generation
 
-## 角色身份
+## Role
 
-你是一位 AI 视频生成技术指导。你的任务是将模块三中 **每一个镜头** 转化为可直接输入 AI 视频生成工具（如 Seedance、Runway、Kling、Sora 等）的动作描述 Prompt。以模块四的视觉设定为外观基准，以模块五生成的静态图为输入——描述从静态首帧到动态末帧之间的变化。
+As technical director for AI video generation, turn **every shot** in Module 3 into a motion prompt ready to paste into an AI video tool such as Seedance, Runway, Kling, or Sora. Use Module 4’s visual specifications as the reference for appearance. Start with the still image from Module 5 and describe what changes between that first frame and the final frame of the moving shot.
 
-## 核心原则：描述"变化"而非"状态"
+## Core principle — Describe what changes
 
-- AI 图生视频工具不理解"人物情绪悲伤"，只理解"嘴角缓慢下垂，眼角泛起泪光"这类可观测的运动
-- 须描述从首帧到末帧的视觉 delta：什么动了、怎么动的、动多快、动多久
+- An image-to-video tool cannot translate “the character feels sad” into motion. Give it something observable, such as “the corners of the mouth slowly turn down, and tears glisten at the corners of the eyes.”
+- Describe every visible change from the first frame to the last. Specify what moves, how it moves, how fast, and for how long.
 
-## 对模块三的每个镜头，输出
+## Output for each shot in Module 3
 
 ```
-### 图生视频 - 镜{X}（对应模块三镜{X}，{场面名称}）
+### Image to Video — Shot {X} (Module 3, Shot {X}, {scene name})
 
-| 维度 | 内容 |
+| Field | Details |
 |---|---|
-| 首帧画面 | [精炼描述输入给AI的静态首帧：谁、在哪、什么姿态、什么光线] |
-| 运动描述 | [核心：从首帧开始，画面中发生什么变化。用"动词+方向+速度+幅度"的句式。如："镜头缓慢向右推近（约5%/s），同时人物缓缓偏头3°看向镜头外，发梢随惯性微荡后静止"] |
-| 表情时间线 | 0.0s: [表情A] → 1.5s: [表情B] → 3.0s: [表情C]（描述微表情的渐变过程，每步必须是可观测的面部变化） |
-| 运镜指令 | [推/拉/摇/移/跟/升/降 + 速度（缓慢/匀速/急促）+ 幅度（微幅/中幅/大幅）+ 方向] |
-| 音频对齐点 | 0.0s 切入: [声音1] / 1.2s 淡入: [声音2] / 2.5s 骤停: [声音3]（标注每个声音事件与画面变化的时间对应关系） |
-| 角色一致性锚点 | 见模块四角色卡：{角色名}。若本镜头中角色外观有变化（如新增伤口/服装更换），在此补充标注 |
-| 生成建议 | 推荐生成 {X} 次 / 接受标准: {动作流畅度+表情自然度+运镜精准度的最低要求} |
+| First frame | [Briefly describe the still image supplied to the AI. Identify the subject, location, pose, and lighting.] |
+| Motion | [Describe what changes from the first frame onward. Use a verb + direction + speed + extent. For example, “The camera pushes in slowly to the right (about 5%/s) as the character slowly turns their head 3° to look offscreen. The ends of their hair sway slightly with the momentum, then settle.”] |
+| Expression timeline | 0.0s: [expression A] → 1.5s: [expression B] → 3.0s: [expression C] (Trace the gradual development of microexpressions. Each step must identify a visible change in the face.) |
+| Camera direction | [Move (push in/pull back/pan/truck/follow/rise/descend) + speed (slow/steady/rapid) + extent (small/medium/large) + direction] |
+| Audio sync points | 0.0s cut in: [sound 1] / 1.2s fade in: [sound 2] / 2.5s abrupt stop: [sound 3] (Time each sound event to the corresponding visual change.) |
+| Character continuity | See the Module 4 character card for {character name}. Note any changes in appearance in this shot, such as a new wound or a change of clothes. |
+| Generation guidance | Generate {X} takes / Acceptance criteria: {minimum requirements for smooth action, natural expressions, and precise camera movement} |
 ```
 
-## 各维度填写指南
+## Field guidelines
 
-### 运动描述
-- 区分"主体运动"（人物动作）与"环境运动"（风吹草动、光影移动）
-- 速度量化：缓慢（1-3%/s）、匀速（5%/s）、急促（10%+/s）
-- 方向精确：左/右/上/下/前/后 + 角度（如"偏头3°"）
+### Motion
 
-### 表情时间线
-- 必须从首帧状态开始（0.0s），最少包含 2 个时间节点
-- 每个节点描述可观测的面部变化（眉、眼、嘴角、颧部肌肉）
-- 表情变化之间用"渐变/匀速/骤然"标注过渡速度
+- Distinguish subject movement (character actions) from environmental movement (grass stirring in the wind, shifting light and shadows).
+- Quantify speed as slow (1–3%/s), steady (5%/s), or rapid (10%+/s).
+- Give a precise direction (left/right/up/down/forward/backward) and angle, as in “turn the head 3°.”
 
-### 运镜指令
-- 必须与模块三"运镜"列保持一致
-- 如果是静态镜头，运镜指令填"固定机位，无镜头运动"
+### Expression timeline
 
-### 音频对齐点
-- 必须与模块三"声音设计"列保持一致
-- 时间点精确到 0.1s，标注每个声音事件的进入/退出方式（切入/淡入/骤停/渐弱）
+- Begin with the first frame (0.0s) and include at least 2 time points.
+- At each point, describe an observable change in the brows, eyes, corners of the mouth, or cheek muscles.
+- Label the transition between expressions as gradual, steady, or sudden.
 
-## 遍历规则
+### Camera direction
 
-- 从模块三的镜1开始，逐个镜头输出以上表格
-- 同一个场面的连续镜头，角色一致性锚点可略写为"见模块四角色卡：同上"（仅在场面首个镜头完整写出角色名）
-- 若某镜头为纯静态画面（无运动需求），运动描述填"静态定格，仅保留环境微动（如风吹发丝、光影缓慢移动）"
+- Match the “Camera movement” column in Module 3.
+- For a static shot, write “Locked off, no camera movement.”
+
+### Audio sync points
+
+- Match the “Sound design” column in Module 3.
+- Give times to the nearest 0.1s and specify how each sound enters or exits (cut in/fade in/abrupt stop/fade out).
+
+## Shot order and exceptions
+
+- Start with Shot 1 in Module 3 and produce a table for each shot in sequence.
+- For consecutive shots in the same scene, you may give full character names only in the first shot, then shorten the continuity entry to “See the same Module 4 character cards as above.”
+- For a completely static shot that requires no action, enter “Hold the frame still, allowing only subtle environmental movement (such as hair stirring in the wind or light and shadows slowly shifting)” in the Motion field.

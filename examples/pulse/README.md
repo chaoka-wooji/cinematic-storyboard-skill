@@ -1,11 +1,11 @@
-# 脉冲 · 12 秒品牌短片
+# PULSE · 12-second brand film
 
-**M01**　虚构声音品牌 PULSE 面向短视频观众，16:9，无旁白。目标是让人记住「一次触发，彼此响应」。仅做分镜与制作指令。
+**M01** PULSE is a fictional audio brand. This 16:9 film for short-form video audiences has no voiceover. The idea to remember is “One impulse. A shared response.” The deliverables are a storyboard and production instructions only.
 
-**M02**　选择点阵接力。备选是让同一个声音穿过三座城市，或从静止的结尾倒推声源。点阵能在 12 秒里用一个形状同时完成起因、回声和署名，且可逐帧控制。
+**M02** A pulse travels from dot to dot. Other concepts followed a single sound through three cities or traced it back to its source from a motionless final frame. In 12 seconds, the dots can show the impact, its echo and the brand signature using a single shape that we can control frame by frame.
 
-**M03–05**　0–2.4s 悬停与触底，2.4–3.9s 扩散，3.9–8.2s 接力后突然静默，8.2–12s 以蓝点作为句点。正视，暖白与钴蓝，无阴影。以第一个音的余响连接前两镜。资产和局部节拍见 [board.json](board.json)。
+**M03–05** From 0–2.4 s, the dot hovers, drops and lands. The dots spread out from 2.4–3.9 s. From 3.9–8.2 s, they pulse in sequence before the sound cuts out. From 8.2–12 s, the blue dot becomes a period after the wordmark. Use a straight-on view, warm white and cobalt blue, with no shadows. Let the first note ring across the cut between the first two shots. See [board.json](board.json) for assets and beat timings within each shot.
 
-**M06–09**　JSON 中逐镜给出首尾帧、动作段、切点、音轨及图像和视频提示词。四镜齐备。关键验收是 S02 的十二枚圆点到 S03 仍保持同一相位。若生成不稳定，用矢量阵列驱动 S02、S03，S04 字标后期合成。这里没有实拍或渲染素材。
+**M06–09** The JSON covers all four shots, including opening and closing frames, action beats, cuts, audio cues, and image and video prompts. The key continuity check is that all twelve dots keep their angular positions across the cut from S02 to S03. If generation is inconsistent, animate S02 and S03 with a radial array of vector dots and composite the S04 wordmark in post. No live footage or rendered assets are included.
 
-**局部修改示例**　希望 S03 更急促又不改时长时，把每次放大改为 150ms，十二次共 1800ms。随后用 1100ms 隐去十一枚，最后保留 1400ms。同步修改音轨和视频提示词，检查 S02 的落位与 S04 的入点，另存修订版。
+**Example revision** To give S03 more urgency without changing its duration, shorten each pulse to 150 ms for a total of 1800 ms across twelve pulses. Fade out eleven dots over the next 1100 ms and hold the last dot for 1400 ms. Update the audio cues and video prompt, check the final positions in S02 and the entry point for S04, then save a new revision.

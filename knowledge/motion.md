@@ -1,13 +1,13 @@
-# 动效设计
+# Motion design
 
-观察同一元素随时间的形状、重心和速度。先写起止状态，再设计中间路径。连续滚动要保持过切速度，撞击在接触帧改变速度，弹性物体回稳时让振幅逐次缩小。不要让每镜都从静止缓入再缓出。
+Track shape, center of mass, and velocity for the same element over time. Define the endpoints before designing the path. Maintain scrolling speed through cuts, change velocity on the contact frame of an impact, and reduce the amplitude of successive bounces as elastic objects settle. Vary how shots begin and end so movement can carry across cuts.
 
-| 动作 | 控制变量 | 检查 |
+| Action | Controls | Check |
 |---|---|---|
-| 阵列传递 | 相邻元素的相位差、传播方向、总时差 | 末元素是否在切镜前完成？总延迟等于间隔数乘单次延迟 |
-| 形态演变 | 对应轮廓、锚点、孔洞出现方式 | 拓扑变化可用遮罩，防止轮廓交叉 |
-| 动态排版 | 基线、字宽、字距、停留区间 | 先读关键词再让字形解体，精确字形保留矢量层 |
-| 角色动画 | 支撑脚、重心、预备、跟随 | 检查手与物体接触，衣物与头发稍后停稳 |
-| 平面进入三维 | 连接帧的截面、透视和光照 | 深度变化时轮廓是否连续？ |
+| Array sequence | Phase offset between neighbors, direction of propagation, total delay | Does the last element finish before the cut? Total delay equals the number of gaps times the delay per gap. |
+| Shape transformation | Corresponding outlines, anchors, how holes appear | Use masks for topology changes and prevent contours from crossing. |
+| Kinetic type | Baseline, character width, spacing, hold interval | Let viewers read the keyword before it breaks apart. Retain exact glyphs as vectors. |
+| Character animation | Planted foot, balance, anticipation, follow-through | Verify hand contact with props. Let clothing and hair settle slightly later. |
+| 2D to 3D | Cross section, perspective, and light at the match | Does the silhouette remain continuous as depth changes? |
 
-一镜内的参考节奏，0–180ms 压缩，180–420ms 释放，420–900ms 逐级传递，900–1400ms 留出识读时间。按内容重排，避免复用固定节拍。
+A sample rhythm for one shot is 0–180 ms for compression, 180–420 ms for release, 420–900 ms for sequential motion, and 900–1400 ms for recognition. Retime these phases to suit the content.

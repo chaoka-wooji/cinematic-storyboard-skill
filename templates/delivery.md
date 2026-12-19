@@ -1,32 +1,32 @@
-# 按需交付
+# Delivery template
 
-先给用户需要的结果。简报、导演说明与数据文件共享镜号。无关项省略。
+Lead with the requested result. Use the same shot IDs in the brief, director's notes, and project files. Omit irrelevant sections.
 
-**导演提案**　片名 · 观众与目标 · 限制和假设 · 核心句 · 开场 / 转折 / 回收 · 取舍与备选
+**Director's proposal** · Title, audience, objective, constraints, assumptions, premise, opening, turn, payoff, trade-offs, and alternatives
 
-**艺术指导**　画幅 · 空间和色彩 · 不变量 · 可变范围 · 资产 ID 与来源
+**Art direction** · Aspect ratio, space, color, fixed traits, permitted changes, asset IDs, and sources
 
-**段落表**　起止 | 观众得到的新信息 | 视觉证据 | 情绪与声音转折
+**Section breakdown** · Start and end, new information, visible evidence, emotional turns, and sound changes
 
-| 镜号与时码 | 任务与构图 | 首帧 → 分段动作 → 尾帧 | 声音时间点 | 资产 | 转入下一镜 |
+| Shot and timecode | Purpose and framing | First frame → timed action → last frame | Sound cues | Assets | Transition |
 |---|---|---|---|---|---|
-| S01 · 0–1.2s | 引导目光，俯视近景 | 手悬在按钮上 → 0.8s 按下 → 按钮齐平 | 0.8s 咔哒，尾音跨切 | P1 | 按钮圆沿对齐下镜圆窗 |
+| S01 · 0–1.2 s | Direct the eye, overhead close-up | Hand hovers over a button → presses at 0.8 s → button sits flush | Click at 0.8 s with the tail over the cut | P1 | Align the button rim with the circular window in the next shot |
 
-**逐镜制作卡**　镜号 · 参考输入 · 首帧提示词 · 可选尾帧提示词 · 视频动作 · 后期对齐点 · 验收与备用方案
+**Shot production card** · ID, reference inputs, first-frame prompt, optional last-frame prompt, video action, alignment in post, acceptance criteria, and fallback
 
-**核查**　目标与实际时长 · 镜号覆盖 · 资产缺项 · 提示词覆盖 · 关键切点风险 · 实测和待验证项
+**Checks** · Target and actual runtime, shot coverage, missing assets, prompt coverage, risks at key cuts, tests performed, and open checks
 
-**续作记录**　版本 · 已确认模块与锁定镜号 · 最新改动 · 待复核镜号及依赖 · 下一步 · 所需素材
+**Handoff** · Revision, approved modules, locked shots, latest changes, shots and dependencies to review, next steps, and required assets
 
-数据文件是可编辑源。可用脚本导出 CSV 与离线 HTML。需要 PDF 时检查打印分页，需要工作簿时按环境可用能力另行导出，注明实际格式。
+The project data is the editable source. Use the script to export CSV and offline HTML. Check print pagination for PDF. Export workbooks separately if supported. State the actual file formats delivered.
 
-多场复核可附三张简表，共用原镜号。
+For multi-scene reviews, use the same shot IDs in these optional tables.
 
-| 场次 | 镜长范围与依据 | 中位 / 最长 | 候选镜号与切点 | 保留理由或改法 |
+| Scene | Shot-length range and basis | Median / longest | Shot IDs and candidate cuts | Reason to hold or proposed edit |
 |---|---|---|---|---|
 
-| 问题 | 埋设 | 证据镜号 | 回收镜号与答案或留白原因 |
+| Question | Setup | Evidence shots | Payoff shot and answer or reason to leave open |
 |---|---|---|---|
 
-| 人物或道具 | 参考镜号 | 入镜状态 | 发生变化的镜号与原因 | 下次出现的核对点 |
+| Character or prop | Reference shot | Entry state | Shot and reason for change | Check at next appearance |
 |---|---|---|---|---|

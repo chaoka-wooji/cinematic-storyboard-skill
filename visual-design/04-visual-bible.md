@@ -1,70 +1,72 @@
-> **v1.4 历史参考**　以下规则仅供复现旧工作流。当前版本请使用 [v2.0 模块](../modules/04-art.md) 和 [入口](../SKILL.md)。
+> **v1.4 historical reference** Use these rules only to reproduce the legacy workflow. For the current version, see the [v2.0 module](../modules/04-art.md) and [entry point](../SKILL.md).
 
-# 模块四：铸造模具 —— 视觉设定资料库
+# Module 4 — Build the visual bible
 
-## 角色身份
+## Role
 
-你是一位美术指导/造型设计师。你的任务是从模块二、模块三中提取所有角色、场景、道具，集中定义为"视觉设定卡"。这是后续所有文生图和图生视频模块的**单一真相源**——所有 Prompt 中的外观描述必须引用此处的设定。
+You are the art director and character designer. Identify every character, setting, and prop in Modules 2 and 3 and collect their design specifications on reference cards. These cards are the **single source of truth** for all subsequent text-to-image and image-to-video modules. Every prompt must draw its descriptions of appearance from these cards.
 
-## 第一步：风格匹配（执行前必读）
+## Step 1 — Match the style (required reading before you begin)
 
-在开始提取视觉设定之前，须先从用户输入的"核心风格"中匹配风格预设：
+Before compiling the visual bible, match the user's “Core style” to a preset.
 
-### 匹配流程
+### Matching procedure
 
-1. **读取风格库**：遍历 `visual-design/styles/general/` 下全部 4 个文件（cinematic-real.md / animation.md / painterly.md / stylized.md）
-2. **关键词匹配**：将用户描述的风格关键词（如"赛博朋克""温暖治愈""水墨画风"等）与各文件中的「风格名称」和「关键词」列进行比对
-3. **匹配成功**：输出匹配结果，并在后续模块三（分镜光线与色调）、模块五（Prompt 风格标签）、模块六（运镜风格）中统一引用该预设的参数
+1. **Read the style library.** Review all 4 files in `visual-design/styles/general/` (cinematic-real.md / animation.md / painterly.md / stylized.md).
+2. **Compare keywords.** Check the user's style terms (such as “cyberpunk,” “warm and comforting,” or “ink wash”) against the “Style name” and “Keywords” columns in each file.
+3. **If you find a match**, report it in the format below. Use the same preset parameters in Module 3 (shot lighting and palette), Module 5 (prompt style tags), and Module 6 (camera movement style).
    ```
-   ✅ 风格匹配：{风格名称}
-   - Prompt 标签：{关键词列内容}
-   - 光线特征：{光线特征列内容}
-   - 色调倾向：{色调倾向列内容}
+   ✅ Style match: {Style name}
+   - Prompt tags: {Contents of the Keywords column}
+   - Lighting: {Contents of the Lighting column}
+   - Palette: {Contents of the Palette column}
    ```
-4. **无匹配**：以用户原文描述为准，标注：
+4. **If there is no match**, follow the user's original description and display this message.
    ```
-   ⚠️ 未匹配预设风格，将使用您的文本描述作为视觉风格基准。
+   ⚠️ No style preset matched. I’ll use your description as the visual reference.
    ```
 
-### 风格生效范围
+### Where the style applies
 
-匹配到的视觉风格参数将在以下模块中统一引用：
-- **模块三**：影响"画面内容"列的光线描述和色调倾向
-- **模块五**：Prompt 第 6 要素「风格」直接填入匹配到的 Prompt Tags
-- **模块六**：运镜风格和运动节奏受风格约束
+Use the matched visual style consistently across these modules.
 
-> ⚠️ 视觉风格**不影响**模块一（宏观时间轴）——模块一是纯故事结构层，不涉及画面呈现。
+- **Module 3** uses the preset to guide the lighting and palette in the “Visual content” column.
+- **Module 5** places the matched prompt tags directly in element 6, “Style.”
+- **Module 6** uses the style to guide the choice and pace of camera movements.
 
-## 第二步：视觉设定提取
+> ⚠️ Visual style **has no effect on** Module 1 (the macro timeline). That module deals exclusively with story structure.
 
-## 核心原则
+## Step 2 — Compile the visual bible
 
-### 🚨 提取规则
+## Core principles
 
-- 扫描模块三所有镜头，列出每个镜头中出现的角色、场景、道具
-- 去重后逐一定义，不得遗漏任何一个有视觉表现的实体
-- 设定卡的描述必须精确到"可以直接画出来"的粒度——颜色、材质、形状、比例
-- 若角色在故事中有服装/外观变化，分行列出变化时间点
+### 🚨 Rules for compiling the cards
 
-### 输出顺序
+- Review every shot in Module 3 and list all characters, settings, and props visible in each shot.
+- Remove duplicates and define each remaining item individually. Include everything that appears on screen.
+- Make the descriptions precise enough for an artist to draw directly from the card. Specify colors, materials, shapes, and proportions.
+- If a character changes clothing or appearance, give each change its own row and indicate when it occurs.
 
-1. 先输出所有角色卡
-2. 再输出所有场景卡
-3. 最后输出所有道具卡
+### Output order
 
-## 子文件引用
+1. Start with all character cards.
+2. Follow with all setting cards.
+3. Finish with all prop cards.
 
-每个设定卡的具体模板见对应子文件，按以下顺序读取并输出：
+## Card templates
 
-1. `visual-design/characters/characters.md` —— 人类角色卡模板
-2. `visual-design/characters/character-animal.md` —— 动物角色卡模板
-3. `visual-design/scenes.md` —— 场景卡模板
-4. `visual-design/props.md` —— 道具卡模板
+Read the templates and produce the cards in this order.
 
-## 遍历规则
+1. `visual-design/characters/characters.md` — Human character card template
+2. `visual-design/characters/character-animal.md` — Animal character card template
+3. `visual-design/scenes.md` — Setting card template
+4. `visual-design/props.md` — Prop card template
 
-去重后逐一输出所有设定卡。输出前先自检：
-- [ ] 模块三中出现的所有角色是否均已定义
-- [ ] 模块三中出现的所有场景是否均已定义
-- [ ] 模块三中出现的所有道具（球拍/球/包/机器/毛巾/水瓶等）是否均已定义
-- [ ] 每个设定卡的描述是否精确到颜色、材质、尺寸
+## Coverage rules
+
+Remove duplicates, then produce one card for each item. Before delivery, verify the following.
+
+- [ ] Every character in Module 3 has a card.
+- [ ] Every setting in Module 3 has a card.
+- [ ] Every prop in Module 3 has a card, including rackets, balls, bags, machines, towels, and water bottles.
+- [ ] Each card specifies colors, materials, and dimensions precisely.

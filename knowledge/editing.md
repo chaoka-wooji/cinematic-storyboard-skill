@@ -1,14 +1,14 @@
-# 选择切点
+# Choosing a cut
 
-先写剪辑动机，再选最简单的做法。转场应帮助定位视线、压缩时间或改变含义。
+Write down the motivation, then choose the simplest technique. Transitions should direct attention, compress time, or change meaning.
 
-| 动机 | 做法 | 需要守住的条件 |
+| Motivation | Technique | What to preserve |
 |---|---|---|
-| 保持动作 | 动作匹配、运动匹配 | 记录肢体相位、运动矢量和过切速度，避免重复触地 |
-| 联想 | 图形匹配、形态变化 | 对齐轮廓、重心或明暗分区，只改变承担新含义的部分 |
-| 跨空间 | 前景遮挡、甩镜、穿越 | 遮挡覆盖切口，出入方向和模糊量匹配。穿越后给出空间参照 |
-| 跨时间 | 同机位跳切、光线变化 | 保留机位标记或固定参照物，清楚显示时间改变的证据 |
-| 转移注意 | J-cut、L-cut、声音桥 | 下一场声先进入或上一场声延续，标清哪一轨跨切 |
-| 打破预期 | 硬切、静默、反向运动 | 指出观众应察觉的断裂，下一镜及时重建方位 |
+| Continue an action | Match on action or motion | Track limb phase, motion vector, and speed through the cut. Avoid showing the same footfall twice. |
+| Suggest an association | Graphic match or transformation | Align silhouettes, visual weight, or light and dark areas. Change only what carries the new meaning. |
+| Move between spaces | Foreground wipe, whip pan, or pass-through | Hide the cut in the obstruction. Match exit and entry direction and blur. Reestablish space after passing through. |
+| Move through time | Locked-camera jump cut or lighting change | Keep a camera mark or fixed landmark and show clear evidence of elapsed time. |
+| Redirect attention | J-cut, L-cut, or sound bridge | Bring in the next scene's sound early or let the previous sound continue. Identify the track that crosses the cut. |
+| Break an expectation | Hard cut, silence, or reversed motion | Specify the disruption viewers should notice. Restore orientation quickly in the next shot. |
 
-对话先画双方连线，保持摄影机在轴线同侧。需要越轴时让观众看到连续的跨轴移动，或用轴上镜头重新定位。
+In dialogue, draw the line between the speakers and keep the camera on one side. To cross it, show the crossing in a continuous move or reorient viewers with an on-axis shot.

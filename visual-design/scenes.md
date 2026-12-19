@@ -1,28 +1,28 @@
-# 场景卡模板
+# Setting card template
 
-## 适用范围
+## Scope
 
-故事中出现的所有场景（室内/室外、自然/人工环境）。按场景逐一输出。
+Create one card for every setting in the story, indoors or outdoors, natural or built.
 
-## 输出格式
+## Output format
 
 ```
-### 场景卡：{场景名称}
+### Setting card: {Setting name}
 
-| 属性 | 设定 |
+| Attribute | Design |
 |------|------|
-| 地点名称 | [如：社区网球场（室外硬地）] |
-| 空间描述 | [如：标准单打场地（23.77m×8.23m），深蓝色硬地地面，白色界线宽5cm。场地围网高3.5m，墨绿色钢网菱形网格约4cm。场边有长条木制长椅，灰色帆布遮阳棚。练习墙在场地东侧，绿色涂料墙面高3m宽6m] |
-| 时间/光线 | [如：清晨→正午→夕阳→夜间灯光。详见各镜头] |
-| 主色调 | [如：深蓝（地面）+ 墨绿（围网）+ 暖橙（夕阳/灯光）] |
-| 关键环境元素 | [如：围网外一排梧桐树，发球机（黄色Lobster品牌），4根8m高灯柱（金属灰）] |
-| 氛围关键词 | [如：炎热/空旷/孤独/坚韧] |
-| 出场场面 | [如：场面1-18] |
+| Location name | [e.g., Community tennis court (outdoor hard court)] |
+| Spatial layout | [e.g., A regulation singles court (23.77 m × 8.23 m) with a deep blue hard surface and white boundary lines 5 cm wide. A 3.5 m fence of dark green steel mesh surrounds the court, with diamond-shaped openings about 4 cm across. A long wooden bench and a gray canvas canopy stand courtside. On the east side, a green-painted practice wall stands 3 m high and 6 m wide.] |
+| Time/lighting | [e.g., Early morning → noon → sunset → artificial lighting at night. See individual shots for details.] |
+| Dominant colors | [e.g., Deep blue (court) + dark green (fence) + warm orange (sunset/lights)] |
+| Key features | [e.g., A row of plane trees outside the fence, a yellow Lobster ball machine, and 4 metallic gray light poles, each 8 m tall] |
+| Mood keywords | [e.g., Heat / emptiness / loneliness / resilience] |
+| Scene appearances | [e.g., Scenes 1–18] |
 ```
 
-## 填写指南
+## Instructions
 
-- **空间描述**：精确到尺寸（米/厘米），包含材质和颜色
-- **时间/光线**：标注场景跨越的时间段和对应的光线条件（自然光/灯光方向、色温）
-- **关键环境元素**：列出场景中固定存在的大型物体，这些将在所有该场景的镜头中反复出现
-- **氛围关键词**：用于后续文生图 Prompt 的风格定位
+- **Spatial layout** should include precise dimensions in meters or centimeters, materials, and colors.
+- **Time/lighting** should cover every period the story spends in this setting. Include the direction and color temperature of natural and artificial light for each period.
+- **Key features** should list the large fixtures that recur throughout shots in this setting.
+- **Mood keywords** guide the style of subsequent text-to-image prompts.

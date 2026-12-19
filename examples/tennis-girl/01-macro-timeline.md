@@ -1,20 +1,20 @@
-# 模块一：构建骨架 —— 宏观故事线与时间轴
+# Module 1 · Story Structure and Macro Timeline
 
-> **角色**：资深影视编剧/策划总监
-> **总时长**：3 分钟（180 秒）
+> **Role** — Senior screenwriter / planning director
+> **Running time** — 3 minutes (180 seconds)
 
-## 宏观时间轴
+## Macro Timeline
 
-| 阶段划分 | 时间段 | 核心情节/情绪点 | 关键旁白/文案意向 |
+| Section | Time | Key events and emotional beats | Suggested voiceover or copy |
 |:---:|:---:|---|---|
-| **起** | 00:00-00:40 | 清晨5:30，天光未亮。小林背着网球包独自走进空无一人的社区网球场。她摆好发球机，开始日复一日的练习——挥拍动作稚嫩但眼神专注。**观众感受**：孤独中的执着，安静的希望。 | "每天太阳升起之前，这里已经有一个女孩。" |
-| **承** | 00:40-01:30 | 小林反复失败——发球落网、挥拍打空、追球摔倒膝盖擦破。她爬起来拍拍土继续。日升日落切换，同一片场地，同一个身影。汗水浸透衣背，擦伤结痂又被磨破。**观众感受**：心疼但敬佩，她为什么不放弃？ | "失败不是成功的反面，失败是成功的必经之路。" |
-| **转** | 01:30-02:15 | 一位牵狗散步的退休老人（前网球教练）每天路过球场，被小林的坚持吸引。一天他停下，走进场内，沉默地调整了她的握拍姿势。从此他每天"恰好路过"，教她脚步、发球、反手——没有正式拜师，只有晨光和击球声。小林的回球越来越稳。**观众感受**：温暖而感动，终于有人看见她了。 | "最好的老师，有时不会说'我来教你'，而是说'再来一次'。" |
-| **合** | 02:15-03:00 | 市青少年网球赛。小林穿着洗得发白的球衣上场。对手强劲，比分胶着。决胜分——她深吸一口气，发球动作流畅完美，球压线得分。裁判宣布获胜。她望向观众席，教练坐在角落，微微点头，嘴角有不易察觉的笑意。**观众感受**：热泪盈眶的胜利感，一切付出都值得了。 | "梦不会一夜成真，但它会在每一个清晨到来。" |
+| **Opening** | 00:00-00:40 | It’s 5:30 a.m., still dark. Xiao Lin walks alone onto the deserted community tennis court, a tennis bag on her back. She sets up the ball machine and begins her daily drills. Her swing is tentative, her gaze intent. **Audience response** — Quiet hope in her solitary determination. | “Every morning, before the sun comes up, a girl is already here.” |
+| **Development** | 00:40-01:30 | Xiao Lin falters again and again. She serves into the net, swings and misses, then falls and scrapes her knee chasing a ball. She gets up, brushes off the dirt, and carries on. Cut between sunrise and sunset. The same court, the same lone figure. Sweat soaks through the back of her dress. The scrape scabs over and rubs raw again. **Audience response** — Sympathy mingles with admiration. What keeps her going? | “Failure and success aren’t opposites. You have to go through one to reach the other.” |
+| **Turn** | 01:30-02:15 | A retired tennis coach walks his dog past the court every day. Xiao Lin’s persistence catches his eye. One morning, he stops, steps onto the court, and quietly adjusts her grip. From then on, he “just happens to be passing” every day. He teaches her footwork, serves, and backhands. They never make the arrangement official. There’s just the morning light and the sound of racket on ball. Xiao Lin’s returns grow steadier. **Audience response** — A rush of warmth and relief. Someone has finally noticed her. | “Sometimes the best teachers never say ‘Let me teach you.’ They just say ‘One more time.’” |
+| **Resolution** | 02:15-03:00 | At the city junior tennis tournament, Xiao Lin steps onto the court in a dress faded from countless washes. Her opponent is strong. The score stays close. At match point, Xiao Lin takes a deep breath and delivers a perfectly fluid serve. The ball catches the line for a winner. The umpire calls the match. She looks up into the stands. In one corner, the coach gives a slight nod, the barest hint of a smile at the corners of his mouth. **Audience response** — A tearful moment of triumph. All that effort was worth it. | “Dreams don’t come true overnight. They come true one morning at a time.” |
 
-## 质量自查
+## Quality Check
 
-- [x] 四阶段完整（起/承/转/合各 1 段）
-- [x] 时间段总和 = 40 + 50 + 45 + 45 = 180s = 3:00 ✅
-- [x] 每一行"核心情节"与"旁白意向"形成因果对应 ✅
-- [x] 情绪曲线有起伏：孤独平静 → 挫折疼痛 → 温暖转机 → 胜利高潮 ✅
+- [x] All four sections are present, with one passage each for Opening / Development / Turn / Resolution.
+- [x] The durations add up to 40 + 50 + 45 + 45 = 180s = 3:00 ✅
+- [x] In each row, the suggested voiceover follows directly from the events on screen. ✅
+- [x] The emotional arc rises and falls from quiet solitude → frustration and pain → a welcome turn of events → the climactic victory. ✅

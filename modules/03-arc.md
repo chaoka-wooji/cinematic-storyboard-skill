@@ -1,9 +1,9 @@
-# M03 · 叙事与时间轴
+# M03 · Story arc and timeline
 
-选一个适合的结构，明确观众最初知道什么、在何时改变判断、最后记住什么。把必要的阅读、落版、对白、产品动作时间先留出来。用实际口播试读或录音估时，注明估算依据。无旁白时用动作或环境音承担信息。
+Choose a structure. Establish what viewers know at first, when they change their minds, and what they remember. Reserve time for reading, the end card, dialogue, and product actions. Estimate speech using a timed read or recording and state the basis. Without narration, carry the information through action or ambient sound.
 
-为每段写「起止时间 / 新信息 / 可见证据 / 情绪变化 / 声音转折 / 下一段的动因」。先定峰值和留白，再分配其他时间。各段在同一条成片时间轴上连续排列，首段从 0 开始，末段结束于目标。以整数毫秒核算，若按帧交付则先定帧边界，再将每个绝对边界统一换算成毫秒。避免分别舍入每镜时长。
+For each section, record start and end, new information, visible evidence, emotional shift, sound cue, and what motivates the next section. Place peaks and pauses before allocating the remaining time. Use one continuous edit timeline from zero to the target duration, measured in integer milliseconds. For frame-based delivery, set frame boundaries first and convert each absolute boundary consistently to milliseconds. Avoid rounding individual shot lengths separately.
 
-时长不足时先合并重复信息，再调整停顿和切点。若无法同时满足全部硬条件，列出最小改动和影响。
+If time runs short, consolidate repeated information before adjusting pauses or cuts. If hard constraints conflict, identify the smallest necessary change and its impact.
 
-多场叙事另建 [伏笔与状态表](../schemas/continuity.md)。先写问题，再写“谁在何时看见什么”。把观众已知、角色已知和事实分开。M06 定镜号后将埋设、递进和回收定位到镜。开放结局说明缺少的证据。不要给每个道具强行安排反转。
+For multiple scenes, create a [story thread and state log](../schemas/continuity.md). Write the question, then specify who sees what and when. Distinguish facts from what the audience and each character know. Once M06 assigns IDs, link setups, clues, and payoffs to shots. For open endings, identify the missing evidence. Reserve twists for props that warrant them.

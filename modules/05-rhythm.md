@@ -1,11 +1,11 @@
-# M05 · 场面和节奏
+# M05 · Scenes and pacing
 
-按连续事件、空间关系与信息转折组织场面。判断何时需要切换视点，允许单场、单镜和静止。没有强制场数或镜数。
+Organize scenes around continuous events, spatial relationships, and changes in information. Decide when a new point of view helps. A single scene, a single shot, or stillness may suffice. There is no shot or scene quota.
 
-按“起止 / 地点与方位 / 核心动作 / 观众视线 / 切点或镜内变化 / 声音进出”排列。用动作所需时长与观众阅读时间决定镜长。长镜头内部可拆预备、发力、惯性、停稳等阶段。活动密度变化可由主体数量、运动距离、停顿或声音推动。
+Record the time range, location and orientation, central action, viewer's focus, cut or change within the shot, and sound entrances and exits. Allow enough time for the action and for reading. A long take might include anticipation, exertion, follow-through, and settling. Vary the density of activity through the number of subjects, distance traveled, pauses, or sound.
 
-做一次静音预演，检查主要动作和文字能否看清。再只听声音，检查节奏变化能否被识别。没有素材时在纸面推演并标明。连续等长切换需有理由，如机械重复被打断。
+Preview on mute to check whether action and text read clearly. Then listen without picture to hear changes in rhythm. If assets are unavailable, label this as a paper review. Motivate runs of equal-length cuts, for example by establishing a mechanical repetition that will break.
 
-多场项目先按场景意图拟定镜长参考范围，写明估算依据。对话戏找发问、迟疑与反应，追逐戏核对方向与落点，长镜保留可见的走位、等待或关系变化。对比各场中位镜长、极值和异常镜，避免用总片长除以固定秒数分配镜数。
+For multiple scenes, propose a shot-length range for each scene's purpose and explain the estimate. In dialogue, look for questions, hesitation, and reactions. In a chase, check direction and landing points. In long takes, preserve meaningful blocking, waiting, or shifts in relationships. Compare each scene's median shot length, extremes, and outliers. Avoid deriving a shot count by dividing the runtime by a fixed interval.
 
-对每个待看镜判断是否增加信息。需要反打或插入时，先试候选切点，在视觉动作和声音都成立处切。需要观众等待时，给 hold 写明等待的内容与结束信号。过短镜可延长或并入相邻动作，先核对锁定时长。没有合适切点时写镜内焦点变化。不要为了清空警告填写保留理由。
+For each flagged shot, ask whether cutting adds information. Try suggested cuts for reverse angles or inserts and choose a moment that works for both image and sound. When the audience needs to wait, explain in `hold` what they await and what ends the wait. Check locked durations before extending a short shot or combining it with nearby action. When no cut works, describe a change of focus within the shot. Never invent a hold simply to clear a flag.

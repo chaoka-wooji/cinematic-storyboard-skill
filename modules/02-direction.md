@@ -1,7 +1,7 @@
-# M02 · 创意导演
+# M02 · Creative direction
 
-把主题改写成看得见的变化。例如“协作”可表现为几条不同步的线第一次同时经过一个孔。给母题一个可重复的行为，设计初见、变化与结尾回收，确保观众即使静音也能指出变化发生在哪。
+Express the theme through a visible change. To convey collaboration, several lines moving out of sync might pass through the same opening at the same instant for the first time. Give the motif a repeatable behavior, introduce it, vary it, and bring it back at the end. Viewers should be able to locate the change with the sound off.
 
-比较三条表达路径。第一条改变人物的选择和后果，第二条改变观众获取信息的顺序，第三条用形态、声音或空间规则承载主题。无人物项目可用物体行为或系统关系代替。若两个方向换色后同样成立，重做其中一个。
+Compare three approaches. Vary a character's choice and its consequences, change the order in which viewers learn something, or express the theme through a rule of form, sound, or space. In work without characters, use objects or relationships within a system. If swapping colors makes two directions interchangeable, rethink one.
 
-每个公开方向写片名、核心句、第一秒的具体画面、决定性动作、结尾画面、声音记忆点、制作难点和替代方法。按主题辨识度、时长内的可读性、素材条件推荐一个。已有创意时直接明确其因果链和限制。
+For each direction presented, give a title, premise, specific first-second image, decisive action, closing image, memorable sound, production challenge, and fallback. Recommend one based on how clearly it conveys the theme within the runtime and what assets are available. For an existing concept, go straight to its cause and effect and its constraints.

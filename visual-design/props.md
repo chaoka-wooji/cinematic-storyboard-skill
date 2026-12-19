@@ -1,26 +1,26 @@
-# 道具卡模板
+# Prop card template
 
-## 适用范围
+## Scope
 
-在画面中明确出现且有视觉表现的物体（运动器材、工具、食物、饰品、电子设备等）。按道具逐一输出。
+Create one card for each object that clearly appears on screen, including sports equipment, tools, food, accessories, and electronics.
 
-## 输出格式
+## Output format
 
 ```
-### 道具卡：{道具名称}
+### Prop card: {Prop name}
 
-| 属性 | 设定 |
+| Attribute | Design |
 |------|------|
-| 名称 | [如：Wilson网球拍] |
-| 材质/颜色 | [如：碳纤维拍框（黑白涂装），聚酯硬线（黄色），拍柄黑色胶皮] |
-| 尺寸 | [如：标准成人拍长68.5cm，拍面100平方英寸] |
-| 细节 | [如：拍喉处有蓝色Wilson logo，拍柄底盖有红色W标志。拍框顶部有几道轻微擦痕] |
-| 出场镜头 | [如：镜3，镜5，镜7-10，镜13...] |
+| Name | [e.g., Wilson tennis racket] |
+| Materials/colors | [e.g., Carbon fiber frame with black-and-white paint, stiff yellow polyester strings, and a black rubber grip] |
+| Dimensions | [e.g., Standard adult racket, 68.5 cm long with a 100-square-inch head] |
+| Details | [e.g., A blue Wilson logo on the throat and a red W on the butt cap. Several faint scuffs along the top of the frame.] |
+| Shot appearances | [e.g., Shots 3, 5, 7–10, 13, ...] |
 ```
 
-## 填写指南
+## Instructions
 
-- **材质/颜色**：精确到材质类型（碳纤维/不锈钢/塑料/橡胶等）和颜色涂装
-- **尺寸**：尽量给出准确数字（基于实物常识或合理估算）
-- **细节**：logo位置、磨损痕迹、特殊标记——这些决定了道具在跨镜头中的辨识度
-- 去重后逐一输出所有道具卡，不得遗漏
+- **Materials/colors** should identify each material (carbon fiber, stainless steel, plastic, rubber, etc.) and specify the color and finish.
+- **Dimensions** should be as precise as possible. Use known real-world measurements or reasonable estimates.
+- **Details** such as logo placement, wear, and distinctive markings make a prop recognizable across shots.
+- Remove duplicates and produce a card for every remaining prop. Do not omit any.

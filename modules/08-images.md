@@ -1,7 +1,7 @@
-# M08 · 静态关键帧
+# M08 · Still keyframes
 
-确认范围是全片还是指定镜号。按需要输出首帧、尾帧、成对关键帧、资产测试或分镜板。在提示词正文中展开引用的关键特征，使单条复制后仍然可用。保留 ID 方便回查。每帧只描述一个瞬间，运动轨迹留给 M09。
+Establish whether the request covers all shots or selected IDs. Supply first frames, last frames, pairs, asset tests, or storyboard panels as needed. Spell out essential reference traits in each prompt so it works when copied alone. Keep IDs for tracing. Describe one instant per frame. Reserve movement paths for M09.
 
-按主体与识别特征、姿态与落点、空间层次、光线或平面色、取景与画幅、媒介质感、限制条件排列。尾帧只改发生变化的部分。形状匹配剪辑共享位置和外轮廓，动作剪辑使用连续相位。对白字幕、精确字标优先预留后期区域。
+Order the description by subject and identifying traits, pose and placement, depth layers, lighting or flat colors, framing and aspect ratio, medium and texture, then constraints. Change only the necessary elements in the final frame. Match position and outline across graphic matches and use successive phases across cuts on action. Reserve space for adding subtitles and exact wordmarks in post.
 
-默认用用户语言，要求双语时逐条对照中英文。排除项针对真实风险。平台支持独立负向字段时再分离。记录输入参考图是否已提供，缺少原图时说明需要的画面。
+Use the user's language by default. For bilingual output, pair Chinese and English line by line. Target exclusions at real risks. Separate negative prompts only if the platform has a dedicated field. Record whether reference images are available and describe any missing source view.

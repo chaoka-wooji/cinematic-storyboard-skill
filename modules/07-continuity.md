@@ -1,13 +1,13 @@
-# M07 · 相邻镜头审阅
+# M07 · Continuity review
 
-逐对读取 A 的实际末帧与 B 的实际首帧。输出「A→B / 切点和动机 / 保留的锚点 / 改变了什么 / 声音如何跨越 / 风险与备用剪法」。无素材时明确依据是计划帧。
+Compare the actual final frame of A with the actual opening frame of B for every pair. Record A → B, the cut and its motivation, the shared anchor, what changes, how sound crosses the cut, the main risk, and an alternative edit. If footage is unavailable, state that the review uses planned frames.
 
-1. 检查角色、道具状态、朝向、视线、时间、光向、轴线、速度与落点。剪在动作中时让 B 从下一动作相位开始，避免重复和漏拍。MG 检查轮廓、中心、尺度与速度曲线。
-2. 对有意跳变写明希望观众察觉的反差，以及保留的声音或视觉线索。若属于错误，先修镜头，再同步相邻交接和提示词。交叉淡化占用已有成片区间，另列素材余量。
-3. 单镜检查内部动作节点。循环作品另验末镜回首镜，避免重复端点造成顿挫。
+1. Check characters, prop states, orientation, eyelines, time, light direction, the axis of action, speed, and landing points. When cutting on action, begin B at the next phase to avoid replaying or skipping movement. For motion graphics, check outline, center, scale, and velocity curves.
+2. For intentional jumps, describe the contrast viewers should notice and the visual or audio cue that remains. For errors, fix the shot first, then update adjacent transitions and prompts. Fit dissolves inside the existing edit and list extra source handles separately.
+3. Check internal beats in single shots. For loops, check the last shot against the first and avoid a hitch from repeated endpoints.
 
-改镜时查入点和出点。例，B 的出射方向改为向左，若 C 锁定向右，可让 B 在出点前反弹回右；若破坏核心意图，报告冲突。全片重新核算时长与引用。
+Review both sides of a revision. If B now exits left and C is locked to rightward motion, B could bounce right before the cut. Flag a conflict if that compromises the premise. Recheck runtime and references across the project.
 
-跨场复核按 [长片数据约定](../schemas/continuity.md) 执行。对每条伏笔重读原镜，确认画面能支持答案。逐个检查人物知道一件事之前和之后的行为，核对关系转折的原因。回看下一场首次出镜，确认道具归属、服饰状态与上一场吻合。倒叙需要显式记录时间切换与回到现在的状态。
+Follow the [long-form data conventions](../schemas/continuity.md) across scenes. Revisit each setup and verify that the picture supports the payoff. Compare behavior before and after each discovery and check what motivates each relationship change. On the next appearance, verify prop ownership and wardrobe against the previous scene. For flashbacks, explicitly mark time changes and the state on returning to the present.
 
-修改后重跑校验，检查受影响的全部引用及后续状态。报告一个具体的保留理由、一个可试的切点和仍需人工确认的疑点（如适用）。不把程序能读到的标签当作表演或剧情成立的证据。
+Rerun validation after editing. Check all affected references and downstream states. Where applicable, give one concrete reason to hold, one cut worth trying, and an unresolved question for human review. Assess performances and story logic independently of machine-readable tags.

@@ -21,6 +21,8 @@ user-profiles/
 user-profile/
 research-data/
 private-research/
+# Literal directory names for personal knowledge, user profiles, and private R&D.
+# Keep the original paths so Git still excludes them.
 个人知识库/
 用户画像/
 私有研发数据/

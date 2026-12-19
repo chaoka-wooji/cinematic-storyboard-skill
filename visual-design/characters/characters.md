@@ -1,38 +1,38 @@
-# 人类角色卡模板
+# Human character card template
 
-## 适用范围
+## Scope
 
-所有人类角色（不限性别、年龄）。若角色在故事中有服装/外观变化，在对应属性行中分段列出变化时间点。
+Use this template for all human characters, regardless of gender or age. If a character changes clothing or appearance, divide the relevant attribute into time segments and indicate when each change occurs.
 
-## 输出格式
+## Output format
 
 ```
-### 角色卡：{角色名称}
+### Character card: {Character name}
 
-| 属性 | 设定 |
+| Attribute | Design |
 |------|------|
-| 姓名/年龄 | [如：小林，13岁] |
-| 身高/体型 | [如：155cm，偏瘦，四肢修长，肩宽约35cm] |
-| 发型/发色 | [如：黑色高马尾，发长肩胛骨，碎刘海齐眉，鬓角散碎发丝约3cm] |
-| 脸型 | [如：鹅蛋脸，下颌线柔和但咬肌微凸，额头饱满] |
-| 眉毛 | [如：自然眉形，眉峰平缓，眉尾不散，颜色深棕] |
-| 眼睛 | [如：杏眼，内眼角尖外眼角圆，虹膜深棕近黑，轻微下三白] |
-| 鼻子 | [如：鼻梁挺直，鼻头小巧，鼻翼窄] |
-| 嘴唇 | [如：上唇薄下唇略厚，唇色浅粉，放松时微张约0.5cm] |
-| 肤色 | [如：偏白但被日晒后呈小麦色，鼻梁和颧骨有细微晒斑] |
-| 标志特征 | [如：左手腕有一颗小黑痣，左膝外侧有约2cm旧疤痕] |
-| 服装（时间段1） | [如：白色网球连衣裙，圆领无袖，腰部收褶，裙摆A字形长约40cm。材质速干涤纶，微透光可见内衬] |
-| 服装（时间段2） | [如有变化如：同上，但胸口和腋下汗渍大面积扩散呈半透明] |
-| 服装（时间段3） | [如：同款淡蓝色网球连衣裙，干净无汗渍] |
-| 鞋/袜 | [如：蓝色Asics网球鞋（蓝白配色），白色短筒运动袜（袜口距脚踝约5cm）] |
-| 配件 | [如：左手腕黑色运动手环，右手无饰品。可选：眼镜/帽子/围巾/手套等] |
-| 核心配色 | [如：白色+蓝色+小麦肤色，整体明快清爽] |
-| 出场镜头 | [如：镜1-17，镜21-24，镜28-30，镜34-54] |
+| Name/age | [e.g., Xiao Lin, age 13] |
+| Height/build | [e.g., 155 cm tall, slender, with long limbs and shoulders about 35 cm across] |
+| Hairstyle/color | [e.g., Black hair reaching the shoulder blades, worn in a high ponytail. Wispy bangs skim the eyebrows, with loose strands about 3 cm long at the temples.] |
+| Face shape | [e.g., Oval face with a soft jawline, slightly prominent jaw muscles, and a full forehead] |
+| Eyebrows | [e.g., Natural dark brown brows with a gentle arch and neatly defined tails] |
+| Eyes | [e.g., Almond-shaped, with pointed inner corners and rounded outer corners. The irises are dark brown, almost black, with a sliver of white visible beneath them.] |
+| Nose | [e.g., Straight bridge, small tip, and narrow nostrils] |
+| Lips | [e.g., Pale pink, with a thin upper lip and a slightly fuller lower lip. The lips part by about 0.5 cm at rest.] |
+| Skin tone | [e.g., Naturally fair skin tanned to a warm golden brown, with faint sunspots across the bridge of the nose and cheekbones] |
+| Distinctive marks | [e.g., Small black mole on the left wrist and an old scar about 2 cm long on the outside of the left knee] |
+| Clothing (time segment 1) | [e.g., White sleeveless tennis dress with a round neckline, gathered waist, and A-line skirt about 40 cm long. The quick-drying polyester is slightly translucent, with the lining visible underneath.] |
+| Clothing (time segment 2) | [If changed, e.g., Same dress, now with large, spreading sweat patches across the chest and underarms that leave the fabric semitransparent.] |
+| Clothing (time segment 3) | [e.g., A clean, pale blue version of the same tennis dress with no sweat marks] |
+| Shoes/socks | [e.g., Blue ASICS tennis shoes with white accents and short white athletic socks that end about 5 cm above the ankle] |
+| Accessories | [e.g., Black fitness band on the left wrist, no jewelry on the right hand. Optional items include glasses, hats, scarves, and gloves.] |
+| Core palette | [e.g., White + blue + warm tan skin for a bright, fresh look] |
+| Shot appearances | [e.g., Shots 1–17, 21–24, 28–30, 34–54] |
 ```
 
-## 填写指南
+## Instructions
 
-- **脸型/眉毛/眼睛/鼻子/嘴唇**：这是图生视频中角色一致性的关键锚点，必须精确描述。这些面部特征在后续模块五文生图和模块六图生视频中被用作跨镜头角色锁定依据
-- **服装按时间段分行**：若故事跨越多个时间（如第一天/第二天），每个时间段独立一行
-- **标志特征**：能帮助 AI 锁定角色身份的特殊标记（痣、疤痕、胎记、纹身等）
-- **核心配色**：概括角色的主色调，便于控制跨镜头色彩一致性
+- **Face shape, eyebrows, eyes, nose, and lips** must be precise enough to keep the character recognizable in image-to-video generation. Module 5 (text-to-image) and Module 6 (image-to-video) both use these features to maintain identity across shots.
+- **List clothing by time segment.** If the story spans multiple periods, such as Day 1 and Day 2, use a separate row for each.
+- **Distinctive marks** such as moles, scars, birthmarks, and tattoos help the AI recognize the character.
+- **Core palette** summarizes the character's dominant colors to keep them consistent across shots.

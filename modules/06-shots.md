@@ -1,10 +1,10 @@
-# M06 · 镜头设计
+# M06 · Shot design
 
-每次真实切镜创建稳定 ID，按播放顺序填写表格。镜内多次变化沿用一个 ID，分阶段记录局部时间。每镜先写观众应注意的一个变化，再选取景与运动，删除不增加信息且不承担节奏作用的镜头。
+Assign a stable ID at each actual cut. Fill the table in playback order. Keep multiple changes within a shot under one ID and time each beat locally. Identify one change the viewer should notice before choosing framing and motion. Remove shots that contribute neither information nor rhythm.
 
-- 叙事摄影给主体位置、视线、轴线、景别、机位、焦点和必要的焦段意图。将“紧张”具体化为拇指反复压过纸边、纸面起皱。检查动作可达性和重心。
-- 图形给尺寸占画幅比例、对齐轴、正负形关系、层级、出现顺序和停留时长。写明谁推动谁，以及哪部分保持不动。
-- 写清开始和结束时主体位置、方向和速度，摄影机单独写。声音标局部时间，包含拟音、环境、旁白或明确的静默。回查资产 ID。
-- 对每镜验证时长能容纳动作与停顿。镜内阶段从零排到该镜结束，切镜才回到新的局部零点。
+- For narrative cinematography, specify subject placement, eyeline, axis, shot size, camera position, focus, and lens intent where relevant. Show tension through a thumb repeatedly pressing the edge of a sheet until the paper creases. Check physical reach and balance.
+- For graphics, give size relative to the frame, alignment axis, figure and ground, layer order, entrance order, and hold duration. Say what drives each movement and what stays still.
+- Describe subject position, direction, and speed at both ends. Describe camera motion separately. Time Foley, ambience, narration, or intentional silence locally. Verify asset IDs.
+- Check that action and pauses fit. Time beats from zero through the end of the shot. Reset the local clock only at a cut.
 
-有对白时用 dialogue 标注镜内起止、说话人和原句，旁白与画外音也可标。估时须说明。拆镜保留前段 ID，后段使用未占用的稳定 ID，例如 S02B。用绝对时间核对拆分前后对白，更新两段 beats、声音、场次索引和交接。伏笔与状态变化跟随实际发生的片段，检查前后镜和下次出场。
+Use `dialogue` for local start and end times, speaker, and exact words, including voice-over and offscreen speech. Flag estimates. When splitting, retain the original ID for the first part and use a free ID such as `S02B` for the second. Check dialogue against absolute time before and after the split. Update both sets of `beats`, sound, scene indexes, and transitions. Assign story clues and state changes to the part where they occur. Recheck neighboring shots and the next appearance.

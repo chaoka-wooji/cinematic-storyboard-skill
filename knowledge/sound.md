@@ -1,8 +1,8 @@
-# 声音与节奏
+# Sound and rhythm
 
-先定环境底，再放动作声，最后判断音乐和口播是否必要。写明各轨进入、峰值、退出与占用的时间。旁白期间让音乐稀疏，拟音留在动作触点。无声交付把听觉提示转换成可见动作。
+Set the ambient bed first, then add action sounds and decide whether music or spoken delivery is necessary. Mark each track's entrance, peak, exit, and duration. Thin out the music under narration and place Foley at points of contact. For silent delivery, translate sound cues into visible action.
 
-- 有音轨时用实际波形或可听时间点，先标乐句，再挑少数重音。稳定拍速下每拍毫秒数为 60000 / BPM，须加第一拍偏移。变速段按实际标记。
-- 例如 120 BPM、首拍 0.2 秒，第五拍在 2.2 秒。可让主体提前一拍开始弯曲，在 2.2 秒释放，画面多停半拍让观众读结果。
-- 声桥统一用成片绝对时间标注，再换算镜内时间。声音可先行或延后，画面边界保持不变。突然静默后避免无动机的音量跳跃。
-- 无音源时把拍速和同步点标作设计意向，分清真实采集、拟音建议和授权待定素材。
+- With audio, use the actual waveform or audible cues. Mark phrases first, then select a few accents. At a steady tempo, each beat lasts 60,000 / BPM milliseconds. Add the offset of the first beat. Mark tempo changes by ear or from the recording.
+- At 120 BPM with the first beat at 0.2 seconds, beat five falls at 2.2 seconds. A subject might start bending one beat early, release at 2.2 seconds, and hold another half beat so viewers can read the result.
+- Mark sound bridges on the absolute edit timeline, then convert to shot-local time. Audio can lead or trail while picture boundaries remain fixed. Avoid unmotivated volume jumps after sudden silence.
+- Without audio, mark tempo and sync points as proposals. Distinguish field recordings, suggested Foley, and assets awaiting clearance.

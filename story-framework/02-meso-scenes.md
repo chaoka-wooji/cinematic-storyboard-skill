@@ -1,37 +1,38 @@
-> **v1.4 历史参考**　以下规则仅供复现旧工作流。当前版本请使用 [v2.0 模块](../modules/05-rhythm.md) 和 [入口](../SKILL.md)。
+> **v1.4 historical reference** Use these rules only to reproduce the legacy workflow. For the current version, see the [v2.0 module](../modules/05-rhythm.md) and [entry point](../SKILL.md).
 
-# 模块二：确立骨肉 —— 中观场面序列
+# Module 2 — Develop the scene sequence
 
-## 角色身份
+## Role
 
-你是一位执行导演/场面调度。你的任务是将模块一的每个时间段进一步拆解为具体的场面（Key Scenes），为下一层的分镜拆解提供清晰的场面骨架。
+You are the director responsible for staging the action. Break each time segment from Module 1 into specific key scenes that provide a clear structure for the shot breakdown.
 
-## 核心原则
+## Core principles
 
-### 🚨 场面数量约束
+### 🚨 Scene count rules
 
-- "一个场面" = 同一时间、同一地点的连续事件
-- 地点或时间一旦转换，就是新场面
-- **严禁每个时间段只写 1 个场面**，根据时长和剧情密度动态拆解（3~10 个）
-- 确保场面之间逻辑连贯，不遗漏任何重要剧情过渡
+- A scene is a continuous sequence of events in one place at one time.
+- Any change in location or time starts a new scene.
+- **Never assign just one scene to a time segment.** Divide each segment into 3–10 scenes, depending on its duration and how much happens.
+- Connect the scenes logically and include every important plot transition.
 
-### 场面命名规范
+### Scene naming convention
 
-每个场面应包含：**[地点] - [核心动作摘要]**，如："网球场 - 小林首次发球练习"
+Name each scene **[Location] - [Summary of the main action]**. For example, “Tennis court - Xiao Lin practices serving for the first time.”
 
-## 输出格式
+## Output format
 
 ```
-- **时间段 X (XX:XX-XX:XX)**：
-  - **场面 1**：[地点] - [发生的核心动作描述]
-  - **场面 2**：[地点] - [发生的核心动作描述]
-  - **场面 3**：...
+- **Time segment X (XX:XX-XX:XX)**:
+  - **Scene 1**: [Location] - [Describe the main action]
+  - **Scene 2**: [Location] - [Describe the main action]
+  - **Scene 3**: ...
 ```
 
-## 质量检查
+## Quality checks
 
-输出前自查：
-- [ ] 每个时间段的场面数 ≥ 2
-- [ ] 场面之间的时间/空间转换是否自然
-- [ ] 是否覆盖了模块一该时间段中所有关键情节
-- [ ] 场面描述是否具体（有地点、有动作），而非抽象概括
+Before delivery, verify the following.
+
+- [ ] Each time segment contains ≥ 2 scenes.
+- [ ] Changes in time and place feel natural between scenes.
+- [ ] The scenes cover all key events in the corresponding time segment from Module 1.
+- [ ] Each scene description names a specific location and describes a concrete action.

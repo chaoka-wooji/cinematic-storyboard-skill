@@ -1,26 +1,26 @@
 {
-  "title": "脉冲 / PULSE",
+  "title": "PULSE",
   "ratio": "16:9",
   "duration_ms": 12000,
   "coverage": "full",
   "state": {
     "revision": 1,
     "locked": [
-      "总时长",
-      "色值",
-      "结尾留白"
+      "Total duration",
+      "Color values",
+      "Closing hold"
     ],
     "changed": [],
     "review": [
       "S03 → S04"
     ],
-    "next": "检查环形负空间能否自然收成一个点"
+    "next": "Check whether the negative space inside the ring resolves naturally into a single dot"
   },
   "assets": {
-    "D1": "钴蓝圆点 #3549FF，直径为画高 8%，平涂无描边。",
-    "BG": "暖白 #FAF9F6，正视，无渐变、阴影与透视。",
-    "R1": "环由 D1 沿圆周等距复制 12 次，顶点在十二点方向。",
-    "T1": "PULSE 黑色大写无衬线字标，后期矢量叠加。"
+    "D1": "Cobalt blue dot #3549FF, diameter 8% of frame height. Flat fill, no stroke.",
+    "BG": "Warm white #FAF9F6, straight-on view. No gradients, shadows or perspective.",
+    "R1": "Arrange 12 copies of D1 at equal intervals around a circle, with the top dot at twelve o'clock.",
+    "T1": "PULSE wordmark in black, uppercase sans serif. Add as a vector overlay in post."
   },
   "shots": [
     {
@@ -31,32 +31,32 @@
         "D1",
         "BG"
       ],
-      "purpose": "让观众发现一次微小的冲击",
-      "camera": "正视固定，垂直中线",
-      "first": "一颗蓝点停在画高 18% 处",
-      "last": "圆点在正中心压扁，宽度为原来的两倍",
+      "purpose": "Draw attention to a tiny impact",
+      "camera": "Locked, straight-on view along the vertical centerline",
+      "first": "A blue dot hangs 18% of the way down the frame",
+      "last": "The dot flattens at dead center to twice its original width",
       "beats": [
         [
           950,
-          "保持静止，留出预期"
+          "Hold still to build anticipation"
         ],
         [
           2220,
-          "沿中线加速下落到中心"
+          "Accelerate down the centerline to the center of the frame"
         ],
         [
           2400,
-          "触底，纵向压缩至一半"
+          "Hit bottom and compress to half height"
         ]
       ],
-      "sound": "0–950ms 静默，2220ms 低频敲击，尾音跨切 120ms",
+      "sound": "Silence from 0–950 ms. A low thud at 2220 ms rings out for 120 ms across the cut.",
       "transition": {
         "to": "S02",
-        "anchor": "中心蓝色扁椭圆的轮廓和落点",
-        "cut": "最大压缩时匹配剪辑，下一镜从反弹开始，敲击尾音连通两个空间。"
+        "anchor": "The outline and landing position of the flattened blue oval at center",
+        "cut": "Match cut at maximum compression. Start the next shot on the rebound and let the thud carry across the cut."
       },
-      "image": "16:9 正视平面图形。暖白 #FAF9F6，蓝色 #3549FF 实心圆直径为画高 8%，圆心在宽 50%、高 18%。无字、无影。",
-      "video": "固定视角。0–0.95s 蓝点悬停，至 2.22s 加速落到正中心，至 2.4s 压为等面积扁椭圆。背景不动，停在压缩极值。"
+      "image": "16:9, straight-on flat graphics. Warm white #FAF9F6 background. One solid blue #3549FF circle, diameter 8% of frame height, centered at 50% across and 18% down. No text or shadows.",
+      "video": "Locked camera. The blue dot hovers from 0–0.95 s, accelerates down to dead center by 2.22 s and flattens into an oval of equal area by 2.4 s. Keep the background still. End at maximum compression."
     },
     {
       "id": "S02",
@@ -67,32 +67,32 @@
         "BG",
         "R1"
       ],
-      "purpose": "一次冲击引出群体响应",
-      "camera": "固定正视，中心对称",
-      "first": "中心扁椭圆，宽为画高 16%，高为 4%",
-      "last": "12 个点在半径为画高 30% 的圆周上排列，顶点朝上",
+      "purpose": "Let a single impact trigger a collective response",
+      "camera": "Locked, straight-on view with symmetry about the center",
+      "first": "A flattened oval at center. Its width is 16% of frame height and its height is 4%.",
+      "last": "12 dots form a ring with a radius of 30% of frame height, one dot at twelve o'clock",
       "beats": [
         [
           180,
-          "椭圆回弹为圆形"
+          "The oval springs back into a circle"
         ],
         [
           1080,
-          "圆点复制为十二枚，沿半径向外扩散"
+          "The dot multiplies into twelve dots that spread radially outward"
         ],
         [
           1500,
-          "各点减速落位，轮廓清晰"
+          "The dots ease into position with crisp outlines"
         ]
       ],
-      "sound": "0–120ms 接敲击余音，180ms 短促拨弦，1080ms 轻响",
+      "sound": "The thud trails off over 0–120 ms. A short string pluck at 180 ms, then a soft chime at 1080 ms.",
       "transition": {
         "to": "S03",
-        "anchor": "保持十二个圆点的圆心、外径与相位",
-        "cut": "落位后切换运动规则，把径向扩散变为顺时针传递。"
+        "anchor": "Preserve the center, outer diameter and angular position of all twelve dots",
+        "cut": "Cut once the dots settle. Switch from outward motion to a pulse that travels clockwise around the ring."
       },
-      "image": "16:9 暖白 #FAF9F6 平涂，中心唯一钴蓝 #3549FF 横椭圆，宽为画高 16%、高为 4%，无字无阴影，正视。",
-      "video": "固定正视。0–0.18s 中心椭圆弹回圆形，至 1.08s 分成总计十二个直径为画高 8% 的圆，均匀向外扩散，至 1.5s 减速停在半径为画高 30% 的圆周，顶点朝上。"
+      "image": "16:9, straight-on view. Flat warm white #FAF9F6 background. One horizontal cobalt blue #3549FF oval at center. Its width is 16% of frame height and its height is 4%. No text or shadows.",
+      "video": "Locked, straight-on view. From 0–0.18 s the central oval springs back into a circle. By 1.08 s it has split into twelve circles, each with a diameter of 8% of frame height, spreading evenly outward. By 1.5 s they ease to a stop on a ring with a radius of 30% of frame height, with one dot at twelve o'clock."
     },
     {
       "id": "S03",
@@ -103,32 +103,32 @@
         "D1",
         "BG"
       ],
-      "purpose": "从同步排列变为接力，形成记忆点",
-      "camera": "正视，保持中心和外径",
-      "first": "十二枚等大圆点环绕中心，顶点朝上",
-      "last": "十二点方向留下一枚圆点，其他圆点依次隐去",
+      "purpose": "Give the audience a memorable rhythm as the dots take turns pulsing",
+      "camera": "Straight-on view. Keep the center and outer diameter fixed.",
+      "first": "Twelve equal dots encircle the center, one at twelve o'clock",
+      "last": "The other dots have faded out in sequence, leaving only the dot at twelve o'clock",
       "beats": [
         [
           2400,
-          "从顶点开始每隔 200ms 顺时针放大一枚圆点至 1.4 倍，200ms 内复原"
+          "Start at the top and move clockwise. Every 200 ms, scale one dot to 1.4 times its size and back within 200 ms."
         ],
         [
           3500,
-          "从一点钟方向起每隔 100ms 隐去一枚，共十一枚"
+          "Starting at one o'clock, fade out one dot every 100 ms until eleven are gone"
         ],
         [
           4300,
-          "保留顶部一枚，停顿"
+          "Hold on the lone dot at the top"
         ]
       ],
-      "sound": "0–2400ms 十二次木音跟随放大，2400ms 后迅速衰减，3500ms 静默",
+      "sound": "From 0–2400 ms, sync twelve wooden taps to the pulses. Let the sound decay quickly after 2400 ms. Silence by 3500 ms.",
       "transition": {
         "to": "S04",
-        "anchor": "正上方圆点仍在画高 20%，静默延续",
-        "cut": "停顿结束后接下一次下落，呼应开场。若位置漂移，用固定矢量点替换交接帧。"
+        "anchor": "The top dot stays 20% of the way down the frame. The silence continues.",
+        "cut": "Cut from the end of the pause to another drop that echoes the opening. If the position drifts, use a fixed vector dot in the frames on either side of the cut."
       },
-      "image": "16:9 正视，暖白 #FAF9F6 底，十二枚 #3549FF 实心圆，直径为画高 8%。圆心等距分布在以画面正中心为圆心、半径为画高 30% 的圆周上，最上方一枚严格朝上。无文字。",
-      "video": "正视锁定。0–2.4s 从上方顺时针依次短暂放大每个点再复原，每点 0.2s。2.4–3.5s 从一点钟方向依次消失十一点，最后 0.8s 只留顶点。数量和位置用后期阵列核对。"
+      "image": "16:9, straight-on view. Warm white #FAF9F6 background. Twelve solid #3549FF circles, each with a diameter of 8% of frame height. Space their centers evenly around a ring centered in the frame with a radius of 30% of frame height. Align the top dot precisely at twelve o'clock. No text.",
+      "video": "Locked, straight-on view. From 0–2.4 s, pulse each dot clockwise from the top, enlarging it and returning it to its original size in 0.2 s. From 2.4–3.5 s, fade out eleven dots in sequence starting at one o'clock. Hold on the top dot alone for the final 0.8 s. Check the count and positions against a radial array in post."
     },
     {
       "id": "S04",
@@ -139,27 +139,27 @@
         "BG",
         "T1"
       ],
-      "purpose": "第二次落点成为字标句点",
-      "camera": "正视，字标与圆点组合居中",
-      "first": "顶部圆点在宽 50%、高 20% 处",
-      "last": "圆点落在字标右侧，整体静止",
+      "purpose": "Make the second landing a period at the end of the wordmark",
+      "camera": "Straight-on view. Center the wordmark and dot as a unit.",
+      "first": "The top dot sits 50% across and 20% down the frame",
+      "last": "The dot has landed to the right of the wordmark. Everything is still.",
       "beats": [
         [
           850,
-          "沿弧线向右下落到宽 66%、高 55%"
+          "Drop in an arc to the right, landing 66% across and 55% down the frame"
         ],
         [
           1500,
-          "在圆点左侧用水平遮罩显出字标"
+          "Use a horizontal mask to reveal the wordmark to the left of the dot"
         ],
         [
           3800,
-          "静止留给识读"
+          "Hold still long enough to read the name"
         ]
       ],
-      "sound": "850ms 清亮单音，1500–3200ms 消散，最后 600ms 无声",
-      "image": "16:9 正视平面，暖白 #FAF9F6，唯一 #3549FF 蓝色圆点圆心在宽 50%、高 20%，直径为画高 8%，中央留白供后期排字。",
-      "video": "固定正视。0–0.85s 唯一蓝点沿右下弧线落至宽 66%、高 55% 并停住，余下 2.95s 保持静止。后期在 0.85–1.5s 于左侧揭示 PULSE 字标，最后 2.3s 完整停留。"
+      "sound": "A single clear note at 850 ms fades over 1500–3200 ms. Silence for the final 600 ms.",
+      "image": "16:9, straight-on flat graphics. Warm white #FAF9F6 background. One blue #3549FF dot centered 50% across and 20% down the frame, diameter 8% of frame height. Leave the center clear for lettering in post.",
+      "video": "Locked, straight-on view. From 0–0.85 s, the single blue dot arcs down and right, stopping 66% across and 55% down the frame. Hold it still for the remaining 2.95 s. In post, reveal the PULSE wordmark to its left over 0.85–1.5 s. Hold the complete wordmark for the final 2.3 s."
     }
   ]
 }
