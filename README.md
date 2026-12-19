@@ -1,6 +1,6 @@
 # Cinematic Storyboard Skill
 
-**Storyboard Director v2.2.0** turns an idea into a storyboard you can time, revise shot by shot, and preview offline.
+**Storyboard Director v2.3.0** turns an idea into a storyboard you can time, revise shot by shot, and preview offline.
 
 [Skill instructions](SKILL.md) · [12-second brand film](examples/pulse/README.md) · [8-second vertical loop](examples/loop/board.json) · [Data format](schemas/board.md) · [Release notes](CHANGELOG.md) · [GPL-3.0-only](LICENSE)
 
@@ -53,7 +53,7 @@ The [nine steps](SKILL.md) cover the brief, concept, story, art direction, scene
 
 ## Validate and preview locally
 
-Run these commands from the repository root using Python 3.9 or later. Only the standard library is required. Existing exports with the same names will be overwritten.
+Run these commands from the repository root using Python 3.9 or later. These commands use only the standard library. Internal exports overwrite existing files with the same names.
 
 ```sh
 mkdir -p outputs
@@ -68,6 +68,21 @@ Open an exported HTML file to play the board. Scrub the timeline, jump to a shot
 You can load local PNG, JPEG, or WebP files named by shot ID, such as `S01.png` and `S01-end.png`, for the current tab. Add `--frames DIRECTORY` when exporting to embed existing images in the HTML. Rebuild from the exported review JSON to restore your marks.
 
 The validator rejects duplicate shot IDs, gaps, overlaps, incorrect durations, broken references, missing transitions, and missing prompts in full packages. Review keyframes and actual audio before editing. Motion, performance, and rhythm still require human judgment.
+
+## Client preview
+
+Ordinary HTML embeds the full project, including extra fields, plus the original bytes of any embedded images. To send a limited preview, choose a new filename and list only approved shots.
+
+```sh
+mkdir -p outputs
+python3 scripts/board.py examples/key/board.json --share --share-shots S01,S03 --html outputs/client.html
+```
+
+The client file keeps shot IDs, timing, aspect ratio, camera descriptions, first and last frame descriptions, and action beats. It uses a generic title, rebuilds the timeline in story order and calculates a new report. It omits the original transitions, prompts, sound notes, asset descriptions, continuity data, review history and custom fields. Omitting `--share-shots` includes all shots.
+
+- Add `--share-dialogue` only for approved speaker names and lines.
+- Add `--frames DIRECTORY` only for approved stills. This option in sharing mode requires Pillow. Install it in your Python environment with `python3 -m pip install Pillow`. Selected stills are rebuilt as PNG, with transparency flattened onto white and original metadata discarded. The limit is 16 megapixels per image and 64 MiB total before and after rebuilding.
+- The command refuses recognized sensitive patterns in included text, mixed internal exports, and existing output paths. Review the final text, IDs and pixels manually. See [SECURITY.md](SECURITY.md) for limitations.
 
 ## Migrating from v1.4
 
@@ -97,6 +112,6 @@ git diff --cached
 
 The Python check reads the staged ignore rules and indexed blobs, including unchanged files. It reports excluded paths and common credential patterns without printing matched lines. Exit codes are 0 for no findings, 1 for findings, and 2 for a failed check. No network access is needed.
 
-To run the check automatically in a clone with no existing hook setup, opt in with `git config --local core.hooksPath .githooks`. If you already have hooks, add the Python command to your current pre-commit hook instead. The repository does not activate hooks automatically.
+The optional hook now runs `python3 scripts/check_privacy.py --identity` and requires GitHub noreply addresses for both author and committer. Follow the [setup and release checklist](SECURITY.md) before enabling the hook. For new public files, update the reviewed `release-files.txt` manifest.
 
 Ignore rules only affect untracked files. The check cannot identify every private detail, decode archives, inspect past commits, or prevent direct uploads. Review the diff locally. If a real credential was exposed, revoke or rotate it immediately and check previous revisions and published copies.

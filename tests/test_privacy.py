@@ -97,3 +97,33 @@ class PrivacyTests(unittest.TestCase):
     def test_missing_policy_fails_closed(self):
         self.git("rm", "--cached", ".gitignore")
         self.check_index(2)
+
+    def test_private_filenames_and_new_patterns(self):
+        names = ["OPENAI_API_KEY.txt", "settings.env", "session.txt", "preview.jpg",
+                 "auth.yaml", "private.env", "backup.ZIP", "work/2026-\u7528\u6237\u753b\u50cf.md"]
+        for name in names:
+            self.git("check-ignore", "-q", name)
+        path = self.repo / ("test" + "@example.invalid.md")
+        path.write_text("\n".join(["hf_" + "x"*34, "apiKey: " + "z"*18,
+                                   "https://example.invalid/?sig=" + "a"*20,
+                                   "138" + "0"*8, "private" + "@example.invalid",
+                                   "/home" + "/a/source"]))
+        self.git("add", path.name)
+        errors = self.check_index(1)
+        for label in (b"phone", b"email", b"private location", b"provider token",
+                      b"credential assignment", b"signed URL", b"redacted filename"):
+            self.assertIn(label, errors)
+        self.assertNotIn(path.name.encode(), errors)
+
+    def test_identity_checks_both_roles(self):
+        self.git("config", "user.name", "Example")
+        self.git("config", "user.email", "sample" + "@users.noreply.github.com")
+        cmd = [sys.executable, "scripts/check_privacy.py", "--identity"]
+        subprocess.run(cmd, cwd=self.repo, env=self.env, check=True, capture_output=True)
+        for role in ("AUTHOR", "COMMITTER"):
+            address = "sample" + "@example.invalid"
+            env = dict(self.env, **{"GIT_" + role + "_EMAIL": address})
+            result = subprocess.run(cmd, cwd=self.repo, env=env, capture_output=True)
+            self.assertEqual(result.returncode, 1)
+            self.assertIn(role.lower().encode(), result.stderr)
+            self.assertNotIn(address.encode(), result.stderr)

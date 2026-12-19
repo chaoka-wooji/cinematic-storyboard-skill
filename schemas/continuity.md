@@ -28,3 +28,7 @@ Use `--html` for a text preview. Jump by scene or search by shot ID, character, 
 The optional `--plan` export lists references by shot, missing references, first-frame text, and changes at the end of the shot. It automatically adds only stable character traits and entry states for appearance and props. Original prompt text stays intact. Check that text against the state log yourself.
 
 If you have local assets, combine `--frames DIRECTORY` with `--html` or `--plan`. Match the case of each shot ID, as in `S01.png` and `S01-end.webp`. Supported formats are PNG, JPEG, and WebP. Matching files may total up to 64 MiB. The script checks file headers only. First-frame status tells you whether a matching file exists. HTML includes embedded images and the entire project, so check permissions and spoilers before sharing. Images selected through the viewer stay in the current tab. All steps work offline.
+
+## External review
+
+Use [client preview](../README.md#client-preview) for a reduced HTML copy. The selected shots retain their local beat times and IDs. The new timeline starts at zero, with no gaps between selections. Only a complete loop keeps its loop flag. The report is recalculated without scene targets, holds, tracks or story threads. Keep the original project for continuity checks and edits.

@@ -9,8 +9,10 @@ import sys
 from pathlib import Path
 
 if __package__:
+    from .sharing import client_board, clean_frame
     from .continuity import analyze, frame_plan
 else:
+    from sharing import client_board, clean_frame
     from continuity import analyze, frame_plan
 
 
@@ -85,7 +87,7 @@ def unique_object(pairs):
     return result
 
 
-def load_frames(board, directory):
+def load_frames(board, directory, *, share=False):
     """Opt-in local import. Only exact shot IDs, never paths supplied in board JSON."""
     if directory is None:
         return {}
@@ -96,7 +98,7 @@ def load_frames(board, directory):
             check(key not in allowed, f"Conflicting first and last frame names for {key}")
             allowed.add(key)
     images = {}
-    total = 0
+    total = encoded = 0
     for path in sorted(directory.iterdir()):
         key = path.stem
         if key not in allowed or path.suffix.lower() not in (".jpg", ".jpeg", ".png", ".webp"):
@@ -114,17 +116,26 @@ def load_frames(board, directory):
             mime = "webp"
         else:
             raise ValueError(f"Invalid image header in {path.name}")
+        if share:
+            data = clean_frame(data)
+            mime = "png"
+            encoded += len(data)
+            check(encoded <= 64*1024*1024, "Rebuilt frames exceed 64 MiB. Choose fewer shots.")
         images[key] = f"data:image/{mime};base64," + base64.b64encode(data).decode("ascii")
     return images
 
 
-def export_html(board, path, frames=None, report=None):
+def export_html(board, path, frames=None, report=None, *, client_label=False):
     template = (Path(__file__).resolve().parents[1] / "viewer" / "board.html").read_text(encoding="utf-8")
+    if client_label:
+        template = template.replace("STORYBOARD DIRECTOR / ", "CLIENT PREVIEW / ")
     parts = {"BOARD_DATA": board, "FRAME_DATA": frames or {}, "REPORT_DATA": report or analyze(board)}
     # One substitution pass so strings inside the project cannot match a later placeholder.
     def inject(match):
         return json.dumps(parts[match.group()], ensure_ascii=True, allow_nan=False).replace("<", r"\u003c")
-    path.write_text(re.sub("|".join(parts), inject, template), encoding="utf-8")
+    html = re.sub("|".join(parts), inject, template)
+    with path.open("x" if client_label else "w", encoding="utf-8") as stream:
+        stream.write(html)
 
 
 def cell(value):
@@ -155,13 +166,24 @@ def main():
     parser.add_argument("--frames", type=Path, help="Match image files by shot ID and embed them in HTML")
     parser.add_argument("--report", type=Path, help="Export a JSON report of pacing, state, and story threads")
     parser.add_argument("--plan", type=Path, help="Export a JSON keyframe plan by shot ID")
+    parser.add_argument("--share", action="store_true", help="Build a reduced client preview at a new HTML path")
+    parser.add_argument("--share-dialogue", action="store_true", help="Include speaker names and lines in the preview")
+    parser.add_argument("--share-shots", help="Comma-separated shot IDs to share in timeline order")
     args = parser.parse_args()
     try:
         paths = [p.resolve() for p in (args.board, args.html, args.csv, args.report, args.plan) if p]
         check(len(set(paths)) == len(paths), "Use distinct paths for input and outputs")
         board = json.loads(args.board.read_text(encoding="utf-8-sig"), object_pairs_hook=unique_object)
         report = validate(board)
-        frames = load_frames(board, args.frames)
+        check(args.share or (args.share_shots is None and not args.share_dialogue), "Sharing options require --share")
+        if args.share:
+            check(args.html and not (args.csv or args.report or args.plan), "--share requires --html alone")
+            if args.frames:
+                ids = {s["id"] for s in board["shots"]}
+                check(not any(key + "-end" in ids for key in ids), "Ambiguous frame IDs")
+            board = client_board(board, args.share_shots, args.share_dialogue)
+            report = validate(board)
+        frames = load_frames(board, args.frames, share=args.share)
         check(not args.frames or args.html or args.plan, "--frames requires --html or --plan")
         plan = frame_plan(board, report, frames) if args.plan else None
         if args.frames:
@@ -171,7 +193,7 @@ def main():
                 path.write_text(json.dumps(value, ensure_ascii=False, allow_nan=False, indent=2),
                                 encoding="utf-8")
         if args.html:
-            export_html(board, args.html, frames, report)
+            export_html(board, args.html, frames, report, client_label=args.share)
         if args.csv:
             export_csv(board, args.csv)
         shots = board["shots"]

@@ -1,5 +1,12 @@
 # Release notes
 
+## v2.3.0
+
+- Extend ignore rules and staged checks for personal data, client files, credentials, local paths and signed links. The optional pre-commit hook now checks both Git identities for GitHub noreply addresses.
+- Export a reduced client preview with `--share --html client.html`. Select shots with `--share-shots` and opt in to dialogue separately. Shared frames require Pillow and are rebuilt without source metadata. Review visible text and images before sending.
+- Verify pushes and pull requests, build the installable ZIP from an explicit file list and provide a SHA-256 checksum. See SECURITY.md for setup and limitations.
+- The license remains GPL-3.0-only. Existing releases and commit history are unchanged.
+
 ## v2.2.0
 
 ### License change
