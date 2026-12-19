@@ -1,10 +1,25 @@
 # Release notes
 
+## v2.2.0
+
+### License change
+
+Starting with v2.2.0, Storyboard Director is distributed under the GNU General Public License version 3 only (GPL-3.0-only). The v1.4.0 and v2.1.0 releases retain their original MIT terms. See LICENSE for the full GPL text and NOTICE for the historical MIT notice.
+
+### Privacy protections
+
+- Exclude local projects, personal knowledge, user profiles, private research, credentials, and common export formats at the repository level.
+- Keep the bundled JSON boards and HTML viewer template available through explicit exceptions.
+- Run `python3 scripts/check_privacy.py` to review the Git index for excluded paths and common credential patterns. Findings show paths and categories without printing matching lines.
+- An optional pre-commit hook runs the same check locally. See the README for setup. Existing hooks and repository settings are unchanged.
+
+The check is a safeguard against accidental publication. Review staged changes before sharing. It does not scan Git history or detect every secret.
+
 ## v2.1.0
 
 Storyboard Director now supports scene-by-scene pacing and continuity review for long-form projects. The skill, examples, reference tables, archived instructions, CLI, and offline viewer are available in English. The skill still responds in the user's language.
 
-## Highlights
+### Highlights
 
 - Plan a storyboard in nine steps, from brief and creative direction through shot design, continuity, keyframes, and video instructions.
 - Review suggested cuts at action beats and speaker changes while preserving dialogue and intentional long takes.
@@ -12,11 +27,11 @@ Storyboard Director now supports scene-by-scene pacing and continuity review for
 - Search and navigate the offline viewer, follow timed dialogue, adjust playback speed, and export review marks. Existing review labels remain readable.
 - Validate projects and export HTML, CSV, continuity reports, and keyframe plans with Python 3.9+ and the standard library.
 
-## Getting started
+### Getting started
 
 Download the source archive and place the complete folder under `storyboard-director` in your host's skills directory. See the README for migration from v1.4 and try `examples/key/board.json` for a continuity exercise. No image generation service is required.
 
-The MIT license is unchanged.
+This release used the MIT license.
 
 ## v1.4.0
 

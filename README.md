@@ -1,8 +1,8 @@
 # Cinematic Storyboard Skill
 
-**Storyboard Director v2.1.0** turns an idea into a storyboard you can time, revise shot by shot, and preview offline.
+**Storyboard Director v2.2.0** turns an idea into a storyboard you can time, revise shot by shot, and preview offline.
 
-[Skill instructions](SKILL.md) · [12-second brand film](examples/pulse/README.md) · [8-second vertical loop](examples/loop/board.json) · [Data format](schemas/board.md) · [Release notes](CHANGELOG.md) · [MIT license](LICENSE)
+[Skill instructions](SKILL.md) · [12-second brand film](examples/pulse/README.md) · [8-second vertical loop](examples/loop/board.json) · [Data format](schemas/board.md) · [Release notes](CHANGELOG.md) · [GPL-3.0-only](LICENSE)
 
 ## Try a continuity edit across two scenes
 
@@ -75,6 +75,28 @@ The original six modules map to M03, M05, M06, M04, M08, and M09 respectively. A
 
 [Tennis Girl](examples/tennis-girl/README.md) retains its original numbering and runs for 180 seconds across 58 shots. Its prompt excerpts cover 16 image shots and 11 video shots.
 
-## Contributing
+## License
 
-Use original or properly licensed material that you can share publicly. Keep private projects in `projects/` and exports in `outputs/` locally. Inspect staged changes and diffs before committing. Ignore rules cannot protect tracked files or detect secrets embedded in text.
+Copyright (c) 2026 storyboard-director
+
+Starting with v2.2.0, Storyboard Director, including its skill instructions, code, viewer, documentation, and bundled examples, is distributed under the [GNU General Public License version 3 only](LICENSE) (`GPL-3.0-only`), without warranty. Keep the [historical copyright and permission notice](NOTICE) with the distribution. The previously published [v2.1.0](https://github.com/chaoka-wooji/cinematic-storyboard-skill/releases/tag/v2.1.0) and [v1.4.0](https://github.com/chaoka-wooji/cinematic-storyboard-skill/releases/tag/v1.4.0) retain their MIT terms.
+
+You can use the skill commercially. Running the skill alone does not put original stories or storyboards under the GPL. An exported HTML preview includes a copy of the viewer. Consider the viewer's GPL terms when distributing that code.
+
+## Contributing and protecting private work
+
+Use original or appropriately licensed examples cleared for publication. Keep private work outside this repository. For local experiments, use `projects/` and `outputs/`. HTML previews can contain a full script, review notes, and embedded images. The [ignore rules](.gitignore) exclude common exports, archives, local credentials, and personal data. Only the three bundled JSON boards and the HTML template have explicit exceptions for those formats. Review any new public example before adding a narrow exception. Keep the root `.env.example` free of real values.
+
+From a Git clone, inspect the index before committing.
+
+```sh
+git diff --cached --stat
+python3 scripts/check_privacy.py
+git diff --cached
+```
+
+The Python check reads the staged ignore rules and indexed blobs, including unchanged files. It reports excluded paths and common credential patterns without printing matched lines. Exit codes are 0 for no findings, 1 for findings, and 2 for a failed check. No network access is needed.
+
+To run the check automatically in a clone with no existing hook setup, opt in with `git config --local core.hooksPath .githooks`. If you already have hooks, add the Python command to your current pre-commit hook instead. The repository does not activate hooks automatically.
+
+Ignore rules only affect untracked files. The check cannot identify every private detail, decode archives, inspect past commits, or prevent direct uploads. Review the diff locally. If a real credential was exposed, revoke or rotate it immediately and check previous revisions and published copies.

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-only
 """Validate a storyboard and export offline review files (Python 3.9+)."""
 import argparse
 import base64

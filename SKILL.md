@@ -1,9 +1,10 @@
 ---
 name: storyboard-director
+license: GPL-3.0-only
 description: Plan cinematic storyboards, shot lists, transitions, audiovisual pacing, animatics, and shot-specific image and video prompts for narrative shorts and features, animation, commercials, brand films, motion graphics, music videos, and documentaries. Use for shot revisions, project handoffs, setups and payoffs, character state, and continuity checks. Exclude standalone stills and general writing.
 ---
 
-# Storyboard Director · v2.1.0
+# Storyboard Director · v2.2.0
 
 Respond in the user's language. Prioritize material a crew can shoot and an editor can cut. Respect the specified runtime, aspect ratio, brand guidelines, and approved decisions. Resolve paths relative to this file. Load only the modules the task calls for.
 
@@ -39,7 +40,7 @@ For changes across scenes, story threads, or long-form previews, read the [conti
 
 ## Delivery and handoff
 
-Use the [delivery template](templates/delivery.md). In a writable environment, create [project JSON](schemas/board.md) for full packages, previews, and projects that will resume later. See the [complete example](examples/pulse/board.json). Keep user projects in their own workspace outside the skill directory. In chat alone, supply tables and a brief handoff. For long projects, work in scene batches. Report the current and cumulative shot IDs, the number remaining, and the next step. Label excerpts clearly.
+Use the [delivery template](templates/delivery.md). In a writable environment, create [project JSON](schemas/board.md) for full packages, previews, and projects that will resume later. See the [complete example](examples/pulse/board.json). Keep user projects in their own workspace outside the skill directory. Do not place private briefs, profiles, research, credentials, or client exports in public examples. When preparing a public sample, use fictional or explicitly cleared material. Inspect the full project JSON and any embedded frames before sharing an HTML preview. In chat alone, supply tables and a brief handoff. For long projects, work in scene batches. Report the current and cumulative shot IDs, the number remaining, and the next step. Label excerpts clearly.
 
 - Check facts, creative assumptions, and asset sources. Verify timing, shot IDs, references, state changes, adjacent cuts, sound sync, and prompt coverage. When JSON is available, run `python3 scripts/board.py project.json` from this directory with absolute project paths. Add `--html preview.html` for a preview and `--csv shots.csv` for a table. If you cannot run the checks, state what you verified manually.
 - Do a separate director's review. Explain why one specific cut works, what could go wrong, and how to recut it. Fix issues and check again. Report only files actually created and checks actually run. Distinguish instructions from rendered assets.

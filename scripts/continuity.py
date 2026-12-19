@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-only
 """Optional long-form annotations. No network or third-party dependencies."""
 from statistics import median
 
