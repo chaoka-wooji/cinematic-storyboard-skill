@@ -1,9 +1,9 @@
 ---
 name: storyboard-director
-description: 为剧情短片、动画、广告、品牌片、MG 动态图形、MV 和纪录片策划创意，编排分镜、转场与声画节奏，制作关键帧提示词、视频指令和分镜预演。也用于局部改镜、续作与连续性检查。Use for cinematic storyboards, shot lists, animatics and shot-specific image or video prompts. Exclude standalone stills and general writing.
+description: 为剧情长短片、动画、广告、品牌片、MG 动态图形、MV 和纪录片策划创意，编排分镜、转场与声画节奏，制作关键帧提示词、视频指令和分镜预演。也用于局部改镜、续作、伏笔回收、角色状态与连续性检查。Use for cinematic storyboards, shot lists, animatics and shot-specific image or video prompts. Exclude standalone stills and general writing.
 ---
 
-# Storyboard Director · v2.0
+# Storyboard Director · v2.1
 
 使用用户的语言，优先交付可拍摄、可剪辑的内容。遵守指定时长、画幅、品牌规范与已确认决策。以下路径相对本文件。仅加载当前任务涉及的模块。
 
@@ -27,6 +27,15 @@ description: 为剧情短片、动画、广告、品牌片、MG 动态图形、M
 | M07 | [连续性](modules/07-continuity.md) · [剪辑](knowledge/editing.md) | 每一对相邻镜头的交接说明 |
 | M08 | [关键帧](modules/08-images.md) · [适配](adapters/generation.md) | 可独立使用的画面提示词 |
 | M09 | [运动](modules/09-video.md) · [适配](adapters/generation.md) | 逐镜运动和声音指令 |
+
+## 多场叙事、长片与改镜
+
+遇到跨场人物变化、伏笔或长片预演时，读取 [连续性字段](schemas/continuity.md) 和 [两场样例](examples/key/board.json)。既有项目只补任务涉及的字段。
+
+1. M03 分场标示已知信息与伏笔。M04 将角色固定特征、外观道具、记忆和关系分开记录。
+2. M05 按场定镜长参考范围。M06 记录对白，给有意留长的镜头写具体理由。先检查候选切点，再决定是否拆镜。
+3. M07 对照埋设和回收、状态变化与下次出场，标明有意留白。使用 `--report 检查.json` 查看逐场统计和逐镜变化。结构错误先修复，节奏提示逐项审阅。
+4. 需要预演时，直接用文字和时间轴完成导航、对白和状态检查。已有本地素材且需要内嵌时才传 `--frames`。纯分镜任务可用 coverage 为 board，跳过 M08–09，无需生图。
 
 ## 交付与续作
 

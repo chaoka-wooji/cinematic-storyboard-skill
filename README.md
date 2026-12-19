@@ -1,8 +1,21 @@
 # Cinematic Storyboard Skill
 
-**Storyboard Director v2.0** · 从一句创意到一份能检查时长、逐镜修改、离线预演的分镜方案。
+**Storyboard Director v2.1** · 从一句创意到一份能检查时长、逐镜修改、离线预演的分镜方案。
 
 [使用入口](SKILL.md) · [12 秒品牌片](examples/pulse/README.md) · [8 秒竖屏循环](examples/loop/board.json) · [数据格式](schemas/board.md) · [MIT](LICENSE)
+
+## v2.1 · 用两场戏试一次改镜
+
+> 为一部 60 分钟的电影做分镜。按场设置节奏，检查角色知道了什么、道具到了谁手里，以及前面埋的线索在哪里得到回应。给可跳转的文字预演，保留有表演价值的长镜。无需出图。
+
+[《替班》样例](examples/key/board.json) 用四镜演示这套检查。S02 的钥匙交到小岑手中，S03 清晨她独自来到店门前。把 S03 的 expect 改为“师傅手里”，检查器会指出入镜状态冲突。还原后可在预演中试以下操作。
+
+- 筛选“节奏待看”，查看 S02 第 4 秒的候选切点。S03 保留回望空巷的等待。
+- 展开“伏笔与回收”，从空钩跳到开门，核对问题与答案。
+- 展开“跨场状态”，沿钥匙转手和小岑的认知变化回看原镜。
+- 按场跳转、搜索对白、倍速播放、导出审阅标记。无需图片或联网服务。
+
+详见 [字段和复核规则](schemas/continuity.md)。
 
 ## 先试一个镜头
 
@@ -44,12 +57,13 @@ git clone https://github.com/chaoka-wooji/cinematic-storyboard-skill.git .agents
 
 ```sh
 mkdir -p outputs
+python3 scripts/board.py examples/key/board.json --html outputs/key.html --report outputs/key-review.json
 python3 scripts/board.py examples/pulse/board.json --html outputs/pulse.html --csv outputs/pulse.csv
 python3 scripts/board.py examples/loop/board.json --html outputs/loop.html
 python3 -m unittest discover -s tests -v
 ```
 
-打开导出的 HTML 即可播放。进度条按成片时间定位，支持跳镜、首尾帧查看、提示词复制、明暗切换和审阅状态导出。没有图片时展示动作文字。可选择镜号命名的本地 PNG、JPEG 或 WebP 关键帧，如 `S01.png` 与 `S01-end.png`。图片仅在当前页面使用。用导出的审阅 JSON 重新生成页面即可恢复标记。预演为无声静帧序列，声音以时间提示呈现。
+打开导出的 HTML 即可播放。进度条按成片时间定位，支持跳镜、首尾帧查看、提示词复制、明暗切换和审阅状态导出。没有图片时展示动作文字。可选择镜号命名的本地 PNG、JPEG 或 WebP 关键帧，如 `S01.png` 与 `S01-end.png`。在页面选择的图片仅供本次查看。显式追加 `--frames 本地目录` 可把已有图片嵌入 HTML。用导出的审阅 JSON 重新生成页面即可恢复标记。预演为无声静帧序列，声音以时间提示呈现。
 
 检查脚本会拒绝重复镜号、空隙或重叠、时长错误、无效引用、缺失交接和全量包缺失的提示词。它无法判断实际画面的运动、表演和节奏是否自然。剪辑前请复核关键帧与实际音轨。
 

@@ -2,29 +2,29 @@
 <html lang="zh-Hans">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src blob: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
 <title>Storyboard Director</title>
 <style>
-:root{color-scheme:light;--bg:#f6f6f4;--card:#fff;--ink:#19191c;--muted:#65656b;--line:#dedee0;--accent:#4238d0}
-.dark{color-scheme:dark;--bg:#151517;--card:#202024;--ink:#fafafa;--muted:#aaaab2;--line:#424247;--accent:#b6b0ff}
-*{box-sizing:border-box}body{margin:auto;padding:3vw;max-width:1400px;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+:root{color-scheme:light;--bg:#f3f4f1;--card:#fff;--ink:#152721;--muted:#65656b;--line:#dedee0;--accent:#13634b}
+.dark{color-scheme:dark;--bg:#131816;--card:#202024;--ink:#f2f5ee;--muted:#aaaab2;--line:#424247;--accent:#a5eecc}
+*{box-sizing:border-box}body{margin:auto;padding:2.2vw;max-width:1400px;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
 header,nav,footer,.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 header,footer{justify-content:space-between}small,label,h3{color:var(--muted);font:13px/1.5 system-ui,sans-serif}
-h1{font-size:clamp(27px,4vw,52px);letter-spacing:-.04em;line-height:1.15;margin:14px 0 28px}
+h1{font-size:clamp(28px,3vw,48px);letter-spacing:-.04em;line-height:1.15;margin:8px 0 18px}
 button,.file,select{border:1px solid var(--line);background:var(--card);color:inherit;padding:9px 14px;border-radius:8px;cursor:pointer;font:inherit}
 button:hover,.file:hover,button:focus-visible{border-color:var(--accent)}
 main{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:24px}
 section,aside{min-width:0}
-#stage{display:grid;place-items:center;background:#101015;border-radius:12px;overflow:hidden;height:450px;height:clamp(300px,42vw,600px)}
+#stage{display:grid;place-items:center;background:#101015;border-radius:12px;overflow:hidden;height:450px;height:clamp(285px,34vw,525px)}
 #frame{display:grid;grid-template-columns:100%;align-content:center;justify-items:center;position:relative;overflow:hidden;background:var(--card);text-align:center}
 #frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#111}
-#action{padding:6%;max-height:100%;overflow:auto;font-size:18px;font-size:clamp(16px,2vw,28px);font-weight:600}
+#action{padding:0 6%;max-height:100%;overflow:auto;font-size:18px;font-size:clamp(16px,1.5vw,25px);font-weight:600}
 #mark{color:var(--accent);margin:0 0 12px;font:14px monospace}
 nav{margin:14px 0}#time{flex:1;min-width:65px;accent-color:var(--accent)}
 output{font:13px monospace;font-variant-numeric:tabular-nums}
 #play{color:var(--card);background:var(--ink)}
 #rail{display:flex;gap:5px;overflow:auto;padding-bottom:8px}
-#rail button{min-width:96px;text-align:left;font-size:13px;padding:9px;white-space:nowrap}
+#rail button{min-width:104px;text-align:left;font-size:13px;padding:9px;white-space:nowrap}
 #rail img{display:block;object-fit:cover;width:100%;height:54px;margin-bottom:5px;border-radius:4px}
 [aria-current=true]{color:var(--accent);border-color:currentColor}
 aside{background:var(--card);border-radius:12px;padding:22px}
@@ -33,34 +33,82 @@ details{margin-top:15px;border-top:1px solid var(--line);padding-top:13px}
 summary{cursor:pointer}details p{margin:12px 0;font-size:14px;user-select:all}
 footer{border-top:1px solid var(--line);margin-top:24px;padding:16px 0}
 .bar{margin:10px 0}.bar button{font-size:13px}#status{color:var(--accent)}
-@media(max-width:760px){main{grid-template-columns:1fr}body{padding:16px}#stage{height:320px;height:clamp(230px,65vw,450px)}nav button{padding:7px}output{font-size:12px}}
+.bar,nav{gap:8px;margin:12px 0}
+select,input,button{max-width:100%}
+input[type=search]{border:1px solid var(--line);border-radius:8px;padding:9px 12px;min-width:120px;flex:1;color:inherit;background:var(--card);font:inherit}
+#summary{font-size:14px;color:var(--muted)}
+#lines{padding:12px 18px;background:var(--card);border-left:3px solid var(--accent);margin:12px 0}
+#lines p{padding:3px 0}
+#lines b{margin-right:12px;font-size:13px}
+#lines .live{color:var(--accent);font-weight:700}
+#caption{display:block;min-height:18px}
+#trail button,#events button,#refs button{padding:4px 8px;margin:5px 6px 0 0;font-size:13px}
+#refs img{width:86px;height:52px;object-fit:cover;display:block}
+#info{align-self:start}
+#info p{line-height:1.65}
+#features{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+#features [hidden],#lines[hidden]{display:none}
+#threads{margin:0 0 14px}
+#scene{max-width:44%}
+#info>p{margin:5px 0}
+#info>button{margin:4px 0 10px}
+#states{margin:0 0 14px}
+#searchResult{max-width:100%;margin-top:7px}
+#threads p{margin:4px 0}
+#trail{padding:12px 0}
+@media(max-width:760px){
+ main{grid-template-columns:minmax(0,1fr)}
+ body{padding:16px}
+ nav button{padding:7px}output{font-size:12px}
+ #stage{height:52vw}#mark{margin-bottom:4px;font-size:12px}
+ #scene{width:100%;max-width:100%}
+ #action{font-size:15px}#features>*{font-size:13px}
+ #lines{font-size:15px;padding:10px}
+ #features input{flex-basis:52%;min-width:0}nav{gap:5px}
+ #clock{font-size:11px}#time{min-width:48px}
+ #info{padding:16px}
+}
 </style>
-<header><small>STORYBOARD DIRECTOR　/　02</small><div class="bar">
+<header><small>STORYBOARD DIRECTOR　/　2.1</small><div class="bar">
 <label class="file">载入本地图<input hidden type="file" id="files" multiple accept="image/jpeg,image/png,image/webp"></label>
 <button id="theme">切换明暗</button></div></header>
 <h1 id="title"></h1>
+<div id="features">
+<select id="scene" aria-label="场次"></select>
+<button id="prev">上一镜</button><button id="next">下一镜</button>
+<select id="speed" aria-label="倍速"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="5">5×</option><option value="10">10×</option><option value="30">30×</option></select>
+<input id="query" type="search" aria-label="检索镜头" placeholder="镜号、角色、对白或动作">
+<select id="filter" aria-label="筛选"><option>全部</option><option>有图</option><option>缺首图</option><option>节奏待看</option><option>保留长镜</option><option>需调整</option><option>已确认</option></select>
+</div>
+<select hidden id="searchResult" aria-label="跳到结果"></select>
+<div class="bar"><span id="summary"></span><button id="sample" hidden>跳到有图镜头</button></div>
+<details id="threads" hidden><summary>伏笔与回收 · 含剧透</summary><div id="trail"></div></details>
+<details id="states" hidden><summary>跨场状态 · 按变化跳转</summary><div id="events"></div></details>
 <main>
 <section>
 <div id="stage"><div id="frame"><div id="mark"></div><div id="action"></div><img id="still" hidden alt="本地关键帧"></div></div>
 <nav><button id="play">播放</button><input aria-label="成片时间" id="time" type="range" min="0" step="1" value="0"><output id="clock"></output></nav>
-<div id="rail"></div>
+<div id="lines" hidden></div><div id="rail"></div>
 <small id="caption"></small>
 <div class="bar"><button id="first">看首帧</button><button id="last">看尾帧</button>
 <label>本镜状态 <select id="review"><option>待审</option><option>需调整</option><option>已确认</option></select></label>
 <button id="save">导出审阅 JSON</button></div>
-<small>选择同镜号的首图和尾图，例如 S01.png、S01-end.png。仅在本页读取。播放时按镜长展示首图，尾图用于单独对照。无图时显示动作文字。</small>
+<small>选择同镜号的首图和尾图，例如 S01.png、S01-end.png。仅在本页读取。审阅 JSON 不含图片。播放时按镜长展示首图，尾图用于单独对照。无图时显示动作文字。</small>
 </section>
 <aside id="info"></aside>
 </main>
 <footer><small>本地静帧预演 · 无声 · 刷新前请导出审阅记录</small><small role="status" id="status"></small></footer>
 <script id="data" type="application/json">BOARD_DATA</script>
+<script id="embedded" type="application/json">FRAME_DATA</script>
+<script id="analysis" type="application/json">REPORT_DATA</script>
 <script>
 "use strict"
 const $=id=>document.getElementById(id)
 const board=JSON.parse($('data').textContent), shots=board.shots, duration=board.duration_ms
-const frames=new Map(), ratio=board.ratio.split(':').map(Number)
+const report=JSON.parse($('analysis').textContent)
+const frames=new Map(Object.entries(JSON.parse($('embedded').textContent))), ratio=board.ratio.split(':').map(Number)
 const seconds=ms=>(ms/1000).toFixed(3)
-let pos=0, current=-1, playing=false, origin=0, raf=0, view=''
+let rate=1, pos=0, current=-1, playing=false, origin=0, raf=0, view=''
 function add(parent,tag,text){
   const n=document.createElement(tag)
   n.textContent=text
@@ -69,6 +117,66 @@ function add(parent,tag,text){
 }
 $('title').textContent=document.title=board.title
 $('time').max=duration
+
+const fmt=ms=>duration<60000 ? seconds(ms)+'s' : String(Math.floor(ms/60000)).padStart(2,'0')+':'+String(Math.floor(ms/1000)%60).padStart(2,'0')
+const byId=new Map(shots.map(s=>[s.id,s]))
+const flagged=new Set(report.overall.flags)
+const counts=new Map(report.scenes.map(r=>[r.n,r]))
+const sceneList=board.scenes||[]
+$('scene').hidden=!sceneList.length
+for(const sc of sceneList){
+  const c=counts.get(sc.n)
+  add($('scene'),'option',fmt(sc.start_ms)+'　'+sc.n+' · '+sc.title+'　/ '+c.count+' 镜').value=sc.n
+}
+$('scene').onchange=()=>seek(sceneList[$('scene').selectedIndex].start_ms)
+$('prev').onclick=()=>seek(shots[Math.max(0,current-1)].start_ms)
+$('next').onclick=()=>seek(shots[Math.min(shots.length-1,current+1)].start_ms)
+$('speed').onchange=()=>{rate=Number($('speed').value);origin=performance.now()-pos/rate}
+function jump(parent,key,label){
+  const btn=add(parent,'button',label+' '+key)
+  btn.onclick=()=>seek(byId.get(key).start_ms)
+  return btn
+}
+for(const [name,t] of Object.entries(board.threads||{})){
+  $('threads').hidden=false
+  const block=add($('trail'),'div','')
+  add(block,'b',name+' · '+t.question)
+  add(block,'p',t.answer||t.open_reason)
+  jump(block,t.plant,'埋设')
+  for(const k of (t.clues||[]))jump(block,k,'线索')
+  if(t.payoff)jump(block,t.payoff,'回收')
+}
+for(const [name,track] of Object.entries(board.tracks||{})){
+  $('states').hidden=false
+  const block=add($('events'),'div','')
+  add(block,'b',name+' · '+track.initial)
+  for(const event of track.changes)jump(block,event.at,event.after)
+}
+function updateSummary(){
+  const illustrated=shots.filter(s=>frames.has(s.id))
+  $('sample').hidden=illustrated.length===0
+  $('sample').onclick=()=>seek((illustrated.find(s=>s.start_ms>pos)||illustrated[0]).start_ms)
+  $('summary').textContent=[shots.length+' 镜',fmt(duration),'均长 '+(report.overall.mean_ms/1000).toFixed(1)+'s',
+    illustrated.length?'有首图 '+illustrated.length:'文字预演', '节奏待看 '+flagged.size].join('　·　')
+}
+function search(){
+  const q=$('query').value.trim().toLowerCase(), f=$('filter').value
+  const list=$('searchResult')
+  list.textContent=''
+  list.hidden=!q && f==='全部'
+  if(list.hidden)return
+  const found=shots.filter(s=>{
+    const body=[s.id,s.purpose,s.first,s.last,s.sound,s.beats.flat().join(' '),
+      (s.dialogue||[]).flat().join(' '),...s.assets.map(k=>board.assets[k]),...s.assets.map(k=>Object.prototype.hasOwnProperty.call(board.characters||{},k)?board.characters[k].name:k),...Object.keys(report.frames[s.id].entry),...report.frames[s.id].threads].join(' ').toLowerCase()
+    return body.includes(q) && (f==='全部'||f===s.review||(f==='有图' && frames.has(s.id))||
+      (f==='缺首图' && !frames.has(s.id))||(f==='节奏待看' && flagged.has(s.id))||(f==='保留长镜' && s.hold))
+  })
+  add(list,'option',found.length+' 个结果 · 选择跳转').value=''
+  for(const s of found)add(list,'option',s.id+'  '+fmt(s.start_ms)+' · '+s.purpose).value=s.id
+}
+$('searchResult').onchange=e=>{if(e.target.value)seek(byId.get(e.target.value).start_ms);e.target.selectedIndex=0}
+$('query').oninput=search
+$('filter').onchange=search
 function resize(){
   $('stage').style.height=ratio[0]<ratio[1]?'min(63vh,640px)':''
   const w=Math.min($('stage').clientWidth,$('stage').clientHeight*ratio[0]/ratio[1])
@@ -77,6 +185,8 @@ function resize(){
 }
 new ResizeObserver(resize).observe($('stage'))
 function drawRail(){
+  updateSummary()
+  search()
   $('rail').textContent=''
   shots.forEach(s=>{
     const btn=add($('rail'),'button',s.id+' · '+seconds(s.end_ms-s.start_ms)+'s')
@@ -95,7 +205,59 @@ function detail(s){
   box.textContent=''
   add(box,'small',s.id+'　/　'+board.ratio)
   add(box,'h2',s.purpose)
+  const meta=report.frames[s.id]
+  if(sceneList.length)$('scene').value=s.scene
+  const lines=$('lines')
+  lines.textContent=''
+  lines.hidden=!(s.dialogue||[]).length
+  for(const [a,b,who,line] of s.dialogue||[]){
+    const row=add(lines,'p','')
+    add(row,'b',who)
+    add(row,'span',line)
+  }
   const t=s.transition
+  if(s.hold)add(box,'p','保留长镜 · '+s.hold)
+  if(meta.pace){
+    const p=meta.pace
+    add(box,'p','节奏待看 · '+p.issue+' / '+p.advice)
+    if(p.at_ms!==undefined){
+      add(box,'button','查看候选切点 +'+seconds(p.offset_ms)+'s').onclick=()=>seek(p.at_ms)
+    }
+  }
+  for(const id of s.assets){
+    if(Object.prototype.hasOwnProperty.call(board.characters||{},id)){
+      const c=board.characters[id]
+      add(box,'p',c.name+' · '+c.identity)
+    }
+  }
+  if(sceneList.length && counts.has(s.scene)){
+    const stats=counts.get(s.scene)
+    const bounds=stats.pace_ms?' · 建议 '+stats.pace_ms.map(ms=>ms/1000).join('–')+'s':''
+    add(box,'small',stats.title+' · 本场中位镜长 '+(stats.median_ms/1000).toFixed(1)+'s'+bounds)
+  }
+  if(meta.references.length){
+    const refs=add(box,'div','')
+    refs.id='refs'
+    add(refs,'h3','角色参考 · 点击回看')
+    for(const k of meta.references){
+      const btn=jump(refs,k,'参考')
+      if(frames.has(k)){
+        const image=document.createElement('img')
+        image.src=frames.get(k)
+        image.alt=k
+        btn.prepend(image)
+      }
+    }
+  }
+  if(Object.keys(meta.entry).length){
+    const block=add(box,'details','')
+    add(block,'summary','入镜状态与变化')
+    for(const [tid,val] of Object.entries(meta.entry)){
+      const event=Object.prototype.hasOwnProperty.call(meta.changes,tid)?meta.changes[tid]:null
+      add(block,'p',tid+' · '+val+(event?' → '+event.after+'（'+event.why+'）':''))
+    }
+  }
+  if(meta.threads.length)add(box,'small','关联伏笔 · '+meta.threads.join(' / '))
   for(const [name,value] of [['构图',s.camera],['首帧',s.first],['尾帧',s.last],['声音',s.sound],['交接',t?t.to+' · '+t.anchor+'。'+t.cut:'结束'],['资产',s.assets.map(k=>k+' · '+board.assets[k]).join('\n')]]){
     if(value){add(box,'h3',name);add(box,'p',value)}
   }
@@ -137,7 +299,11 @@ function render(){
   if(url && $('still').src!==url)$('still').src=url
 }
 function updateClock(){
-  $('clock').textContent=seconds(pos)+' / '+seconds(duration)+'s'
+  const s=shots[current], dt=pos-s.start_ms
+  ;(s.dialogue||[]).forEach(([a,b],i)=>{
+    $('lines').children[i].classList.toggle('live',dt>=a && dt<b)
+  })
+  $('clock').textContent=fmt(pos)+' / '+fmt(duration)
   $('time').value=pos
 }
 function pause(){
@@ -147,7 +313,7 @@ function pause(){
 }
 function seek(ms,mode=''){pause();pos=ms;view=mode;render()}
 function tick(){
-  const elapsed=Math.floor(performance.now()-origin)
+  const elapsed=Math.floor((performance.now()-origin)*rate)
   pos=board.loop?elapsed%duration:Math.min(duration,elapsed)
   render()
   if(pos===duration)pause()
@@ -158,7 +324,7 @@ $('play').onclick=()=>{
   if(pos===duration)pos=0
   view=''
   playing=true
-  origin=performance.now()-pos
+  origin=performance.now()-pos/rate
   $('play').textContent='暂停'
   tick()
 }
@@ -166,20 +332,20 @@ $('time').oninput=e=>seek(Number(e.target.value))
 $('theme').onclick=()=>document.body.classList.toggle('dark')
 $('first').onclick=()=>seek(shots[current].start_ms,'first')
 $('last').onclick=()=>seek(shots[current].end_ms-1,'last')
-$('review').onchange=e=>{shots[current].review=e.target.value}
+$('review').onchange=e=>{shots[current].review=e.target.value;search()}
 $('files').onchange=e=>{
   for(const file of e.target.files){
     if(!/\.(png|webp|jpe?g)$/i.test(file.name))continue
     const key=file.name.replace(/\.[^.]+$/,'')
     if(!shots.some(s=>key===s.id||key===s.id+'-end'))continue
-    if(frames.has(key))URL.revokeObjectURL(frames.get(key))
+    if(frames.has(key) && frames.get(key).startsWith('blob:'))URL.revokeObjectURL(frames.get(key))
     frames.set(key,URL.createObjectURL(file))
   }
   pause()
   drawRail()
   current=-1
   render()
-  $('status').textContent='已匹配 '+frames.size+' 张本地图'
+  $('status').textContent='已匹配 '+frames.size+' 张图'
 }
 $('save').onclick=()=>{
   const a=document.createElement('a')
@@ -190,6 +356,12 @@ $('save').onclick=()=>{
 }
 drawRail()
 resize()
+window.addEventListener('hashchange',()=>{
+  const target=byId.get(location.hash.slice(1))
+  if(target)seek(target.start_ms)
+})
+const linked=byId.get(location.hash.slice(1))
+if(linked)pos=linked.start_ms
 render()
 </script>
 </html>

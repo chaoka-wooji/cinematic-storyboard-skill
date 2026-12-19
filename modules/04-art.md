@@ -5,3 +5,5 @@
 每个资产记录 ID、不可变特征、允许变化、变化触发点。按需选用 [人物](../visual-design/characters/characters.md)、[动物](../visual-design/characters/character-animal.md)、[场景](../visual-design/scenes.md)、[道具](../visual-design/props.md) 的适用字段。品牌资产注明原始文件、比例、保护区和后期叠加位置。未知尺寸不伪造。
 
 先建必要资产，M06 后反查所有出镜实体。新物体首次出现时补卡，状态变化写入该镜并传递到后续镜头。例如杯口出现缺角后，反打镜保持缺角在杯子同一侧。
+
+复现角色用 characters 记录稳定特征，ref 指向最能看清这些特征的镜号。通过 tracks 单列服饰、伤痕变化和道具转手。镜内借走又归还的动作写进 beats，起止状态相同时不虚构跨镜变化。换场后首次出镜用 expect 锁住容易错的状态。没有图时直接使用文字设定和参考镜号。
