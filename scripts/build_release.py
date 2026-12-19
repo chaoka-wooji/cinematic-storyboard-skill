@@ -15,6 +15,18 @@ else:
     from check_privacy import git, review_index
 
 
+# Exact source-only paths. A new file in any of these directories must be reviewed.
+SOURCE_ONLY = {
+    ".github/workflows/verify.yml",
+    "ai-generation/05-text-to-image.md",
+    "ai-generation/06-image-to-video.md",
+    "story-framework/01-macro-timeline.md",
+    "story-framework/02-meso-scenes.md",
+    "story-framework/03-micro-shots.md",
+    "visual-design/04-visual-bible.md",
+}
+
+
 def build(output):
     if review_index():
         raise ValueError("Review findings with scripts/check_privacy.py before packaging")
@@ -27,7 +39,12 @@ def build(output):
             info, name = item.split(b"\t", 1)
             mode, oid, _ = info.split()
             files[name.decode("utf-8")] = (mode, oid)
-    if set(files) - {".github/workflows/verify.yml"} != set(expected):
+    for name in expected:
+        path = Path(name.lower())
+        if "versions" in path.parts or (path.name.startswith(("skill_", "skill-", "skill."))
+                                       and path.suffix == ".md" and name != "SKILL.md"):
+            raise ValueError("Keep archived skill entries in Git tags only")
+    if set(files) - SOURCE_ONLY != set(expected):
         raise ValueError("Review the difference between indexed files and release-files.txt")
     with zipfile.ZipFile(output, "x") as archive:
         for name in expected:

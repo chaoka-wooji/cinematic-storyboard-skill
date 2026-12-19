@@ -1,6 +1,6 @@
 # Cinematic Storyboard Skill
 
-**Storyboard Director v2.3.0** turns an idea into a storyboard you can time, revise shot by shot, and preview offline.
+**Storyboard Director v2.3.1** turns an idea into a storyboard you can time, revise shot by shot, and preview offline.
 
 [Skill instructions](SKILL.md) · [12-second brand film](examples/pulse/README.md) · [8-second vertical loop](examples/loop/board.json) · [Data format](schemas/board.md) · [Release notes](CHANGELOG.md) · [GPL-3.0-only](LICENSE)
 
@@ -32,7 +32,9 @@ See the [continuity fields and review rules](schemas/continuity.md).
 
 ## Install
 
-Place the entire repository in a skill directory your host recognizes. Name its folder `storyboard-director`. For hosts supporting project-level `.agents/skills`, run this from your project root.
+Download the `storyboard-director-v2.3.1.zip` asset from the [v2.3.1 release](https://github.com/chaoka-wooji/cinematic-storyboard-skill/releases/tag/v2.3.1). Extract the `storyboard-director` folder into a skill directory your host recognizes. When upgrading a manual installation, move any personal work to a separate location and replace the old folder to avoid leaving obsolete instructions behind.
+
+Only the [latest stable release](https://github.com/chaoka-wooji/cinematic-storyboard-skill/releases/latest) receives updates. Earlier releases and tags remain available for reference. For the full source tree, clone this repository. For hosts supporting project-level `.agents/skills`, run this from your project root.
 
 ```sh
 git clone https://github.com/chaoka-wooji/cinematic-storyboard-skill.git .agents/skills/storyboard-director
@@ -86,7 +88,7 @@ The client file keeps shot IDs, timing, aspect ratio, camera descriptions, first
 
 ## Migrating from v1.4
 
-The original six modules map to M03, M05, M06, M04, M08, and M09 respectively. Art direction now precedes shot design. M01 adds the brief, M02 creative direction, and M07 continuity. The legacy paths preserve historical rules. Follow the v2 workflow in [SKILL.md](SKILL.md) for new work.
+The original six modules map to M03, M05, M06, M04, M08, and M09 respectively. Art direction now precedes shot design. M01 adds the brief, M02 creative direction, and M07 continuity. The six historical module references are available in the source tree and excluded from the installable ZIP. The [v2.3.0 archive](https://github.com/chaoka-wooji/cinematic-storyboard-skill/tree/v2.3.0/versions) preserves the five earlier skill entry files. Follow the v2 workflow in [SKILL.md](SKILL.md) for new work.
 
 [Tennis Girl](examples/tennis-girl/README.md) retains its original numbering and runs for 180 seconds across 58 shots. Its prompt excerpts cover 16 image shots and 11 video shots.
 

@@ -4,7 +4,7 @@ license: GPL-3.0-only
 description: Plan cinematic storyboards, shot lists, transitions, audiovisual pacing, animatics, and shot-specific image and video prompts for narrative shorts and features, animation, commercials, brand films, motion graphics, music videos, and documentaries. Use for shot revisions, project handoffs, setups and payoffs, character state, and continuity checks. Exclude standalone stills and general writing.
 ---
 
-# Storyboard Director · v2.3.0
+# Storyboard Director · v2.3.1
 
 Respond in the user's language. Prioritize material a crew can shoot and an editor can cut. Respect the specified runtime, aspect ratio, brand guidelines, and approved decisions. Resolve paths relative to this file. Load only the modules the task calls for.
 

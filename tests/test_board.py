@@ -105,8 +105,6 @@ class BoardTests(unittest.TestCase):
 
     def test_docs(self):
         for path in ROOT.rglob("*.md"):
-            if "versions" in path.parts:
-                continue
             for link in re.findall(r"\]\(([^)]+)\)", path.read_text(encoding="utf-8")):
                 if not link.startswith(("http", "#")):
                     self.assertTrue((path.parent / link.split("#")[0]).exists(), (path, link))

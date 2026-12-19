@@ -1,5 +1,11 @@
 # Release notes
 
+## v2.3.1
+
+- Use `SKILL.md` as the sole entry point. The five earlier skill files remain available in the v2.3.0 tag.
+- Exclude six historical v1.4 module references from the installable ZIP. Keep the current nine modules, camera and art references, examples, tests, viewer and privacy checks.
+- Install the `storyboard-director-v2.3.1.zip` asset in a fresh folder to avoid leftover files. The latest stable release is the only maintained version. Older tags, downloads and license notices remain available.
+
 ## v2.3.0
 
 - Extend ignore rules and staged checks for personal data, client files, credentials, local paths and signed links. The optional pre-commit hook now checks both Git identities for GitHub noreply addresses.

@@ -7,8 +7,6 @@ README.md
 SECURITY.md
 SKILL.md
 adapters/generation.md
-ai-generation/05-text-to-image.md
-ai-generation/06-image-to-video.md
 examples/key/board.json
 examples/loop/board.json
 examples/pulse/README.md
@@ -43,9 +41,6 @@ scripts/build_release.py
 scripts/check_privacy.py
 scripts/continuity.py
 scripts/sharing.py
-story-framework/01-macro-timeline.md
-story-framework/02-meso-scenes.md
-story-framework/03-micro-shots.md
 story-framework/reference/camera-grammar.md
 templates/delivery.md
 tests/test_board.py
@@ -53,13 +48,7 @@ tests/test_continuity.py
 tests/test_privacy.py
 tests/test_release.py
 tests/test_share.py
-versions/SKILL_v1.0.md
-versions/SKILL_v1.1.md
-versions/SKILL_v1.2.md
-versions/SKILL_v1.3.md
-versions/SKILL_v1.4.md
 viewer/board.html
-visual-design/04-visual-bible.md
 visual-design/characters/character-animal.md
 visual-design/characters/characters.md
 visual-design/props.md

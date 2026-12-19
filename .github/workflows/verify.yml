@@ -23,16 +23,19 @@ jobs:
         run: |
           python3 scripts/build_release.py preview.zip
           python3 -m zipfile -t preview.zip
+          python3 -m zipfile -e preview.zip "$RUNNER_TEMP/install"
+          cd "$RUNNER_TEMP/install/storyboard-director"
+          /usr/bin/python3 -m unittest discover -s tests
 
-  # Restricted to the single v2.3.0 upgrade from the reviewed main revision.
+  # Restricted to the single v2.3.1 upgrade from the reviewed main revision.
   release:
     needs: verify
     if: >-
       github.event_name == 'push' &&
       github.repository == 'chaoka-wooji/cinematic-storyboard-skill' &&
       github.ref == 'refs/heads/main' &&
-      github.event.before == '71b7b849ca338019e8f70ddb1d7f313cf0b679ba' &&
-      startsWith(github.event.head_commit.message, 'Release v2.3.0 ')
+      github.event.before == 'a4267a268a17768a7cb9a5fff15b6afffca7c22a' &&
+      startsWith(github.event.head_commit.message, 'Release v2.3.1 ')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -43,14 +46,30 @@ jobs:
           persist-credentials: false
       - name: Build from the verified revision
         run: |
-          python3 scripts/build_release.py storyboard-director-v2.3.0.zip > SHA256SUMS
+          python3 scripts/build_release.py storyboard-director-v2.3.1.zip > SHA256SUMS
           sha256sum -c SHA256SUMS
-          sed -n '/^## v2.3.0$/,/^## v2.2.0$/p' CHANGELOG.md | sed '1d;$d' > release-notes.md
+          sed -n '/^## v2.3.1$/,/^## v2.3.0$/p' CHANGELOG.md | sed '1d;$d' > release-notes.md
           test -s release-notes.md
-      - name: Publish v2.3.0
+      - name: Publish v2.3.1
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create v2.3.0 storyboard-director-v2.3.0.zip SHA256SUMS \
+          gh release create v2.3.1 storyboard-director-v2.3.1.zip SHA256SUMS \
             --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest \
-            --title "Storyboard Director v2.3.0" --notes-file release-notes.md
+            --title "Storyboard Director v2.3.1" --notes-file release-notes.md
+      - name: Mark earlier releases as historical while retaining their original notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          repo="repos/$GITHUB_REPOSITORY"
+          notice="> **No longer maintained.** For current fixes and installation instructions, use the [latest stable release](https://github.com/$GITHUB_REPOSITORY/releases/latest)."
+          for tag in v1.4.0 v2.1.0 v2.2.0 v2.3.0; do
+            gh api "$repo/releases/tags/$tag" > old.json
+            id=$(jq -er '.id' old.json)
+            if jq -e --arg prefix "$notice" '(.body // "") | startswith($prefix)' old.json > /dev/null; then
+              continue
+            fi
+            jq --arg prefix "$notice" '{body: ($prefix + "\n\n" + (.body // "")), make_latest: "false"}' old.json > patch.json
+            gh api --method PATCH "$repo/releases/$id" --input patch.json --silent
+          done

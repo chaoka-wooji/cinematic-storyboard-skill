@@ -1,5 +1,9 @@
 # Protecting private work
 
+## Supported versions
+
+Only the latest stable release receives fixes. Use its installable ZIP and compare its SHA-256 digest with the published checksum. Older releases remain available for historical use. Report issues against the current release where possible.
+
 ## Before committing
 
 Keep working scripts, personal research, client material, exports, and unredacted images outside the clone. Use fictional or explicitly cleared material in public examples. Review the entire staged diff privately, including filenames and metadata.
@@ -19,7 +23,7 @@ Use the [client preview instructions](README.md#client-preview). Review the actu
 
 ## Packaging
 
-Review changes to `release-files.txt` as carefully as source changes. From a Git clone, run `python3 scripts/build_release.py preview.zip` with a new destination. The builder checks an indexed snapshot and prints a SHA-256 checksum. A file outside the manifest blocks packaging except for the verification workflow, which is excluded from the installable ZIP. GitHub's automatic source archives reflect the tag and include repository configuration.
+Review changes to `release-files.txt` as carefully as source changes. From a Git clone, run `python3 scripts/build_release.py preview.zip` with a new destination. The builder checks an indexed snapshot and prints a SHA-256 checksum. Files outside the manifest block packaging except for the verification workflow and six historical module references listed in `scripts/build_release.py`. None of these seven files goes into the installable ZIP. Never add versioned copies of the entry point to the manifest. GitHub's automatic source archives reflect the tag and include repository configuration.
 
 ## If something leaks
 

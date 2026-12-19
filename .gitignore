@@ -1,3 +1,7 @@
+# Keep archived skill entries in Git tags, outside the current working tree.
+/versions/
+[Ss][Kk][Ii][Ll][Ll][_-][vV][0-9]*.md
+
 # Local storyboards, client files, source material and renders at any depth
 projects/
 outputs/

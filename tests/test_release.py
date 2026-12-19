@@ -12,6 +12,16 @@ from pathlib import Path
 
 @unittest.skipUnless(shutil.which("git"), "Git required for release tests")
 class ReleaseTests(unittest.TestCase):
+    def test_current_distribution(self):
+        root = Path(__file__).resolve().parents[1]
+        files = (root / "release-files.txt").read_text(encoding="utf-8").splitlines()
+        self.assertEqual([name for name in files if Path(name).name.lower().startswith("skill")], ["SKILL.md"])
+        self.assertEqual(sum(name.startswith("modules/") for name in files), 9)
+        self.assertTrue({"LICENSE", "NOTICE", "viewer/board.html", "scripts/board.py"} <= set(files))
+        for name in files:
+            if name.endswith(".md"):
+                self.assertFalse((root / name).read_text(encoding="utf-8").startswith("> **v1.4 historical reference"), name)
+
     def test_package_snapshot_and_refuse_unreviewed_files(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -43,3 +53,11 @@ class ReleaseTests(unittest.TestCase):
             run("git", "add", "extra.md")
             run(*builder, "blocked.zip", ok=False)
             self.assertFalse((root / "blocked.zip").exists())
+            run("git", "rm", "-q", "-f", "extra.md")
+            (root / "versions").mkdir()
+            old = "versions/SKILL_v1.0.md"
+            (root / old).write_text("historical entry")
+            (root / "release-files.txt").write_text("\n".join(sorted(paths + [old])) + "\n")
+            run("git", "add", "-f", old, "release-files.txt")
+            run(*builder, "obsolete.zip", ok=False)
+            self.assertFalse((root / "obsolete.zip").exists())
