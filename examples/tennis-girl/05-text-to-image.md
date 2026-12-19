@@ -3,7 +3,7 @@
 > **角色**：AI 绘画提示词设计师
 > **风格基准**：自然光主义 — `golden hour, natural light, backlit, lens flare, soft shadows`
 > **色调倾向**：暖金色、柔和高光
-> **说明**：以下从 58 个镜头中选取 18 个代表性镜头输出完整 Prompt，覆盖全部 4 个叙事阶段。
+> **说明**：以下从 58 个镜头中选取 16 个代表性镜头输出完整 Prompt，覆盖全部 4 个叙事阶段。
 
 ---
 
@@ -226,10 +226,10 @@ motion blur, dark silhouette, empty court, text watermark, deformed body
 ### 文生图 — 镜53（场面16：球压线得分，预估3s）
 
 **Prompt（英文）**：
-Extreme close-up of a yellow tennis ball making contact with the white court baseline. The ball is compressed and deformed by approximately 3mm at the point of impact, its yellow felt texture clearly visible. A small puff of white chalk-line dust explodes upward at the contact point. The ball has left an oval-shaped mark approximately 3cm in diameter on the white line. The deep blue hard court surface surrounds the white line, its acrylic coating texture subtly visible. Dramatic side lighting from the skylight sunbeam creates strong contrast. Ultra photorealistic, macro detail. golden hour, natural light, photorealistic --ar 16:9 --style raw --v 6.0
+Extreme close-up of a yellow tennis ball making contact with the white service line. The ball is compressed and deformed by approximately 3mm at the point of impact, its yellow felt texture clearly visible. A small puff of white chalk-line dust explodes upward at the contact point. The ball has left an oval-shaped mark approximately 3cm in diameter on the white line. The deep blue hard court surface surrounds the white line, its acrylic coating texture subtly visible. Dramatic side lighting from the skylight sunbeam creates strong contrast. Ultra photorealistic, macro detail. golden hour, natural light, photorealistic --ar 16:9 --style raw --v 6.0
 
 **中文参考**：
-黄色网球与白色底线接触瞬间的大特写。球在接触点被压缩变形约3mm，黄色毛毡质感清晰可见。一小团白色粉笔灰在接触点向上爆发。球在白线上留下直径约3cm的椭圆形印记。深蓝色硬地球场地面环绕白线，丙烯酸涂层纹理微妙可见。天窗阳光侧光制造强烈对比。超写实，微距细节。
+黄色网球与白色发球线接触瞬间的大特写。球在接触点被压缩变形约3mm，黄色毛毡质感清晰可见。一小团白色粉笔灰在接触点向上爆发。球在白线上留下直径约3cm的椭圆形印记。深蓝色硬地球场地面环绕白线，丙烯酸涂层纹理微妙可见。天窗阳光侧光制造强烈对比。超写实，微距细节。
 
 **负向提示词（Negative Prompt）**：
 racket, player, court wide shot, cartoon, illustration, text watermark
@@ -258,10 +258,10 @@ wide smile, laughing, clapping, standing, text watermark, deformed face
 ### 文生图 — 镜58（场面17：终极远景，预估2s）
 
 **Prompt（英文）**：
-Wide establishing shot from the highest point of the stadium looking down at the entire indoor tennis court. A young girl in white tennis dress stands at the center of the sky blue court, surrounded by people coming to congratulate her—but her white figure stands out as the focal point. The yellow ball mark on the baseline is still visible. Warm golden light fills the frame, creating a visual bookend with the opening shot's blue-gray dawn. The composition slowly pulls back. Cinematic, closure, emotional resolution. golden hour, natural light, backlit, lens flare, soft shadows, photorealistic --ar 16:9 --style raw --v 6.0
+Wide establishing shot from the highest point of the stadium looking down at the entire indoor tennis court. A young girl in white tennis dress stands at the center of the sky blue court, surrounded by people coming to congratulate her—but her white figure stands out as the focal point. The yellow ball mark on the service line is still visible. Warm golden light fills the frame, creating a visual bookend with the opening shot's blue-gray dawn. The composition slowly pulls back. Cinematic, closure, emotional resolution. golden hour, natural light, backlit, lens flare, soft shadows, photorealistic --ar 16:9 --style raw --v 6.0
 
 **中文参考**：
-从体育馆最高点俯瞰整个室内网球场的定场远景。穿白色网球裙的少女站在天蓝色球场中央，周围有人前来祝贺——但她的白色身影作为焦点格外突出。底线上的黄色球印依然可见。暖金色光线充满画面，与开场镜头的蓝灰黎明形成视觉闭环。画面缓缓拉远。电影感，收束，情感落地。
+从体育馆最高点俯瞰整个室内网球场的定场远景。穿白色网球裙的少女站在天蓝色球场中央，周围有人前来祝贺——但她的白色身影作为焦点格外突出。发球线上的黄色球印依然可见。暖金色光线充满画面，与开场镜头的蓝灰黎明形成视觉闭环。画面缓缓拉远。电影感，收束，情感落地。
 
 **负向提示词（Negative Prompt）**：
 empty court, night, cold colors, sad mood, text watermark
@@ -275,8 +275,8 @@ empty court, night, cold colors, sad mood, text watermark
 
 | 阶段 | 代表性镜头 | Prompt 主体情绪 | 光线策略 | 景别分布 |
 |:---:|:---:|:---:|:---:|:---:|
-| 起 | 镜1, 3, 8, 11 | 孤寂专注 | 蓝灰晨光→暖金初升（色温8000K→3500K） | WS → CU → CS |
-| 承 | 镜13, 18, 21, 26, 28 | 挫败坚持 | 黄金时刻暖光 + 夜间冷白灯光 | FS, CU, ECU, MS |
+| 起 | 镜1, 3, 8 | 孤寂专注 | 蓝灰晨光→暖金初升（色温8000K→3500K） | WS → CU → CS |
+| 承 | 镜13, 21, 26, 28 | 挫败坚持 | 黄金时刻暖光 + 夜间冷白灯光 | FS, CU, ECU, MS |
 | 转 | 镜29, 34, 38, 42 | 温暖转机 | 晨光暖金，自然逆光/侧逆光 | WS, CU, FS |
 | 合 | 镜45, 52, 53, 57, 58 | 紧张→胜利 | 室内混合光（天窗暖光+荧光冷白） | MS, FS, ECU, CU, WS |
 

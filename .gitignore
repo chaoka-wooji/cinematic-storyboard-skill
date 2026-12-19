@@ -1,0 +1,39 @@
+# Local projects, references and generated exports
+/projects/
+/outputs/
+/renders/
+/references-private/
+/local/
+*.local.*
+*.private.*
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Private material
+private/
+personal/
+knowledge-base/
+personal-knowledge/
+user-profiles/
+user-profile/
+research-data/
+private-research/
+个人知识库/
+用户画像/
+私有研发数据/
+
+# Credentials
+.env
+.env.*
+!.env.example
+secrets/
+credentials*.json
+api_keys*
+api-keys*
+*.key
+*.pem
+*.p12
+*.pfx

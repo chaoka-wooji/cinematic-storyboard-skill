@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Storyboard Director</title>
+<style>
+:root{color-scheme:light;--bg:#f6f6f4;--card:#fff;--ink:#19191c;--muted:#65656b;--line:#dedee0;--accent:#4238d0}
+.dark{color-scheme:dark;--bg:#151517;--card:#202024;--ink:#fafafa;--muted:#aaaab2;--line:#424247;--accent:#b6b0ff}
+*{box-sizing:border-box}body{margin:auto;padding:3vw;max-width:1400px;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+header,nav,footer,.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header,footer{justify-content:space-between}small,label,h3{color:var(--muted);font:13px/1.5 system-ui,sans-serif}
+h1{font-size:clamp(27px,4vw,52px);letter-spacing:-.04em;line-height:1.15;margin:14px 0 28px}
+button,.file,select{border:1px solid var(--line);background:var(--card);color:inherit;padding:9px 14px;border-radius:8px;cursor:pointer;font:inherit}
+button:hover,.file:hover,button:focus-visible{border-color:var(--accent)}
+main{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:24px}
+section,aside{min-width:0}
+#stage{display:grid;place-items:center;background:#101015;border-radius:12px;overflow:hidden;height:450px;height:clamp(300px,42vw,600px)}
+#frame{display:grid;grid-template-columns:100%;align-content:center;justify-items:center;position:relative;overflow:hidden;background:var(--card);text-align:center}
+#frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#111}
+#action{padding:6%;max-height:100%;overflow:auto;font-size:18px;font-size:clamp(16px,2vw,28px);font-weight:600}
+#mark{color:var(--accent);margin:0 0 12px;font:14px monospace}
+nav{margin:14px 0}#time{flex:1;min-width:65px;accent-color:var(--accent)}
+output{font:13px monospace;font-variant-numeric:tabular-nums}
+#play{color:var(--card);background:var(--ink)}
+#rail{display:flex;gap:5px;overflow:auto;padding-bottom:8px}
+#rail button{min-width:96px;text-align:left;font-size:13px;padding:9px;white-space:nowrap}
+#rail img{display:block;object-fit:cover;width:100%;height:54px;margin-bottom:5px;border-radius:4px}
+[aria-current=true]{color:var(--accent);border-color:currentColor}
+aside{background:var(--card);border-radius:12px;padding:22px}
+h2{margin:0;font-size:21px}h3{margin:16px 0 4px}p{margin:0;white-space:pre-wrap}
+details{margin-top:15px;border-top:1px solid var(--line);padding-top:13px}
+summary{cursor:pointer}details p{margin:12px 0;font-size:14px;user-select:all}
+footer{border-top:1px solid var(--line);margin-top:24px;padding:16px 0}
+.bar{margin:10px 0}.bar button{font-size:13px}#status{color:var(--accent)}
+@media(max-width:760px){main{grid-template-columns:1fr}body{padding:16px}#stage{height:320px;height:clamp(230px,65vw,450px)}nav button{padding:7px}output{font-size:12px}}
+</style>
+<header><small>STORYBOARD DIRECTOR　/　02</small><div class="bar">
+<label class="file">载入本地图<input hidden type="file" id="files" multiple accept="image/jpeg,image/png,image/webp"></label>
+<button id="theme">切换明暗</button></div></header>
+<h1 id="title"></h1>
+<main>
+<section>
+<div id="stage"><div id="frame"><div id="mark"></div><div id="action"></div><img id="still" hidden alt="本地关键帧"></div></div>
+<nav><button id="play">播放</button><input aria-label="成片时间" id="time" type="range" min="0" step="1" value="0"><output id="clock"></output></nav>
+<div id="rail"></div>
+<small id="caption"></small>
+<div class="bar"><button id="first">看首帧</button><button id="last">看尾帧</button>
+<label>本镜状态 <select id="review"><option>待审</option><option>需调整</option><option>已确认</option></select></label>
+<button id="save">导出审阅 JSON</button></div>
+<small>选择同镜号的首图和尾图，例如 S01.png、S01-end.png。仅在本页读取。播放时按镜长展示首图，尾图用于单独对照。无图时显示动作文字。</small>
+</section>
+<aside id="info"></aside>
+</main>
+<footer><small>本地静帧预演 · 无声 · 刷新前请导出审阅记录</small><small role="status" id="status"></small></footer>
+<script id="data" type="application/json">BOARD_DATA</script>
+<script>
+"use strict"
+const $=id=>document.getElementById(id)
+const board=JSON.parse($('data').textContent), shots=board.shots, duration=board.duration_ms
+const frames=new Map(), ratio=board.ratio.split(':').map(Number)
+const seconds=ms=>(ms/1000).toFixed(3)
+let pos=0, current=-1, playing=false, origin=0, raf=0, view=''
+function add(parent,tag,text){
+  const n=document.createElement(tag)
+  n.textContent=text
+  parent.append(n)
+  return n
+}
+$('title').textContent=document.title=board.title
+$('time').max=duration
+function resize(){
+  $('stage').style.height=ratio[0]<ratio[1]?'min(63vh,640px)':''
+  const w=Math.min($('stage').clientWidth,$('stage').clientHeight*ratio[0]/ratio[1])
+  $('frame').style.width=w+'px'
+  $('frame').style.height=w*ratio[1]/ratio[0]+'px'
+}
+new ResizeObserver(resize).observe($('stage'))
+function drawRail(){
+  $('rail').textContent=''
+  shots.forEach(s=>{
+    const btn=add($('rail'),'button',s.id+' · '+seconds(s.end_ms-s.start_ms)+'s')
+    if(frames.has(s.id)){
+      const img=document.createElement('img')
+      img.alt=''
+      img.src=frames.get(s.id)
+      btn.prepend(img)
+    }
+    btn.style.flex=(s.end_ms-s.start_ms)+' 0 0px'
+    btn.onclick=()=>seek(s.start_ms)
+  })
+}
+function detail(s){
+  const box=$('info')
+  box.textContent=''
+  add(box,'small',s.id+'　/　'+board.ratio)
+  add(box,'h2',s.purpose)
+  const t=s.transition
+  for(const [name,value] of [['构图',s.camera],['首帧',s.first],['尾帧',s.last],['声音',s.sound],['交接',t?t.to+' · '+t.anchor+'。'+t.cut:'结束'],['资产',s.assets.map(k=>k+' · '+board.assets[k]).join('\n')]]){
+    if(value){add(box,'h3',name);add(box,'p',value)}
+  }
+  for(const [name,value] of [['图像提示词',s.image],['视频提示词',s.video]]){
+    if(!value)continue
+    const block=add(box,'details','')
+    add(block,'summary',name)
+    add(block,'p',value)
+    add(block,'button','复制').onclick=async()=>{
+      try{await navigator.clipboard.writeText(value);$('status').textContent='已复制'+name}
+      catch{$('status').textContent='浏览器限制剪贴板，请点选文字复制'}
+    }
+  }
+  $('review').value=['已确认','需调整'].includes(s.review)?s.review:'待审'
+}
+function render(){
+  const at=Math.min(pos,duration-1)
+  const i=shots.findIndex(s=>s.end_ms>at), s=shots[i]
+  if(i!==current){
+    current=i
+    detail(s)
+    Array.from($('rail').children).forEach((btn,k)=>btn.setAttribute('aria-current',String(k===i)))
+    const btn=$('rail').children[i]
+    $('rail').scrollLeft=btn.offsetLeft-$('rail').children[0].offsetLeft
+  }
+  const action=view?s[view]:s.beats.find(b=>b[0]>at-s.start_ms)[1]
+  if($('action').textContent===action && $('time').dataset.view===view && $('time').dataset.shot===s.id && playing){
+    updateClock()
+    return
+  }
+  $('time').dataset.shot=s.id
+  $('time').dataset.view=view
+  $('mark').textContent=s.id+'  /  '+(view==='last'?'尾帧':view==='first'?'首帧':'镜内动作')
+  $('action').textContent=action
+  $('caption').textContent=s.id+'　'+action
+  updateClock()
+  const url=frames.get(s.id+(view==='last'?'-end':''))
+  $('still').hidden=!url
+  if(url && $('still').src!==url)$('still').src=url
+}
+function updateClock(){
+  $('clock').textContent=seconds(pos)+' / '+seconds(duration)+'s'
+  $('time').value=pos
+}
+function pause(){
+  playing=false
+  cancelAnimationFrame(raf)
+  $('play').textContent='播放'
+}
+function seek(ms,mode=''){pause();pos=ms;view=mode;render()}
+function tick(){
+  const elapsed=Math.floor(performance.now()-origin)
+  pos=board.loop?elapsed%duration:Math.min(duration,elapsed)
+  render()
+  if(pos===duration)pause()
+  else raf=requestAnimationFrame(tick)
+}
+$('play').onclick=()=>{
+  if(playing)return pause()
+  if(pos===duration)pos=0
+  view=''
+  playing=true
+  origin=performance.now()-pos
+  $('play').textContent='暂停'
+  tick()
+}
+$('time').oninput=e=>seek(Number(e.target.value))
+$('theme').onclick=()=>document.body.classList.toggle('dark')
+$('first').onclick=()=>seek(shots[current].start_ms,'first')
+$('last').onclick=()=>seek(shots[current].end_ms-1,'last')
+$('review').onchange=e=>{shots[current].review=e.target.value}
+$('files').onchange=e=>{
+  for(const file of e.target.files){
+    if(!/\.(png|webp|jpe?g)$/i.test(file.name))continue
+    const key=file.name.replace(/\.[^.]+$/,'')
+    if(!shots.some(s=>key===s.id||key===s.id+'-end'))continue
+    if(frames.has(key))URL.revokeObjectURL(frames.get(key))
+    frames.set(key,URL.createObjectURL(file))
+  }
+  pause()
+  drawRail()
+  current=-1
+  render()
+  $('status').textContent='已匹配 '+frames.size+' 张本地图'
+}
+$('save').onclick=()=>{
+  const a=document.createElement('a')
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(board,null,2)],{type:'application/json'}))
+  a.download='board-reviewed.json'
+  a.click()
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+drawRail()
+resize()
+render()
+</script>
+</html>
